@@ -1,8 +1,436 @@
 {
- "today": "2026-11-13",
- "updated": "2026-11-13T20:53:50.638Z",
- "edition": "PM",
+ "today": "2026-11-21",
+ "updated": "2026-11-21T14:56:00.467Z",
+ "edition": "MD",
  "stories": [
+  {
+   "id": "20261121-md-intesa-launches-34-5-billion-offer-for-m",
+   "date": "2026-11-21",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "M&A",
+    "Banking"
+   ],
+   "keywords": [
+    "Italian banks",
+    "takeover offer",
+    "MPS",
+    "Intesa"
+   ],
+   "companies": [
+    {
+     "name": "Intesa Sanpaolo",
+     "ticker": "ISP.MI",
+     "move": 0,
+     "series": [
+      6.278,
+      6.19,
+      6.065,
+      6.047,
+      5.901
+     ],
+     "dates": [
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    },
+    {
+     "name": "Monte dei Paschi di Siena",
+     "ticker": "BMPS.MI",
+     "move": 0,
+     "series": [
+      11.42,
+      11.292,
+      11.058,
+      11.026,
+      10.778
+     ],
+     "dates": [
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    }
+   ],
+   "cov": 0.65,
+   "imp": 0.75,
+   "title": "Intesa launches €34.5 billion offer for Monte dei Paschi",
+   "dek": "The proposed combination would bring a major Italian banking deal into a new formal phase.",
+   "body": [
+    "Intesa Sanpaolo launched a voluntary public cash-and-share offer for all shares in Monte dei Paschi di Siena, MPS said on Saturday. Reuters reported that the bid is worth €34.5 billion and that Italy is leaning towards approving it unconditionally; a formal decision is expected in the coming weeks."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Intesa launches cash and share offer for Monte dei Paschi, MPS says",
+     "url": "https://www.reuters.com/business/finance/intesa-launches-cash-share-offer-monte-dei-paschi-mps-says-2026-11-21/"
+    }
+   ]
+  },
+  {
+   "id": "20261121-md-spain-plans-to-extend-bank-levy-through-",
+   "date": "2026-11-21",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Rates",
+   "sentiment": "Neutral",
+   "themes": [
+    "Banking",
+    "Regulation"
+   ],
+   "keywords": [
+    "Spain",
+    "bank levy",
+    "housing",
+    "tax"
+   ],
+   "companies": [],
+   "cov": 0.55,
+   "imp": 0.4,
+   "title": "Spain plans to extend bank levy through 2027",
+   "dek": "The proposal would keep a tax on banks in place for another year, with housing as its stated use.",
+   "body": [
+    "Spain's Prime Minister Pedro Sánchez said the government would approve an extension of the current bank levy to 2027 at Tuesday's cabinet meeting. He said the proceeds would fund housing policies. The announcement comes ahead of a snap election scheduled for November 29."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Spain to extend banking tax to fund housing policies, PM says",
+     "url": "https://www.reuters.com/business/finance/spain-extend-banking-tax-fund-housing-policies-pm-says-2026-11-21/"
+    }
+   ]
+  },
+  {
+   "id": "20261121-md-ecb-invites-groups-to-test-tokenized-dep",
+   "date": "2026-11-21",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Crypto",
+   "sentiment": "Neutral",
+   "themes": [
+    "Crypto",
+    "Regulation"
+   ],
+   "keywords": [
+    "ECB",
+    "Appia",
+    "tokenization",
+    "digital assets"
+   ],
+   "companies": [],
+   "cov": 0.35,
+   "imp": 0.3,
+   "title": "ECB invites groups to test tokenized deposits and securities",
+   "dek": "The ECB is seeking industry participants for tests exploring how tokenized assets and payments could operate in Europe.",
+   "body": [
+    "The European Central Bank has invited financial-market groups to take part in its Appia initiative on tokenized finance. The programme covers tokenized deposits and payments, tokenized securities, and shared network governance; applications for the initial experiments are due by December 11."
+   ],
+   "sources": [
+    {
+     "pub": "Ground News",
+     "title": "ECB Seeks Partners for Tokenized Deposits and Securities",
+     "url": "https://ground.news/article/ecb-seeks-partners-tokenized-deposits-securities-tests"
+    }
+   ]
+  },
+  {
+   "id": "20261121-md-wall-street-rout-pushes-the-s-p-500-and-",
+   "date": "2026-11-21",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Growth",
+    "Tech"
+   ],
+   "keywords": [
+    "S&P 500",
+    "Dow",
+    "Nasdaq",
+    "correction"
+   ],
+   "companies": [],
+   "cov": 0.9,
+   "imp": 0.95,
+   "title": "Wall Street rout pushes the S&P 500 and Dow into correction territory",
+   "dek": "The selloff extended the retreat from technology and AI-related shares into a broad decline in US equities.",
+   "body": [
+    "US stocks sold off sharply on Friday, with the S&P 500 down 3.70% to 6,910.42 and the Dow down 1.93% to 48,147.33. The Nasdaq Composite fell 5.28% to 22,617.73. Reuters reported that both the S&P 500 and Dow were more than 10% below their record closing highs, putting them in correction territory."
+   ],
+   "sources": [
+    {
+     "pub": "Moneycontrol",
+     "title": "Wall Street ends sharply lower on AI selloff, S&P 500, Dow in correction",
+     "url": "https://www.moneycontrol.com/news/business/stocks/wall-street-ends-sharply-lower-on-ai-selloff-s-p-500-dow-in-correction-14085938.html"
+    },
+    {
+     "pub": "Reuters",
+     "title": "AI tech rout prompts US investors to rush into value stocks",
+     "url": "https://www.reuters.com/business/finance/ai-tech-rout-prompts-us-investors-rush-into-value-stocks-2026-11-20/"
+    }
+   ]
+  },
+  {
+   "id": "20261121-md-anthropic-falls-after-its-record-setting",
+   "date": "2026-11-21",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "AI",
+    "Earnings"
+   ],
+   "keywords": [
+    "Anthropic",
+    "IPO",
+    "AI",
+    "shares"
+   ],
+   "companies": [
+    {
+     "name": "Anthropic",
+     "ticker": "ANT.O",
+     "move": -13
+    }
+   ],
+   "cov": 0.75,
+   "imp": 0.65,
+   "title": "Anthropic falls after its record-setting IPO debut",
+   "dek": "The post-IPO drop added to investor concerns about AI valuations and the returns on large infrastructure spending.",
+   "body": [
+    "Anthropic shares fell sharply in early US trading on Friday, reaching $85 by 12:20 p.m. ET, Reuters reported, after closing at $97 on their first day. The company sold 980 million shares at $83 apiece in its IPO, and the early fall left investors who bought in the market after the debut facing losses."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Anthropic retail traders face losses as shares dive 13% the day after debut",
+     "url": "https://www.reuters.com/business/finance/anthropic-retail-traders-face-losses-shares-dive-13-day-after-debut-2026-11-20/"
+    }
+   ]
+  },
+  {
+   "id": "20261121-md-bitcoin-drops-below-60-000-as-risk-asset",
+   "date": "2026-11-21",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Crypto",
+   "sentiment": "Negative",
+   "themes": [
+    "Crypto",
+    "Growth"
+   ],
+   "keywords": [
+    "Bitcoin",
+    "Ether",
+    "risk assets",
+    "selloff"
+   ],
+   "companies": [],
+   "cov": 0.8,
+   "imp": 0.7,
+   "title": "Bitcoin drops below $60,000 as risk assets sell off",
+   "dek": "The crypto pullback accompanied a wider retreat in risk assets rather than a crypto-specific catalyst identified in the report.",
+   "body": [
+    "Bitcoin fell below $60,000 on Friday for the first time since July, Reuters reported, and was last down 3.45% at $59,381. Ether was down 5.23% at $1,648.91. Reuters linked the decline to pressure on risk assets amid concerns over AI valuations and higher borrowing costs."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Bitcoin falls below $60,000 level",
+     "url": "https://www.reuters.com/technology/bitcoin-falls-below-60000-level-2026-11-20/"
+    }
+   ]
+  },
+  {
+   "id": "20261121-md-trump-says-us-will-penalize-firms-buildi",
+   "date": "2026-11-21",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "AI",
+    "Regulation"
+   ],
+   "keywords": [
+    "data centres",
+    "AI",
+    "Trump",
+    "investment"
+   ],
+   "companies": [],
+   "cov": 0.6,
+   "imp": 0.45,
+   "title": "Trump says US will penalize firms building data centres abroad",
+   "dek": "The proposal introduces policy uncertainty for companies planning data-centre investment outside the United States.",
+   "body": [
+    "US President Donald Trump said on Friday that the United States would penalize American companies that build data centres overseas. Reuters reported that Trump described the move as intended to help the US AI sector compete with China; the report did not specify the form or scale of the penalties."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Trump says US to penalize firms building data centers abroad",
+     "url": "https://www.reuters.com/technology/trump-says-us-penalize-firms-building-data-centers-abroad-2026-11-20/"
+    }
+   ]
+  },
+  {
+   "id": "20261121-md-france-nominates-laurence-boone-for-ecb-",
+   "date": "2026-11-21",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Rates",
+   "sentiment": "Neutral",
+   "themes": [
+    "Rates",
+    "Inflation"
+   ],
+   "keywords": [
+    "ECB",
+    "Laurence Boone",
+    "markets portfolio",
+    "appointments"
+   ],
+   "companies": [],
+   "cov": 0.5,
+   "imp": 0.35,
+   "title": "France nominates Laurence Boone for ECB executive board",
+   "dek": "The appointment comes as the ECB faces inflation concerns and the prospect of renewed market turbulence linked to French political uncertainty.",
+   "body": [
+    "France nominated economist Laurence Boone to the European Central Bank's executive board on Friday, Reuters reported. Boone is expected to take the markets portfolio as the ECB prepares for a rapid succession of senior-role changes, including the president and chief economist."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "France, Germany to take key ECB roles, with Spain set for presidency",
+     "url": "https://www.reuters.com/business/finance/france-germany-take-key-ecb-roles-with-spain-set-presidency-2026-11-20/"
+    }
+   ]
+  },
+  {
+   "id": "20261121-md-us-regional-factory-surveys-lose-momentu",
+   "date": "2026-11-21",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Rates",
+   "sentiment": "Negative",
+   "themes": [
+    "Growth",
+    "Labour market"
+   ],
+   "keywords": [
+    "US data",
+    "manufacturing",
+    "New York Fed",
+    "Philadelphia Fed"
+   ],
+   "companies": [],
+   "cov": 0.2,
+   "imp": 0.35,
+   "title": "US regional factory surveys lose momentum in November",
+   "dek": "The weaker regional readings added to the week's signs of softer US activity, though they were not Saturday releases.",
+   "body": [
+    "The New York Fed's manufacturing index fell to 7.8 in November from 25.5 in October, while the Philadelphia Fed's index declined to 6.3 from 20.9, according to figures reported in a Saturday market recap. Both readings remained above zero, but the declines pointed to a loss of momentum in the two regional surveys."
+   ],
+   "sources": [
+    {
+     "pub": "Note.com",
+     "title": "US Market Report November 21, 2026",
+     "url": "https://note.com/hirokimiyano/n/nec7c92a9e358?hl=en"
+    }
+   ]
+  },
+  {
+   "id": "20261121-md-investors-seek-treasuries-and-value-stoc",
+   "date": "2026-11-21",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Commodities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Rates",
+    "Tech"
+   ],
+   "keywords": [
+    "Treasuries",
+    "value stocks",
+    "AI spending",
+    "risk aversion"
+   ],
+   "companies": [],
+   "cov": 0.7,
+   "imp": 0.6,
+   "title": "Investors seek Treasuries and value stocks amid AI-sector rout",
+   "dek": "The rotation away from high-priced technology shares underscored the market's changing appetite for risk.",
+   "body": [
+    "Reuters reported on Friday that investors moved into Treasury notes and lower-priced shares outside technology as US equities sold off. The shift reflected concern about whether a slowing buildout of AI infrastructure could weigh on growth, alongside rising inflation concerns and expectations of higher borrowing costs."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "AI tech rout prompts US investors to rush into value stocks",
+     "url": "https://www.reuters.com/business/finance/ai-tech-rout-prompts-us-investors-rush-into-value-stocks-2026-11-20/"
+    }
+   ]
+  },
+  {
+   "id": "20261121-md-no-us-pre-market-or-first-hour-trading-o",
+   "date": "2026-11-21",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Growth",
+    "Tech"
+   ],
+   "keywords": [
+    "US markets",
+    "Saturday",
+    "trading hours",
+    "Friday close"
+   ],
+   "companies": [],
+   "cov": 0.2,
+   "imp": 0.1,
+   "title": "No US pre-market or first-hour trading on Saturday",
+   "dek": "Saturday's edition has no fresh US trading session to report; Friday's close remains the latest market reference.",
+   "body": [
+    "The US stock market was closed on Saturday, so there was no Saturday first hour of trading or US pre-market session. The latest available session in the sources was Friday, when the major indexes fell sharply and technology shares were under particular pressure."
+   ],
+   "sources": [
+    {
+     "pub": "WeGetFunded",
+     "title": "Wall Street Correction Territory: S&P 500 Falls 3.7%",
+     "url": "https://wegetfunded.com/en/blog/wall-street-correction-territory-2e06de/"
+    }
+   ]
+  },
   {
    "id": "20261113-pm-fed-officials-signal-further-rate-rises-",
    "date": "2026-11-13",
@@ -73,7 +501,12 @@
       168.89,
       173.73,
       166.19,
-      162.775
+      162.85,
+      156.14,
+      155.46,
+      150.96,
+      145.98,
+      125.53
      ],
      "dates": [
       "2026-11-06",
@@ -81,7 +514,12 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -249,7 +687,12 @@
       93.66,
       101.08,
       97.75,
-      108.55
+      108.72,
+      100.99,
+      104.18,
+      94.15,
+      86.96,
+      82.67
      ],
      "dates": [
       "2026-11-06",
@@ -257,7 +700,12 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -272,7 +720,12 @@
       533.16,
       521.13,
       523,
-      525.13
+      523.88,
+      517.99,
+      506.24,
+      508.29,
+      498.3,
+      484.52
      ],
      "dates": [
       "2026-11-06",
@@ -280,7 +733,12 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -336,7 +794,12 @@
       103.07,
       106.67,
       106.1,
-      137.38
+      135.66,
+      130.55,
+      129.73,
+      137.88,
+      134.56,
+      124.67
      ],
      "dates": [
       "2026-11-06",
@@ -344,7 +807,12 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -476,7 +944,12 @@
       73720.1172,
       73964.4688,
       71342.9688,
-      68885.2734
+      68249.2734,
+      64128.0508,
+      65305.0625,
+      64855.8438,
+      64893.9453,
+      62987.2656
      ],
      "dates": [
       "2026-11-08",
@@ -484,7 +957,12 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -499,7 +977,12 @@
       2050.1809,
       2055.8762,
       2016.8297,
-      1948.24
+      1927.5889,
+      1769.1205,
+      1835.4952,
+      1819.2759,
+      1822.9613,
+      1774.7491
      ],
      "dates": [
       "2026-11-08",
@@ -507,7 +990,12 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -760,7 +1248,12 @@
       724.8,
       736.2,
       739.6,
-      764.8
+      764.8,
+      762,
+      750.2,
+      742.6,
+      738.4,
+      736.2
      ],
      "dates": [
       "2026-11-06",
@@ -768,7 +1261,12 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -824,7 +1322,12 @@
       823.8,
       835.4,
       830.6,
-      894.4
+      894.4,
+      882.8,
+      848,
+      834.4,
+      816.4,
+      831.6
      ],
      "dates": [
       "2026-11-06",
@@ -832,7 +1335,12 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -888,7 +1396,12 @@
       134,
       133,
       134,
-      129
+      129,
+      126.5,
+      123,
+      121.5,
+      119,
+      118
      ],
      "dates": [
       "2026-11-06",
@@ -896,7 +1409,12 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -952,7 +1470,12 @@
       168.89,
       173.73,
       166.19,
-      162.77
+      162.85,
+      156.14,
+      155.46,
+      150.96,
+      145.98,
+      125.53
      ],
      "dates": [
       "2026-11-06",
@@ -960,7 +1483,12 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1016,7 +1544,12 @@
       678.5,
       681.5,
       696,
-      702
+      702,
+      702,
+      698.5,
+      705,
+      696.5,
+      690.5
      ],
      "dates": [
       "2026-11-06",
@@ -1024,7 +1557,12 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -1082,7 +1620,11 @@
       168.89,
       173.73,
       166.19,
-      162.775
+      162.85,
+      156.14,
+      155.46,
+      150.96,
+      145.98
      ],
      "dates": [
       "2026-11-05",
@@ -1091,7 +1633,11 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1144,7 +1690,11 @@
       168.89,
       173.73,
       166.19,
-      162.77
+      162.85,
+      156.14,
+      155.46,
+      150.96,
+      145.98
      ],
      "dates": [
       "2026-11-05",
@@ -1153,7 +1703,11 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1247,7 +1801,11 @@
       98.15,
       100.76,
       102.01,
-      95.665
+      95.64,
+      94.52,
+      95.11,
+      97.18,
+      94.7
      ],
      "dates": [
       "2026-11-05",
@@ -1256,7 +1814,11 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1309,7 +1871,11 @@
       372.53,
       395.08,
       380.95,
-      369.67
+      370.5,
+      350.25,
+      349.23,
+      352.3,
+      338.93
      ],
      "dates": [
       "2026-11-05",
@@ -1318,7 +1884,11 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1405,7 +1975,11 @@
       271.55,
       277,
       281.7,
-      279.4
+      279.4,
+      272.55,
+      269.8,
+      266,
+      266.9
      ],
      "dates": [
       "2026-11-05",
@@ -1414,7 +1988,11 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -1430,7 +2008,11 @@
       149.35,
       151.6,
       148.15,
-      149.6
+      149.6,
+      149.7,
+      150.75,
+      149.5,
+      148.4
      ],
      "dates": [
       "2026-11-05",
@@ -1439,7 +2021,11 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -1497,7 +2083,11 @@
       121.07,
       122.35,
       114.41,
-      112.27
+      111.62,
+      103.03,
+      96.5,
+      90.32,
+      86.13
      ],
      "dates": [
       "2026-11-05",
@@ -1506,7 +2096,11 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1594,7 +2188,11 @@
       134,
       154.69,
       128.64,
-      116.93
+      115.88,
+      107.13,
+      106.035,
+      106.96,
+      96.92
      ],
      "dates": [
       "2026-11-05",
@@ -1603,7 +2201,11 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1726,7 +2328,10 @@
       48.73,
       60.77,
       56.6,
-      53.3996
+      53.13,
+      49.88,
+      49.89,
+      47.83
      ],
      "dates": [
       "2026-11-04",
@@ -1736,7 +2341,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1794,7 +2402,10 @@
       48.73,
       60.77,
       56.6,
-      53.405
+      53.13,
+      49.88,
+      49.89,
+      47.83
      ],
      "dates": [
       "2026-11-04",
@@ -1804,7 +2415,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1862,7 +2476,10 @@
       501.62,
       551.72,
       545.14,
-      527.955
+      528.29,
+      499,
+      504.4,
+      515.9
      ],
      "dates": [
       "2026-11-04",
@@ -1872,7 +2489,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1882,14 +2502,17 @@
      "ticker": "SNDK",
      "move": 0,
      "series": [
-      1037.4,
-      806.43,
-      835.06,
-      886.51,
-      859.99,
-      977.69,
-      937.46,
-      884.88
+      129.675,
+      100.8037,
+      104.3825,
+      110.8138,
+      107.4987,
+      122.2113,
+      117.1825,
+      110.6263,
+      101.1387,
+      99.655,
+      97.0275
      ],
      "dates": [
       "2026-11-04",
@@ -1899,7 +2522,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1916,7 +2542,10 @@
       725.11,
       811.3,
       798.44,
-      779.82
+      778.31,
+      719.02,
+      712.42,
+      705.27
      ],
      "dates": [
       "2026-11-04",
@@ -1926,7 +2555,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1979,7 +2611,10 @@
       2.66,
       3.67,
       3.35,
-      3.497
+      3.5,
+      3.61,
+      3.67,
+      3.59
      ],
      "dates": [
       "2026-11-04",
@@ -1989,7 +2624,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -2042,7 +2680,10 @@
       7.87,
       9.97,
       8.74,
-      8.455
+      8.43,
+      8.23,
+      8.03,
+      8.32
      ],
      "dates": [
       "2026-11-04",
@@ -2052,7 +2693,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -2105,7 +2749,10 @@
       1.39,
       1.82,
       1.86,
-      1.825
+      1.83,
+      1.74,
+      1.64,
+      1.7
      ],
      "dates": [
       "2026-11-04",
@@ -2115,7 +2762,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -2168,7 +2818,10 @@
       25.09,
       25.86,
       24.45,
-      23.94
+      23.92,
+      23.03,
+      22.37,
+      21.8
      ],
      "dates": [
       "2026-11-04",
@@ -2178,7 +2831,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -2301,7 +2957,10 @@
       658.32,
       663.05,
       664.01,
-      664.14
+      664.14,
+      662.31,
+      650.72,
+      644.05
      ],
      "dates": [
       "2026-11-04",
@@ -2311,7 +2970,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -2328,7 +2990,10 @@
       119.84,
       132.76,
       132.52,
-      131.28
+      131.28,
+      128.98,
+      125,
+      126.66
      ],
      "dates": [
       "2026-11-04",
@@ -2338,7 +3003,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -2355,7 +3023,10 @@
       13.44,
       10.54,
       10.016,
-      10.1
+      10.1,
+      10.044,
+      9.175,
+      9.417
      ],
      "dates": [
       "2026-11-04",
@@ -2365,7 +3036,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -2454,7 +3128,10 @@
       48.73,
       60.77,
       56.6,
-      53.3996
+      53.13,
+      49.88,
+      49.89,
+      47.83
      ],
      "dates": [
       "2026-11-04",
@@ -2464,7 +3141,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -2481,7 +3161,10 @@
       168.89,
       173.73,
       166.19,
-      162.745
+      162.85,
+      156.14,
+      155.46,
+      150.96
      ],
      "dates": [
       "2026-11-04",
@@ -2491,7 +3174,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -2586,7 +3272,10 @@
       119.84,
       132.76,
       132.52,
-      131.28
+      131.28,
+      128.98,
+      125,
+      126.66
      ],
      "dates": [
       "2026-11-04",
@@ -2596,7 +3285,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -2649,7 +3341,10 @@
       198.6,
       191.05,
       198.25,
-      194.55
+      194.55,
+      194.55,
+      187.1,
+      181.95
      ],
      "dates": [
       "2026-11-04",
@@ -2659,7 +3354,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "DKK"
@@ -2717,7 +3415,10 @@
       58.14,
       59.2,
       59.24,
-      59.58
+      59.58,
+      59.26,
+      57.7,
+      57.72
      ],
      "dates": [
       "2026-11-04",
@@ -2727,7 +3428,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -2780,7 +3484,10 @@
       13.44,
       10.54,
       10.016,
-      10.1
+      10.1,
+      10.044,
+      9.175,
+      9.417
      ],
      "dates": [
       "2026-11-04",
@@ -2790,7 +3497,10 @@
       "2026-11-10",
       "2026-11-11",
       "2026-11-12",
-      "2026-11-13"
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18"
      ],
      "eventIndex": 5,
      "currency": "EUR"
