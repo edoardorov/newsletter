@@ -1,8 +1,470 @@
 {
- "today": "2026-11-21",
- "updated": "2026-11-21T14:56:00.467Z",
+ "today": "2026-11-22",
+ "updated": "2026-11-22T14:53:35.845Z",
  "edition": "MD",
  "stories": [
+  {
+   "id": "20261122-md-the-s-p-500-enters-correction-territory-",
+   "date": "2026-11-22",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Growth",
+    "Tech",
+    "Rates"
+   ],
+   "keywords": [
+    "S&P 500",
+    "correction",
+    "AI spending",
+    "VIX"
+   ],
+   "companies": [],
+   "cov": 0.95,
+   "imp": 0.9,
+   "title": "The S&P 500 enters correction territory as US selling deepens.",
+   "dek": "US equities are in correction territory as investors weigh AI spending and tighter monetary policy.",
+   "body": [
+    "The S&P 500 fell 11.6% from its October 6 record by Friday, entering correction territory for the first time since March 2025. Reuters reported that the index had fallen for seven consecutive sessions and that the Nasdaq had surrendered its 2026 gains.",
+    "Investors cited doubts about AI spending and the start of Federal Reserve rate hikes as sources of pressure. The VIX closed Friday at 35.89, its highest level since April 2025."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Correction or deeper reckoning? Investors seek signs US stock selling will abate",
+     "url": "https://www.reuters.com/business/finance/correction-or-deeper-reckoning-investors-seek-signs-us-stock-selling-will-abate-2026-11-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261122-md-the-snb-flags-concern-over-second-round-",
+   "date": "2026-11-22",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Rates",
+   "sentiment": "Negative",
+   "themes": [
+    "Inflation",
+    "Rates"
+   ],
+   "keywords": [
+    "SNB",
+    "Swiss inflation",
+    "December decision",
+    "second-round effects"
+   ],
+   "companies": [
+    {
+     "name": "Swiss National Bank",
+     "ticker": "SNBN.SW",
+     "move": 0,
+     "series": [
+      3070,
+      3070,
+      2990,
+      2990,
+      3020
+     ],
+     "dates": [
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
+     ],
+     "eventIndex": 5,
+     "currency": "CHF"
+    }
+   ],
+   "cov": 0.8,
+   "imp": 0.65,
+   "title": "The SNB flags concern over second-round effects as Swiss inflation rises.",
+   "dek": "The SNB says it is monitoring whether faster Swiss inflation broadens into other prices and costs.",
+   "body": [
+    "Swiss annual inflation accelerated to 1.5% in October from 1% in September, faster than expected but still inside the Swiss National Bank’s 0–2% price-stability range.",
+    "Vice Chairman Antoine Martin said the SNB was watching for second-round effects ahead of its next policy decision. The inflation surprise has raised expectations of a possible rate increase in December."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "SNB closely watching for second-round inflation effects, vice chairman tells paper",
+     "url": "https://www.reuters.com/business/finance/snb-closely-watching-second-round-inflation-effects-vice-chairman-tells-paper-2026-11-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261122-md-gulf-equities-retreat-as-regional-attack",
+   "date": "2026-11-22",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Geopolitics",
+    "Banking"
+   ],
+   "keywords": [
+    "Gulf markets",
+    "Saudi Arabia",
+    "Qatar",
+    "regional tensions"
+   ],
+   "companies": [
+    {
+     "name": "Al Rajhi Bank",
+     "ticker": "1120.SR",
+     "move": -2,
+     "series": [
+      63.95,
+      63,
+      63.05,
+      62.9,
+      62.65,
+      61.1
+     ],
+     "dates": [
+      "2026-11-12",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-22"
+     ],
+     "eventIndex": 5,
+     "currency": "SAR"
+    },
+    {
+     "name": "Saudi National Bank",
+     "ticker": "1180.SR",
+     "move": -1.8,
+     "series": [
+      39,
+      38.42,
+      38.6,
+      38.18,
+      37.62,
+      36.8
+     ],
+     "dates": [
+      "2026-11-12",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-22"
+     ],
+     "eventIndex": 5,
+     "currency": "SAR"
+    }
+   ],
+   "cov": 0.8,
+   "imp": 0.7,
+   "title": "Gulf equities retreat as regional attacks weigh on sentiment.",
+   "dek": "Regional attacks weighed on Gulf markets, with Saudi and Qatari shares leading declines.",
+   "body": [
+    "Most Gulf equity markets fell early Sunday as attacks and wider regional tensions weighed on sentiment. Saudi Arabia’s benchmark dropped 1.7%, while Qatar’s fell 1.5% and Bahrain’s slipped 0.4%.",
+    "Saudi bank stocks were among the drags: Al Rajhi Bank fell 2% and Saudi National Bank declined 1.8%. Bahrain said it had intercepted Iranian aerial attacks in recent days, one of which caused a fire at a civilian industrial facility."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Most Gulf bourses retreat as sporadic attacks continue",
+     "url": "https://www.reuters.com/world/middle-east/most-gulf-bourses-retreat-sporadic-attacks-continue-2026-11-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261122-md-china-s-exchanges-move-to-ease-margin-fi",
+   "date": "2026-11-22",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Growth",
+    "Regulation"
+   ],
+   "keywords": [
+    "China",
+    "margin financing",
+    "market support",
+    "ChiNext"
+   ],
+   "companies": [],
+   "cov": 0.85,
+   "imp": 0.65,
+   "title": "China’s exchanges move to ease margin financing and trading costs.",
+   "dek": "Chinese exchanges are easing margin rules and fees after a sharp equity-market decline.",
+   "body": [
+    "China’s Shanghai, Shenzhen and Beijing exchanges announced measures intended to support share prices, including reducing the minimum margin-financing ratio to 80% from 100%, effective November 30.",
+    "Shanghai and Shenzhen also announced fee reductions, while Shenzhen proposed market-making on its ChiNext board. The Shanghai Composite lost nearly 3% last week and hit a 16-month low, according to Reuters."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Chinese exchanges ease margin trading requirements to aid stock markets",
+     "url": "https://www.reuters.com/world/chinese-exchanges-ease-margin-trading-requirements-aid-stock-markets-2026-11-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261122-md-cop31-negotiations-risk-collapse-without",
+   "date": "2026-11-22",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Commodities",
+   "sentiment": "Negative",
+   "themes": [
+    "Energy",
+    "Geopolitics"
+   ],
+   "keywords": [
+    "COP31",
+    "energy transition",
+    "carbon capture",
+    "climate finance"
+   ],
+   "companies": [],
+   "cov": 0.85,
+   "imp": 0.45,
+   "title": "COP31 negotiations risk collapse without a political deal.",
+   "dek": "The climate summit’s unresolved energy and funding disputes leave an agreement in doubt.",
+   "body": [
+    "COP31 talks in Antalya remained at risk of ending without agreement on Sunday, as countries disagreed over the pace of the clean-energy transition, carbon capture and financial support for developing nations.",
+    "Reuters reported that the summit president said there would be no new draft of the deal, raising the prospect that the negotiations could fail to produce a political agreement."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "COP31 climate talks set to collapse without political deal",
+     "url": "https://www.reuters.com/sustainability/cop/cop31-climate-talks-set-collapse-without-political-deal-2026-11-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261122-md-a-russian-cargo-ship-remains-on-fire-aft",
+   "date": "2026-11-22",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Commodities",
+   "sentiment": "Negative",
+   "themes": [
+    "Geopolitics"
+   ],
+   "keywords": [
+    "Baltic Sea",
+    "cargo ship",
+    "drone attack",
+    "Finland"
+   ],
+   "companies": [],
+   "cov": 0.75,
+   "imp": 0.35,
+   "title": "A Russian cargo ship remains on fire after a drone strike in the Baltic.",
+   "dek": "The fire on a drone-struck Russian cargo vessel continued as response efforts proceeded.",
+   "body": [
+    "A Russian cargo ship struck by drones in the Baltic Sea remained on fire overnight, Finland’s coast guard said Sunday, as efforts continued to put out the blaze.",
+    "The incident adds to geopolitical risk in the region; the report did not quantify any effect on commodity prices."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Russian cargo ship still on fire off Finland after attack",
+     "url": "https://www.reuters.com/world/europe/russian-cargo-ship-still-fire-off-finland-after-attack-2026-11-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261122-md-the-snb-says-exchange-rate-swings-remain",
+   "date": "2026-11-22",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "FX",
+   "sentiment": "Neutral",
+   "themes": [
+    "FX",
+    "Rates"
+   ],
+   "keywords": [
+    "Swiss franc",
+    "safe haven",
+    "SNB",
+    "exchange rates"
+   ],
+   "companies": [
+    {
+     "name": "Swiss National Bank",
+     "ticker": "SNBN.SW",
+     "move": 0,
+     "series": [
+      3070,
+      3070,
+      2990,
+      2990,
+      3020
+     ],
+     "dates": [
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
+     ],
+     "eventIndex": 5,
+     "currency": "CHF"
+    }
+   ],
+   "cov": 0.65,
+   "imp": 0.4,
+   "title": "The SNB says exchange-rate swings remain its main risk.",
+   "dek": "The SNB vice chairman highlighted currency swings as a key risk for Switzerland.",
+   "body": [
+    "SNB Vice Chairman Antoine Martin said the Swiss franc remained a safe-haven currency and identified exchange-rate fluctuations between the franc, dollar and euro as the bank’s main risk.",
+    "He said the franc had strengthened sharply in October amid market volatility, higher energy prices and concerns about French public debt."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "SNB closely watching for second-round inflation effects, vice chairman tells paper",
+     "url": "https://www.reuters.com/business/finance/snb-closely-watching-second-round-inflation-effects-vice-chairman-tells-paper-2026-11-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261122-md-the-snb-backs-switzerland-s-proposed-tou",
+   "date": "2026-11-22",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Banking",
+    "Regulation"
+   ],
+   "keywords": [
+    "UBS",
+    "capital rules",
+    "Swiss banking",
+    "regulation"
+   ],
+   "companies": [
+    {
+     "name": "UBS Group",
+     "ticker": "UBS",
+     "move": 0,
+     "series": [
+      47.61,
+      46.56,
+      45.65,
+      45.02,
+      43.32
+     ],
+     "dates": [
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.7,
+   "imp": 0.5,
+   "title": "The SNB backs Switzerland’s proposed tougher capital rules for UBS.",
+   "dek": "The SNB vice chairman backed tougher capital requirements for UBS’s foreign subsidiaries.",
+   "body": [
+    "The SNB’s Martin reiterated support for a Swiss government proposal requiring UBS to fully capitalize its foreign subsidiaries, part of a regulatory overhaul after Credit Suisse’s 2023 collapse.",
+    "UBS has described the proposal as excessive and a threat to its competitiveness, Reuters reported. Martin said a possible move of the bank’s headquarters to the US was a matter for UBS management."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "SNB closely watching for second-round inflation effects, vice chairman tells paper",
+     "url": "https://www.reuters.com/business/finance/snb-closely-watching-second-round-inflation-effects-vice-chairman-tells-paper-2026-11-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261122-md-investors-search-for-signs-the-us-sellof",
+   "date": "2026-11-22",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Growth",
+    "Rates"
+   ],
+   "keywords": [
+    "US stocks",
+    "Federal Reserve",
+    "Thanksgiving",
+    "market sentiment"
+   ],
+   "companies": [],
+   "cov": 0.85,
+   "imp": 0.75,
+   "title": "Investors search for signs the US selloff is nearing a floor.",
+   "dek": "Investors are looking for a market floor amid fragile sentiment and concern about further Fed tightening.",
+   "body": [
+    "Reuters said investors were watching for signs that US equities could stabilize after the selloff, but sentiment remained fragile. The S&P 500’s seven-session losing streak was its longest since the start of the coronavirus pandemic.",
+    "The next US trading week has fewer sessions because of Thanksgiving on Thursday. The Federal Reserve’s December 8–9 meeting is also in focus, with investors weighing the prospect of further rate increases."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Correction or deeper reckoning? Investors seek signs US stock selling will abate",
+     "url": "https://www.reuters.com/business/finance/correction-or-deeper-reckoning-investors-seek-signs-us-stock-selling-will-abate-2026-11-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261122-md-bitcoin-rebounds-above-60-000-after-a-tw",
+   "date": "2026-11-22",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "Global",
+   "asset": "Crypto",
+   "sentiment": "Neutral",
+   "themes": [
+    "Crypto"
+   ],
+   "keywords": [
+    "Bitcoin",
+    "crypto",
+    "risk appetite",
+    "selloff"
+   ],
+   "companies": [],
+   "cov": 0.75,
+   "imp": 0.7,
+   "title": "Bitcoin rebounds above $60,000 after a two-year low.",
+   "dek": "Bitcoin rebounded above $60,000 after breaking to its lowest level since September 2024.",
+   "body": [
+    "Bitcoin fell below $57,742 on Friday, its lowest level since September 2024, before rising about 2.14% to $60,192.07 on Saturday, Reuters reported.",
+    "US markets were closed Sunday, and the available reports did not establish a fresh Sunday price catalyst. The sharp rebound followed the weekend low, but crypto remained exposed to the broader risk-asset selloff."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Bitcoin rises over 2% to more than $60,000",
+     "url": "https://www.reuters.com/business/bitcoin-rises-over-2-more-than-60000-2026-11-21/"
+    }
+   ]
+  },
   {
    "id": "20261121-md-intesa-launches-34-5-billion-offer-for-m",
    "date": "2026-11-21",
