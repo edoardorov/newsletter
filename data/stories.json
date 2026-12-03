@@ -1,8 +1,673 @@
 {
- "today": "2026-11-22",
- "updated": "2026-11-22T14:53:35.845Z",
- "edition": "MD",
+ "today": "2026-12-03",
+ "updated": "2026-12-03T20:32:52.202Z",
+ "edition": "PM",
  "stories": [
+  {
+   "id": "20261203-pm-bitcoin-slumps-to-a-two-year-low-as-quan",
+   "date": "2026-12-03",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Crypto",
+   "sentiment": "Negative",
+   "themes": [
+    "Crypto",
+    "Tech",
+    "Regulation"
+   ],
+   "keywords": [
+    "Bitcoin",
+    "quantum computing",
+    "cryptography",
+    "digital assets"
+   ],
+   "companies": [],
+   "cov": 0.95,
+   "imp": 0.95,
+   "title": "Bitcoin slumps to a two-year low as quantum-security fears unsettle crypto markets.",
+   "dek": "A cryptography warning sent Bitcoin to a two-year low, though no attack on the network has been demonstrated.",
+   "body": [
+    "Bitcoin fell as much as 14% to below $50,800, its lowest level in more than two years, before recovering somewhat, Bloomberg reported. The sell-off followed US security warnings and a joint call by major technology firms to accelerate adoption of post-quantum cryptography.",
+    "The warnings concern potential future risks to encryption; Reuters reported that no practical attack on Bitcoin had been publicly demonstrated."
+   ],
+   "sources": [
+    {
+     "pub": "Bloomberg",
+     "title": "Bitcoin Hits Two-Year Low as AI, Quantum Concerns Rattle Crypto",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-falls-toward-56-000-as-crypto-remains-under-pressure?itm_source=record&itm_campaign=Crypto&itm_content=Quantum_Fears_Rattle_Bitcoin-0"
+    },
+    {
+     "pub": "Reuters",
+     "title": "Crypto prices sink as US tech companies sound quantum-security alarm",
+     "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
+    }
+   ]
+  },
+  {
+   "id": "20261203-pm-iran-s-tanker-mine-claim-raises-gulf-shi",
+   "date": "2026-12-03",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Commodities",
+   "sentiment": "Negative",
+   "themes": [
+    "Geopolitics",
+    "Energy",
+    "Commodities"
+   ],
+   "keywords": [
+    "Hormuz",
+    "tanker",
+    "Iran",
+    "oil"
+   ],
+   "companies": [],
+   "cov": 0.88,
+   "imp": 0.8,
+   "title": "Iran’s tanker-mine claim raises Gulf shipping concerns as oil slips.",
+   "dek": "An Iranian claim of a tanker mine strike kept shipping risks in focus, while oil eased on supply concerns.",
+   "body": [
+    "Iran’s Revolutionary Guards said an oil tanker caught fire after striking a sea mine while trying to leave the Strait of Hormuz. The Guards did not identify the vessel or provide further details, and the account was not independently verified in Reuters’ report.",
+    "The incident added to concern about Gulf shipping, although Reuters reported that oil prices later fell as US inventory growth and record output countered supply worries."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz",
+     "url": "https://www.reuters.com/world/middle-east/irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz-2026-12-03/"
+    },
+    {
+     "pub": "Reuters",
+     "title": "Oil falls nearly $2 as market weighs mounting supply and Gulf tanker attacks",
+     "url": "https://www.star-telegram.com/news/business/article318369496.html"
+    }
+   ]
+  },
+  {
+   "id": "20261203-pm-cybersecurity-shares-jump-as-wall-street",
+   "date": "2026-12-03",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Tech",
+    "AI",
+    "Geopolitics"
+   ],
+   "keywords": [
+    "Wall Street",
+    "cybersecurity",
+    "Nvidia",
+    "indices"
+   ],
+   "companies": [
+    {
+     "name": "Nvidia",
+     "ticker": "NVDA",
+     "move": -1.2,
+     "series": [
+      149.3,
+      150.49,
+      152.55,
+      156.67,
+      151.72,
+      149.975
+     ],
+     "dates": [
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Palo Alto Networks",
+     "ticker": "PANW",
+     "move": 15,
+     "series": [
+      356.14,
+      366.76,
+      403.96,
+      397.57,
+      404.58,
+      465.485
+     ],
+     "dates": [
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "CrowdStrike",
+     "ticker": "CRWD",
+     "move": 15,
+     "series": [
+      209.3,
+      217.2,
+      235.24,
+      232.97,
+      239.25,
+      274.68
+     ],
+     "dates": [
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Zscaler",
+     "ticker": "ZS",
+     "move": 15,
+     "series": [
+      230.86,
+      239.49,
+      260.46,
+      257.89,
+      264.94,
+      305.63
+     ],
+     "dates": [
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.85,
+   "imp": 0.75,
+   "title": "Cybersecurity shares jump as Wall Street closes mixed and Nvidia slips.",
+   "dek": "Cybersecurity stocks surged while the major US indexes ended mixed, with Nvidia lower after congressional scrutiny.",
+   "body": [
+    "US shares finished mixed, according to Reuters: the S&P 500 was down 0.02% at 7,399.43, the Nasdaq gained 0.20% to 24,738.96 and the Dow fell 0.23% to 51,139.80.",
+    "Cybersecurity shares rallied on demand expectations linked to the encryption warning, with Palo Alto Networks, CrowdStrike and Zscaler each up around 15%. Nvidia was down 1.2% as its chief executive faced questions from US senators."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters via StreetInsider",
+     "title": "Wall Street mixed after senators grill Nvidia CEO",
+     "url": "https://www.streetinsider.com/Market+Check/Wall+Street+mixed+after+senators+grill+Nvidia+CEO/27430831.html"
+    }
+   ]
+  },
+  {
+   "id": "20261203-pm-us-private-hiring-misses-expectations-as",
+   "date": "2026-12-03",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Rates",
+   "sentiment": "Negative",
+   "themes": [
+    "Labour market",
+    "Growth",
+    "Rates"
+   ],
+   "keywords": [
+    "ADP",
+    "jobs",
+    "payrolls",
+    "Federal Reserve"
+   ],
+   "companies": [],
+   "cov": 0.55,
+   "imp": 0.55,
+   "title": "US private hiring misses expectations as investors await payrolls.",
+   "dek": "Private hiring came in slightly below expectations ahead of Friday’s US jobs report.",
+   "body": [
+    "US private-sector payrolls increased by 76,000 in November, below the 80,000 consensus cited in a market report. October’s increase was revised down to 67,000 from 86,000.",
+    "Investors were looking ahead to Friday’s non-farm payrolls report and the Federal Reserve’s next policy meeting."
+   ],
+   "sources": [
+    {
+     "pub": "BPI Wealth",
+     "title": "The Morning View",
+     "url": "https://www.bpi.com.ph/content/dam/bpi-wealth/the-morning-view-pdfs/2026/12-december/The%20Morning%20View%2020261203.pdf"
+    },
+    {
+     "pub": "Reuters",
+     "title": "Wall St futures fall as investors await Huang's Senate hearing",
+     "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+    }
+   ]
+  },
+  {
+   "id": "20261203-pm-senators-press-nvidia-s-huang-over-ai-ch",
+   "date": "2026-12-03",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "AI",
+    "Tech",
+    "Regulation"
+   ],
+   "keywords": [
+    "Nvidia",
+    "China",
+    "AI chips",
+    "Senate"
+   ],
+   "companies": [
+    {
+     "name": "Nvidia",
+     "ticker": "NVDA",
+     "move": -1.2,
+     "series": [
+      149.3,
+      150.49,
+      152.55,
+      156.67,
+      151.72,
+      149.975
+     ],
+     "dates": [
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.8,
+   "imp": 0.65,
+   "title": "Senators press Nvidia’s Huang over AI-chip flows to China.",
+   "dek": "A Senate hearing put Nvidia’s China chip sales and export oversight under scrutiny.",
+   "body": [
+    "Nvidia CEO Jensen Huang faced questions at a public Senate hearing over the company’s chip dealings with China and whether advanced AI processors had been diverted there, according to reporting on the hearing.",
+    "The congressional scrutiny added to investor focus on export controls and the outlook for AI-chip demand."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters via Swil-News",
+     "title": "Nvidia's Jensen Huang testifies publicly before the Senate as lawmakers press on AI chip flows to China",
+     "url": "https://news.supwil.com/en/news/general/2026-12-03"
+    },
+    {
+     "pub": "Reuters via StreetInsider",
+     "title": "Wall Street mixed after senators grill Nvidia CEO",
+     "url": "https://www.streetinsider.com/Market+Check/Wall+Street+mixed+after+senators+grill+Nvidia+CEO/27430831.html"
+    }
+   ]
+  },
+  {
+   "id": "20261203-pm-european-shares-finish-marginally-higher",
+   "date": "2026-12-03",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Growth",
+    "Tech",
+    "Banking"
+   ],
+   "keywords": [
+    "STOXX 600",
+    "DAX",
+    "CAC 40",
+    "European shares"
+   ],
+   "companies": [],
+   "cov": 0.65,
+   "imp": 0.35,
+   "title": "European shares finish marginally higher as chipmakers support the market.",
+   "dek": "European benchmarks edged higher as chip and industrial shares offset weakness elsewhere.",
+   "body": [
+    "European equities ended little changed. The STOXX 600 rose 0.11% to 656.76, while Germany’s DAX gained 0.10% and France’s CAC 40 rose 0.08%, according to CNBC data cited by MLQ.",
+    "Technology and industrial shares lent support, while banks weakened. The session followed a broader rally the previous day, with investors also watching the upcoming US jobs data."
+   ],
+   "sources": [
+    {
+     "pub": "MLQ.ai",
+     "title": "European stocks end flat as banks slide and chipmakers rally",
+     "url": "https://mlq.ai/news/european-stocks-end-flat-as-banks-slide-and-chipmakers-rally/"
+    },
+    {
+     "pub": "Reuters via Sacramento Bee",
+     "title": "STOXX 600 edges higher as tech, industrials lend support; Huang testimony awaited",
+     "url": "https://www.sacbee.com/news/nation-world/national/article318372264.html"
+    }
+   ]
+  },
+  {
+   "id": "20261203-pm-oil-falls-as-us-supply-growth-offsets-ri",
+   "date": "2026-12-03",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Commodities",
+   "sentiment": "Negative",
+   "themes": [
+    "Commodities",
+    "Energy",
+    "Geopolitics"
+   ],
+   "keywords": [
+    "Brent",
+    "WTI",
+    "inventories",
+    "Gulf"
+   ],
+   "companies": [],
+   "cov": 0.75,
+   "imp": 0.65,
+   "title": "Oil falls as US supply growth offsets risks to Gulf shipping.",
+   "dek": "US supply growth outweighed Gulf shipping risks, pulling crude lower.",
+   "body": [
+    "Brent crude fell nearly $2, or about 2%, to $93.39 a barrel and US West Texas Intermediate dropped $2.20, or 2.5%, to $84.79, Reuters reported at 1822 GMT.",
+    "A build-up in US inventories and record output outweighed concerns about Iranian attacks on Gulf shipping, though those risks continued to support prices."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters via The Star-Telegram",
+     "title": "Oil falls nearly $2 as market weighs mounting supply and Gulf tanker attacks",
+     "url": "https://www.star-telegram.com/news/business/article318369496.html"
+    }
+   ]
+  },
+  {
+   "id": "20261203-pm-salesforce-forecast-disappoints-as-snowf",
+   "date": "2026-12-03",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Earnings",
+    "AI",
+    "Tech"
+   ],
+   "keywords": [
+    "Salesforce",
+    "Snowflake",
+    "guidance",
+    "AI"
+   ],
+   "companies": [
+    {
+     "name": "Salesforce",
+     "ticker": "CRM",
+     "move": -8.8,
+     "series": [
+      197.21,
+      198.21,
+      193.56,
+      194.49,
+      192.37,
+      181.6
+     ],
+     "dates": [
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Snowflake",
+     "ticker": "SNOW",
+     "move": 5.3,
+     "series": [
+      267.72,
+      276.29,
+      291.21,
+      299.72,
+      298.75,
+      288.175
+     ],
+     "dates": [
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.8,
+   "imp": 0.65,
+   "title": "Salesforce forecast disappoints as Snowflake raises its outlook.",
+   "dek": "A cautious Salesforce forecast weighed on its shares, while Snowflake gained after lifting its outlook.",
+   "body": [
+    "Salesforce shares fell 8.8% in premarket trading after the company’s fourth-quarter revenue forecast came in below analysts’ expectations, Reuters reported. The company forecast revenue of $12.14 billion to $12.29 billion, versus a $12.34 billion consensus.",
+    "Snowflake moved the other way, rising 5.3% in premarket trading after raising its fiscal 2027 product-revenue forecast following 43% third-quarter revenue growth. The companies’ moves reflected investor selectivity around AI-related returns."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Salesforce tumbles, Snowflake surges as investors weigh AI payoffs",
+     "url": "https://www.reuters.com/business/salesforce-tumbles-snowflake-surges-investors-weigh-ai-payoffs-2026-12-03/"
+    }
+   ]
+  },
+  {
+   "id": "20261203-pm-retail-earnings-beat-at-dollar-general-a",
+   "date": "2026-12-03",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Earnings",
+    "Consumer"
+   ],
+   "keywords": [
+    "retail",
+    "earnings",
+    "consumer",
+    "guidance"
+   ],
+   "companies": [
+    {
+     "name": "Dollar General",
+     "ticker": "DG",
+     "move": 0,
+     "series": [
+      139.27,
+      138.84,
+      137.97,
+      134.43,
+      133.32,
+      132.81
+     ],
+     "dates": [
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Kroger",
+     "ticker": "KR",
+     "move": 0,
+     "series": [
+      69.83,
+      69.36,
+      67.06,
+      66.31,
+      66.94,
+      68.445
+     ],
+     "dates": [
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Hormel Foods",
+     "ticker": "HRL",
+     "move": 0,
+     "series": [
+      23.09,
+      22.72,
+      22.27,
+      22.2,
+      22.07,
+      19.505
+     ],
+     "dates": [
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.5,
+   "imp": 0.4,
+   "title": "Retail earnings beat at Dollar General and Kroger, while Hormel falls short.",
+   "dek": "Dollar General and Kroger topped earnings estimates, while Hormel missed.",
+   "body": [
+    "Dollar General reported adjusted earnings of $1.49 per share, above the $1.42 estimate, while Kroger reported $1.23 per share against a $1.16 estimate, according to Yahoo Finance’s earnings calendar.",
+    "Hormel’s reported $0.34 per share fell short of the $0.37 estimate. These mixed results put consumer demand and the outlook for value-focused retailers and food producers in focus."
+   ],
+   "sources": [
+    {
+     "pub": "Yahoo Finance",
+     "title": "Company Earnings Calendar - Yahoo Finance",
+     "url": "https://finance.yahoo.com/calendar/earnings?from=2037-01-06&to=2037-01-12&day=2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "20261203-pm-theon-shares-rise-again-after-safran-con",
+   "date": "2026-12-03",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "M&A",
+    "Geopolitics",
+    "Earnings"
+   ],
+   "keywords": [
+    "Safran",
+    "Theon",
+    "defence",
+    "stake"
+   ],
+   "companies": [
+    {
+     "name": "Theon International",
+     "ticker": "THEON.AS",
+     "move": 5,
+     "series": [
+      27.38,
+      28.6,
+      29.26,
+      29.18,
+      41.92,
+      44.08
+     ],
+     "dates": [
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    },
+    {
+     "name": "Safran",
+     "ticker": "SAF.PA",
+     "move": 0,
+     "series": [
+      299.2,
+      305.1,
+      304.2,
+      304,
+      308.2,
+      314.2
+     ],
+     "dates": [
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    }
+   ],
+   "cov": 0.6,
+   "imp": 0.45,
+   "title": "Theon shares rise again after Safran confirms a majority stake purchase.",
+   "dek": "Theon extended gains after Safran confirmed a majority investment in the defence equipment maker.",
+   "body": [
+    "Theon International gained 5% during Thursday’s European session, extending a sharp rise after French defence group Safran confirmed it would acquire a 70.1% stake in the night-vision equipment maker, Reuters reported.",
+    "The transaction announcement followed a 44% jump on Wednesday, making Theon one of the notable European single-stock movers."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters via Sacramento Bee",
+     "title": "STOXX 600 edges higher as tech, industrials lend support; Huang testimony awaited",
+     "url": "https://www.sacbee.com/news/nation-world/national/article318372264.html"
+    }
+   ]
+  },
   {
    "id": "20261122-md-the-s-p-500-enters-correction-territory-",
    "date": "2026-11-22",
