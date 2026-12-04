@@ -1,8 +1,608 @@
 {
- "today": "2026-12-03",
- "updated": "2026-12-03T20:32:52.202Z",
- "edition": "PM",
+ "today": "2026-12-04",
+ "updated": "2026-12-04T15:20:10.726Z",
+ "edition": "MD",
  "stories": [
+  {
+   "id": "20261204-md-us-payrolls-unexpectedly-fell-in-novembe",
+   "date": "2026-12-04",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Rates",
+   "sentiment": "Negative",
+   "themes": [
+    "Labour market",
+    "Rates",
+    "Growth"
+   ],
+   "keywords": [
+    "payrolls",
+    "unemployment",
+    "Federal Reserve",
+    "November"
+   ],
+   "companies": [],
+   "cov": 0.95,
+   "imp": 0.9,
+   "title": "US payrolls unexpectedly fell in November, but unemployment dropped to 4.0%.",
+   "dek": "A surprise monthly jobs decline was offset by a lower unemployment rate, clouding the outlook for Fed policy.",
+   "body": [
+    "US payrolls fell by 6,000 in November, against economists’ forecast for a 90,000 increase, while October’s gain was revised down to 144,000 from 165,000. The unemployment rate nevertheless declined to 4.0% from 4.1%, as the labour force shrank.",
+    "The mixed report complicates the Federal Reserve’s rate outlook: weaker hiring may temper the case for further increases, but falling unemployment and recent signs of labour-market resilience leave the picture unsettled."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0%",
+     "url": "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/"
+    }
+   ]
+  },
+  {
+   "id": "20261204-md-us-stocks-opened-lower-as-ai-concerns-ou",
+   "date": "2026-12-04",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "AI",
+    "Tech",
+    "Earnings"
+   ],
+   "keywords": [
+    "US stocks",
+    "AI trade",
+    "OpenAI",
+    "Nasdaq"
+   ],
+   "companies": [],
+   "cov": 0.9,
+   "imp": 0.85,
+   "title": "US stocks opened lower as AI concerns outweighed relief from the jobs report.",
+   "dek": "AI-related concerns weighed on US stocks at the open even as weak payrolls data moderated rate worries.",
+   "body": [
+    "US stocks opened lower, with the S&P 500 down 0.73% and the Nasdaq Composite 1.59% at the opening bell; the Dow was nearly flat. Nasdaq weakness reflected renewed doubts about AI spending after a Wall Street Journal report that OpenAI was behind internal fourth-quarter revenue targets.",
+    "The November jobs report eased some concerns about future rate rises, but did not immediately reverse the tech-led pressure. The report said OpenAI ended November with $50 billion in annualised revenue, nearly 20% below its internal outlook for the quarter."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Nasdaq, S&P 500 open lower as Nvidia falls on report of delayed quarterly filing",
+     "url": "http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KBN3X91QU?channel=FBi345"
+    },
+    {
+     "pub": "Reuters",
+     "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+     "url": "https://www.reuters.com/business/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-2026-12-04/"
+    }
+   ]
+  },
+  {
+   "id": "20261204-md-bitcoin-fell-below-52-000-as-crypto-s-ma",
+   "date": "2026-12-04",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Crypto",
+   "sentiment": "Negative",
+   "themes": [
+    "Crypto",
+    "Tech",
+    "Regulation"
+   ],
+   "keywords": [
+    "Bitcoin",
+    "quantum computing",
+    "crypto",
+    "ETF outflows"
+   ],
+   "companies": [
+    {
+     "name": "Coinbase",
+     "ticker": "COIN",
+     "move": 0,
+     "series": [
+      107.04,
+      103.91,
+      109.59,
+      108.1,
+      97.38,
+      93.24
+     ],
+     "dates": [
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.95,
+   "imp": 0.95,
+   "title": "Bitcoin fell below $52,000 as crypto’s market value sank under $2 trillion.",
+   "dek": "Bitcoin’s slide deepened amid quantum-security fears, though officials and industry figures said there was no immediate broad threat.",
+   "body": [
+    "Bitcoin fell below $52,000 and the total crypto market value slipped under $2 trillion, extending a sharp selloff. Bitcoin was down from more than $59,000 on Wednesday, according to AP.",
+    "Investors were unsettled by warnings about future risks to cryptographic systems from advances in AI and quantum computing, alongside heavy recent outflows from US spot bitcoin ETFs. The US agencies involved said the threat was not immediate or widespread; Coinbase and CoinShares executives also said there was no evidence Bitcoin’s security had suddenly failed."
+   ],
+   "sources": [
+    {
+     "pub": "AP News",
+     "title": "Cryptocurrencies tumble as Bitcoin falls below $52,000",
+     "url": "https://apnews.com/article/27811f66e81c3ed966f9b9dcf3a27bcd"
+    },
+    {
+     "pub": "Bloomberg",
+     "title": "Crypto Market Value Sinks Below $2 Trillion on AI, Quantum Panic",
+     "url": "https://bloomberg.com/news/articles/2026-12-04/bitcoin-hovers-around-two-year-low-after-ai-quantum-panic"
+    }
+   ]
+  },
+  {
+   "id": "20261204-md-nvidia-slid-in-premarket-trading-after-a",
+   "date": "2026-12-04",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Tech",
+    "Earnings",
+    "Regulation"
+   ],
+   "keywords": [
+    "Nvidia",
+    "SEC filing",
+    "semiconductors",
+    "premarket"
+   ],
+   "companies": [
+    {
+     "name": "Nvidia",
+     "ticker": "NVDA",
+     "move": -6.8,
+     "series": [
+      150.49,
+      152.55,
+      156.67,
+      151.72,
+      150.57,
+      137.915
+     ],
+     "dates": [
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.8,
+   "imp": 0.8,
+   "title": "Nvidia slid in premarket trading after a report it may delay its quarterly filing.",
+   "dek": "A report of a possible SEC filing delay put fresh pressure on the chipmaker ahead of the US open.",
+   "body": [
+    "Nvidia shares fell sharply in premarket trading after a report that it was expected to delay its quarterly filing with the SEC. Reuters reported the claim was made by Semafor, citing sources; Nvidia had previously said the filing was nearly complete and on track.",
+    "The potential delay comes after Nvidia postponed its filing for the quarter ended October 25, citing additional review of risk disclosures. At the US open, the Nasdaq and S&P 500 were both lower, with Nvidia among the main drags."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Nvidia likely to delay its quarterly financial report, Semafor reports",
+     "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+    },
+    {
+     "pub": "Reuters",
+     "title": "Nasdaq set for lower open as Nvidia falls on report of delayed quarterly filing",
+     "url": "https://www.ledger-enquirer.com/news/business/article318391876.html"
+    }
+   ]
+  },
+  {
+   "id": "20261204-md-the-ftse-100-briefly-topped-11-000-as-de",
+   "date": "2026-12-04",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "UK",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Consumer",
+    "Healthcare",
+    "Tech"
+   ],
+   "keywords": [
+    "FTSE 100",
+    "record high",
+    "healthcare",
+    "consumer staples"
+   ],
+   "companies": [
+    {
+     "name": "AstraZeneca",
+     "ticker": "AZN.L",
+     "move": 2,
+     "series": [
+      13964,
+      13854,
+      14106,
+      14394,
+      14350,
+      14684
+     ],
+     "dates": [
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+     ],
+     "eventIndex": 5,
+     "currency": "GBp"
+    },
+    {
+     "name": "Diageo",
+     "ticker": "DGE.L",
+     "move": 2.5,
+     "series": [
+      1937,
+      1917.5,
+      1926,
+      1997.5,
+      1986,
+      2050
+     ],
+     "dates": [
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+     ],
+     "eventIndex": 5,
+     "currency": "GBp"
+    },
+    {
+     "name": "British American Tobacco",
+     "ticker": "BATS.L",
+     "move": 2,
+     "series": [
+      4599,
+      4611,
+      4609,
+      4666,
+      4588,
+      4712
+     ],
+     "dates": [
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+     ],
+     "eventIndex": 5,
+     "currency": "GBp"
+    }
+   ],
+   "cov": 0.8,
+   "imp": 0.75,
+   "title": "The FTSE 100 briefly topped 11,000 as defensive stocks cushioned tech weakness.",
+   "dek": "Defensive shares helped Britain’s blue-chip index set a fresh intraday record as technology weakness persisted.",
+   "body": [
+    "London’s FTSE 100 briefly crossed 11,000 for the first time, reaching 11,000.19, and was up 0.6% at 11,119 GMT, according to Reuters. Defensive healthcare and consumer-staples stocks helped offset weakness in AI-linked shares.",
+    "AstraZeneca rose about 2%, while Diageo and British American Tobacco gained 2.5% and 2% respectively, after Citi named the two consumer-staples companies among its preferred European picks for 2027."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "FTSE 100 hits all-time high as defensive stocks cushion AI-led global tech rout",
+     "url": "https://www.reuters.com/world/uk/ftse-100-hits-all-time-high-defensive-stocks-cushion-ai-led-global-tech-rout-2026-12-04/"
+    }
+   ]
+  },
+  {
+   "id": "20261204-md-european-stocks-were-mixed-as-tech-weakn",
+   "date": "2026-12-04",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Earnings",
+    "Tech",
+    "Growth"
+   ],
+   "keywords": [
+    "STOXX 600",
+    "Swiss Re",
+    "LPP",
+    "guidance"
+   ],
+   "companies": [
+    {
+     "name": "Swiss Re",
+     "ticker": "SREN.SW",
+     "move": -5.3,
+     "series": [
+      154.25,
+      156.25,
+      155.75,
+      155.75,
+      152.6,
+      144.05
+     ],
+     "dates": [
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+     ],
+     "eventIndex": 5,
+     "currency": "CHF"
+    },
+    {
+     "name": "LPP",
+     "ticker": "LPP.WA",
+     "move": 13.4,
+     "series": [
+      28120,
+      28120,
+      28240,
+      28320,
+      27840,
+      32180
+     ],
+     "dates": [
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+     ],
+     "eventIndex": 5,
+     "currency": "PLN"
+    },
+    {
+     "name": "D'Ieteren Group",
+     "ticker": "DIE.BR",
+     "move": -4.8,
+     "series": [
+      187,
+      184.4,
+      182,
+      183.2,
+      182.6,
+      176.4
+     ],
+     "dates": [
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    }
+   ],
+   "cov": 0.8,
+   "imp": 0.8,
+   "title": "European stocks were mixed as tech weakness offset sharp company-specific moves.",
+   "dek": "Weakness in technology and a disappointing Swiss Re profit target weighed, while LPP surged on upgraded guidance.",
+   "body": [
+    "European stocks were mixed as technology shares came under pressure on AI concerns, while the STOXX 600 remained on course for a weekly gain. By 0800 GMT, the index was down 0.25% and the technology sector had fallen 1.24%.",
+    "Swiss Re fell after setting a 2027 net-income target of more than $4.2 billion, below the $4.54 billion consensus cited by Reuters. It also announced a $1 billion extraordinary buyback. In other company moves, Polish retailer LPP jumped 13.4% after raising its 2027 revenue target, while D’Ieteren fell 4.8% after cutting its 2026 outlook."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "European shares slip on tech weakness, but set for weekly gain",
+     "url": "https://www.reuters.com/markets/europe/european-shares-slip-tech-weakness-set-weekly-gain-2026-12-04/"
+    },
+    {
+     "pub": "Reuters",
+     "title": "Reinsurer Swiss Re's 2027 net income outlook misses expectations",
+     "url": "https://www.reuters.com/legal/litigation/reinsurer-swiss-res-2027-net-income-outlook-misses-expectations-2026-12-04/"
+    }
+   ]
+  },
+  {
+   "id": "20261204-md-euro-area-retail-sales-rebounded-monthly",
+   "date": "2026-12-04",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Growth",
+    "Consumer"
+   ],
+   "keywords": [
+    "retail sales",
+    "construction PMI",
+    "euro area",
+    "UK"
+   ],
+   "companies": [],
+   "cov": 0.55,
+   "imp": 0.5,
+   "title": "Euro-area retail sales rebounded monthly, while construction surveys stayed in contraction.",
+   "dek": "Monthly euro-area retail sales recovered, but annual growth missed expectations and construction activity remained weak.",
+   "body": [
+    "Euro-area retail sales rose 0.4% month on month in October, rebounding from a 0.7% fall in September, but increased only 0.1% year on year, below the 0.4% expectation reported by Newsquawk.",
+    "Construction remained in contraction: the euro-area PMI edged up to 42.6 in November from 42.5 in October, while the UK measure fell to 43.0 from 43.6. Readings below 50 signal contraction."
+   ],
+   "sources": [
+    {
+     "pub": "Newsquawk",
+     "title": "European Retail Sales (Oct YY) 0.1% vs. Exp. 0.4% (Prev. 0.2%)",
+     "url": "https://www.newsquawk.com/headlines/european-retail-sales-oct-yy-01-vs-exp-04-prev-02"
+    },
+    {
+     "pub": "Borsa Italiana",
+     "title": "European shares mixed at midday ahead of US jobs data",
+     "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finance/dettaglio/european-shares-mixed-at-midday-ahead-of-us-jobs-data-nRC_04122026_1148_287175872.html"
+    }
+   ]
+  },
+  {
+   "id": "20261204-md-uk-construction-activity-weakened-as-hou",
+   "date": "2026-12-04",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "UK",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Growth",
+    "Real estate"
+   ],
+   "keywords": [
+    "UK construction",
+    "housebuilding",
+    "PMI",
+    "November"
+   ],
+   "companies": [],
+   "cov": 0.55,
+   "imp": 0.5,
+   "title": "UK construction activity weakened as housebuilding slid further in November.",
+   "dek": "A sharper housebuilding downturn drove the UK construction survey to a six-month low.",
+   "body": [
+    "Britain’s construction PMI fell to 43.0 in November from 43.6, its weakest reading since June, as the slowdown in housebuilding sharpened. The housing component dropped to 33.6, its lowest since December last year.",
+    "The survey points to continued pressure on the UK construction sector, with all readings below 50 indicating contraction."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "UK housebuilding slump hits broader construction sector, PMI shows",
+     "url": "https://www.reuters.com/world/uk/uk-housebuilding-slump-hits-broader-construction-sector-pmi-shows-2026-12-04/"
+    }
+   ]
+  },
+  {
+   "id": "20261204-md-european-shares-extended-their-advance-a",
+   "date": "2026-12-04",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Rates",
+   "sentiment": "Neutral",
+   "themes": [
+    "Rates",
+    "Growth",
+    "Tech"
+   ],
+   "keywords": [
+    "European stocks",
+    "US futures",
+    "Nasdaq",
+    "Dow"
+   ],
+   "companies": [],
+   "cov": 0.6,
+   "imp": 0.6,
+   "title": "European shares extended their advance as US futures split after the jobs data.",
+   "dek": "Europe held onto gains while US futures diverged, with tech pressure contrasting with the Dow’s rise.",
+   "body": [
+    "The STOXX Europe 600 was up 0.3% in afternoon reporting, extending its winning streak to seven sessions, the longest since August, according to Bloomberg data carried by Swissinfo. The move came despite technology weakness and uncertainty over US policy after the jobs report.",
+    "The FTSE 100 also remained higher, while US futures showed a sharp split: Nasdaq 100 futures were down 1.4% and Dow futures up 0.4% in the same report. The differing moves reflected pressure on technology alongside a more mixed response to the labour-market data."
+   ],
+   "sources": [
+    {
+     "pub": "Swissinfo",
+     "title": "Stocks Pare Losses, Bonds Jump on Weak Jobs Data: Markets Wrap",
+     "url": "https://www.swissinfo.ch/eng/stocks-pare-losses,-bonds-jump-on-weak-jobs-data:-markets-wrap/92485213"
+    }
+   ]
+  },
+  {
+   "id": "20261204-md-swiss-re-s-2027-profit-target-missed-exp",
+   "date": "2026-12-04",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Earnings",
+    "Banking",
+    "Growth"
+   ],
+   "keywords": [
+    "Swiss Re",
+    "profit target",
+    "buyback",
+    "reinsurance"
+   ],
+   "companies": [
+    {
+     "name": "Swiss Re",
+     "ticker": "SREN.SW",
+     "move": -5.3,
+     "series": [
+      154.25,
+      156.25,
+      155.75,
+      155.75,
+      152.6,
+      144.05
+     ],
+     "dates": [
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+     ],
+     "eventIndex": 5,
+     "currency": "CHF"
+    }
+   ],
+   "cov": 0.65,
+   "imp": 0.65,
+   "title": "Swiss Re’s 2027 profit target missed expectations despite a $1 billion buyback.",
+   "dek": "A profit target below consensus sent the reinsurer’s shares lower, despite a new $1 billion buyback.",
+   "body": [
+    "Swiss Re guided for 2027 net income of more than $4.2 billion, below the $4.54 billion consensus cited by Reuters, as it faced rising competition and pricing pressure in property and casualty reinsurance.",
+    "The company set a 2027 property-and-casualty combined-ratio target below 87%, compared with below 85% for 2026, and announced a $1 billion extraordinary share buyback. Its shares fell 5.3% in European trading, according to Reuters."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Reinsurer Swiss Re's 2027 net income outlook misses expectations",
+     "url": "https://www.reuters.com/legal/litigation/reinsurer-swiss-res-2027-net-income-outlook-misses-expectations-2026-12-04/"
+    },
+    {
+     "pub": "Swiss Re",
+     "title": "Swiss Re introduces earnings per share target of USD 15 for 2027 and announces USD 1 billion extraordinary share buyback",
+     "url": "https://www.swissre.com/media/press-release/pr-20261204-swiss-re-targets-2027.html"
+    }
+   ]
+  },
   {
    "id": "20261203-pm-bitcoin-slumps-to-a-two-year-low-as-quan",
    "date": "2026-12-03",
@@ -115,7 +715,8 @@
       152.55,
       156.67,
       151.72,
-      149.975
+      150.57,
+      137.915
      ],
      "dates": [
       "2026-11-25",
@@ -123,7 +724,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -138,7 +740,8 @@
       403.96,
       397.57,
       404.58,
-      465.485
+      461.91,
+      465.14
      ],
      "dates": [
       "2026-11-25",
@@ -146,7 +749,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -161,7 +765,8 @@
       235.24,
       232.97,
       239.25,
-      274.68
+      271.62,
+      268.26
      ],
      "dates": [
       "2026-11-25",
@@ -169,7 +774,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -184,7 +790,8 @@
       260.46,
       257.89,
       264.94,
-      305.63
+      302.75,
+      298.32
      ],
      "dates": [
       "2026-11-25",
@@ -192,7 +799,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -285,7 +893,8 @@
       152.55,
       156.67,
       151.72,
-      149.975
+      150.57,
+      137.915
      ],
      "dates": [
       "2026-11-25",
@@ -293,7 +902,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -427,7 +1037,8 @@
       193.56,
       194.49,
       192.37,
-      181.6
+      182.88,
+      187.095
      ],
      "dates": [
       "2026-11-25",
@@ -435,7 +1046,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -450,7 +1062,8 @@
       291.21,
       299.72,
       298.75,
-      288.175
+      283.61,
+      289.6799
      ],
      "dates": [
       "2026-11-25",
@@ -458,7 +1071,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -509,7 +1123,8 @@
       137.97,
       134.43,
       133.32,
-      132.81
+      134.02,
+      138.845
      ],
      "dates": [
       "2026-11-25",
@@ -517,7 +1132,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -532,7 +1148,8 @@
       67.06,
       66.31,
       66.94,
-      68.445
+      67.75,
+      71.95
      ],
      "dates": [
       "2026-11-25",
@@ -540,7 +1157,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -555,7 +1173,8 @@
       22.27,
       22.2,
       22.07,
-      19.505
+      19.51,
+      20.065
      ],
      "dates": [
       "2026-11-25",
@@ -563,7 +1182,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -615,6 +1235,7 @@
       29.26,
       29.18,
       41.92,
+      44.08,
       44.08
      ],
      "dates": [
@@ -623,7 +1244,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -638,7 +1260,8 @@
       304.2,
       304,
       308.2,
-      314.2
+      314.2,
+      313.5
      ],
      "dates": [
       "2026-11-26",
@@ -646,7 +1269,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "eventIndex": 5,
      "currency": "EUR"
