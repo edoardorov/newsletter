@@ -1,8 +1,573 @@
 {
- "today": "2026-12-04",
- "updated": "2026-12-04T15:20:10.726Z",
- "edition": "MD",
+ "today": "2026-12-11",
+ "updated": "2026-12-11T07:06:17.259Z",
+ "edition": "AM",
  "stories": [
+  {
+   "id": "20261211-am-ai-funding-worries-trigger-a-global-tech",
+   "date": "2026-12-11",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "AI",
+    "Tech",
+    "Growth"
+   ],
+   "keywords": [
+    "AI financing",
+    "Nscale",
+    "Nvidia",
+    "technology stocks"
+   ],
+   "companies": [
+    {
+     "name": "Nvidia",
+     "ticker": "NVDA",
+     "move": -5,
+     "series": [
+      138.81,
+      130.87,
+      129.86,
+      132.82,
+      125.57
+     ],
+     "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.95,
+   "imp": 0.95,
+   "title": "AI funding worries trigger a global technology selloff",
+   "dek": "An AI data-centre financing setback helped drive a sharp technology-led global selloff.",
+   "body": [
+    "A funding pause at Nvidia-backed Nscale’s West Virginia data centre intensified concerns about whether the AI investment boom can be financed. Nscale said full financing for the project is not yet secured; the site is intended to provide computing capacity to Anthropic.",
+    "The Nasdaq fell more than 3% on Thursday, while Nvidia shares were down about 5% in Reuters’ market report. Asian technology markets extended the selloff, with the Nikkei down about 3% and Taiwan shares falling nearly 4%."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Stocks slide on AI financing worries; bonds and dollar gain",
+     "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+    },
+    {
+     "pub": "Reuters",
+     "title": "Wall St tumbles almost 3% as AI fears jolt tech, more rate hikes seen",
+     "url": "https://www.reuters.com/business/wall-st-futures-drop-nvidia-warning-hawkish-fed-sap-sentiment-2026-12-10/"
+    }
+   ]
+  },
+  {
+   "id": "20261211-am-asian-shares-extend-losses-as-ai-and-rat",
+   "date": "2026-12-11",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Growth",
+    "AI",
+    "Tech"
+   ],
+   "keywords": [
+    "Asia equities",
+    "Nikkei",
+    "Kospi",
+    "AI"
+   ],
+   "companies": [],
+   "cov": 0.9,
+   "imp": 0.88,
+   "title": "Asian shares extend losses as AI and rate concerns weigh",
+   "dek": "Technology-heavy Asian markets bore the brunt of the overnight retreat in risk appetite.",
+   "body": [
+    "Asian markets fell sharply on Friday as investors followed Wall Street lower. Reuters reported the Nikkei and South Korea’s Kospi down about 3%, with Taiwan shares declining nearly 4%; a separate global markets report put the broader Asia-Pacific index down more than 2%.",
+    "The declines came amid worries about AI-project financing and expectations of further US rate increases. European stock futures were also lower in Asian trading."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Stocks slide on AI financing worries; bonds and dollar gain",
+     "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/"
+    },
+    {
+     "pub": "Reuters",
+     "title": "Indian shares set to open lower as US rate worries weigh; AI unwind drags Asia",
+     "url": "https://www.reuters.com/world/india/indian-shares-set-open-lower-us-rate-worries-weigh-ai-unwind-drags-asia-2026-12-11/"
+    }
+   ]
+  },
+  {
+   "id": "20261211-am-us-inflation-at-3-7-keeps-rate-hike-conc",
+   "date": "2026-12-11",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Rates",
+   "sentiment": "Negative",
+   "themes": [
+    "Inflation",
+    "Rates",
+    "Growth"
+   ],
+   "keywords": [
+    "US CPI",
+    "Federal Reserve",
+    "inflation",
+    "rates"
+   ],
+   "companies": [],
+   "cov": 0.85,
+   "imp": 0.84,
+   "title": "US inflation at 3.7% keeps rate-hike concerns alive",
+   "dek": "Hot US inflation strengthened the case for higher-for-longer interest rates.",
+   "body": [
+    "Reuters reported US consumer-price inflation rose 3.7% year on year in November, keeping price pressures elevated. The data reinforced expectations that the Federal Reserve may need to keep tightening policy.",
+    "The inflation reading and hawkish Fed projections helped lift the dollar and supported demand for bonds as equities sold off. The market backdrop added pressure to risk-sensitive assets."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Indian shares set to open lower as US rate worries weigh; AI unwind drags Asia",
+     "url": "https://www.reuters.com/world/india/indian-shares-set-open-lower-us-rate-worries-weigh-ai-unwind-drags-asia-2026-12-11/"
+    }
+   ]
+  },
+  {
+   "id": "20261211-am-dollar-approaches-a-21-month-high-as-inv",
+   "date": "2026-12-11",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "FX",
+   "sentiment": "Negative",
+   "themes": [
+    "FX",
+    "Rates",
+    "Growth"
+   ],
+   "keywords": [
+    "US dollar",
+    "sterling",
+    "euro",
+    "safe haven"
+   ],
+   "companies": [],
+   "cov": 0.8,
+   "imp": 0.8,
+   "title": "Dollar approaches a 21-month high as investors seek safety",
+   "dek": "The risk-off move and rate expectations lifted the dollar against major peers.",
+   "body": [
+    "The dollar was near a 21-month high and on track for a seventh consecutive weekly gain after a sharp overnight advance, Reuters reported. Investors sought the currency’s relative safety as global equities tumbled and reassessed the US rate outlook.",
+    "Sterling traded around $1.2909 in Asian hours after falling 1.1% in the prior session, while the euro traded around $1.0768 after a 1.2% decline."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "King dollar reigns as AI trade turns sour",
+     "url": "https://www.reuters.com/world/africa/king-dollar-reigns-ai-trade-turns-sour-2026-12-11/"
+    }
+   ]
+  },
+  {
+   "id": "20261211-am-oil-falls-as-iran-war-risk-premium-reced",
+   "date": "2026-12-11",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Commodities",
+   "sentiment": "Negative",
+   "themes": [
+    "Commodities",
+    "Geopolitics",
+    "Energy"
+   ],
+   "keywords": [
+    "Brent",
+    "WTI",
+    "Iran war",
+    "Hormuz"
+   ],
+   "companies": [],
+   "cov": 0.85,
+   "imp": 0.76,
+   "title": "Oil falls as Iran-war risk premium recedes",
+   "dek": "Political developments trimmed some of the conflict premium in crude prices, though supply risks remain.",
+   "body": [
+    "Brent crude fell $1.16, or 1.29%, to $89.02 a barrel and US West Texas Intermediate dropped $1.18, or 1.44%, to $80.73 in early trading, Reuters reported. Both benchmarks were on track for weekly losses of nearly 3%.",
+    "The declines followed a US House vote seeking to curb US involvement in the Iran war and a change of government in Israel, which reduced some of the geopolitical risk premium. Reuters cautioned that neither development guarantees an immediate end to the conflict or normalisation of oil flows through the Strait of Hormuz."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+     "url": "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
+    }
+   ]
+  },
+  {
+   "id": "20261211-am-costco-beats-quarterly-estimates-as-shop",
+   "date": "2026-12-11",
+   "ed": "AM",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Earnings",
+    "Consumer"
+   ],
+   "keywords": [
+    "Costco",
+    "quarterly results",
+    "retail",
+    "consumer"
+   ],
+   "companies": [
+    {
+     "name": "Costco Wholesale",
+     "ticker": "COST",
+     "move": 0,
+     "series": [
+      1105.04,
+      1096.73,
+      1085.86,
+      1081.25,
+      1066.3199
+     ],
+     "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.72,
+   "imp": 0.59,
+   "title": "Costco beats quarterly estimates as shoppers seek value",
+   "dek": "The retailer topped quarterly sales and profit estimates ahead of the holiday shopping period.",
+   "body": [
+    "Costco reported quarterly revenue of $75.77 billion, above the $75.04 billion analyst estimate cited by Reuters. Earnings were $5.66 a share, compared with the average estimate of $4.95.",
+    "Reuters said the results reflected spending by budget-conscious shoppers ahead of the holiday season. Earnings included a 26-cent-per-share benefit from tariff refunds."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Costco beats quarterly estimates on resilient demand",
+     "url": "https://hk.marketscreener.com/news/costco-beats-quarterly-estimates-on-resilient-demand-ce7850d8da8df621"
+    }
+   ]
+  },
+  {
+   "id": "20261211-am-novo-nordisk-commits-more-than-200-milli",
+   "date": "2026-12-11",
+   "ed": "AM",
+   "scope": "Micro",
+   "region": "UK",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Healthcare",
+    "Earnings"
+   ],
+   "keywords": [
+    "Novo Nordisk",
+    "UK investment",
+    "clinical trials",
+    "obesity"
+   ],
+   "companies": [
+    {
+     "name": "Novo Nordisk",
+     "ticker": "NOVO-B.CO",
+     "move": 0,
+     "series": [
+      288.1,
+      286.2,
+      282.75,
+      281.8,
+      285.15
+     ],
+     "dates": [
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
+     ],
+     "eventIndex": 5,
+     "currency": "DKK"
+    }
+   ],
+   "cov": 0.65,
+   "imp": 0.48,
+   "title": "Novo Nordisk commits more than £200 million to UK trials",
+   "dek": "The Danish drugmaker plans a multi-year expansion of UK clinical trials.",
+   "body": [
+    "Novo Nordisk said it will invest more than £200 million over five years to expand clinical trials in Britain for obesity and diabetes, according to Reuters. The investment adds to UK research activity in two major treatment areas.",
+    "The announcement came as the UK considers changes to drugmaker rebate arrangements in an effort to encourage investment, though Reuters reported that proposal separately."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Novo to invest over $260 million in UK obesity and diabetes research",
+     "url": "https://www.reuters.com/legal/litigation/novo-invest-over-260-million-uk-obesity-diabetes-research-2026-12-11/"
+    }
+   ]
+  },
+  {
+   "id": "20261211-am-bitcoin-slips-below-47-000-despite-a-wee",
+   "date": "2026-12-11",
+   "ed": "AM",
+   "scope": "Micro",
+   "region": "Global",
+   "asset": "Crypto",
+   "sentiment": "Negative",
+   "themes": [
+    "Crypto",
+    "Rates"
+   ],
+   "keywords": [
+    "Bitcoin",
+    "crypto",
+    "rates",
+    "Ethereum"
+   ],
+   "companies": [
+    {
+     "name": "Bitcoin",
+     "ticker": "BTC-USD",
+     "move": -3.9,
+     "series": [
+      43018.3359,
+      46408.9492,
+      47403.4336,
+      47297.5195,
+      50420.1289,
+      46796.6211
+     ],
+     "dates": [
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-11"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Ethereum",
+     "ticker": "ETH-USD",
+     "move": -2,
+     "series": [
+      1327.8859,
+      1431.2723,
+      1442.1001,
+      1428.8314,
+      1509.6072,
+      1446.12
+     ],
+     "dates": [
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-11"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "XRP",
+     "ticker": "XRP-USD",
+     "move": -3.6,
+     "series": [
+      0.7364,
+      0.7701,
+      0.7879,
+      0.7889,
+      0.8157,
+      0.7816
+     ],
+     "dates": [
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-11"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.55,
+   "imp": 0.68,
+   "title": "Bitcoin slips below $47,000 despite a weekly rebound",
+   "dek": "Bitcoin retreated below $47,000, although it was still poised for a weekly gain.",
+   "body": [
+    "Bitcoin fell nearly 4% to about $46,997 in late US trading, according to Investing.com, as rising rate expectations and concerns about AI-related risks to blockchain encryption weighed on the market.",
+    "Despite the setback, Bitcoin remained up nearly 10% for the week in that report, putting it on course for its first positive week in ten. Ether fell 2% and XRP slid 3.6%."
+   ],
+   "sources": [
+    {
+     "pub": "Investing.com",
+     "title": "Bitcoin dips below $47k, but set for first positive week in 10",
+     "url": "https://za.investing.com/news/cryptocurrency-news/bitcoin-dips-below-47k-but-set-for-first-positive-week-in-10-4623486"
+    }
+   ]
+  },
+  {
+   "id": "20261211-am-european-shares-slide-as-rate-worries-an",
+   "date": "2026-12-11",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Growth",
+    "Rates",
+    "AI"
+   ],
+   "keywords": [
+    "STOXX 600",
+    "Aker",
+    "Europe",
+    "AI financing"
+   ],
+   "companies": [
+    {
+     "name": "Aker ASA",
+     "ticker": "AKER.OL",
+     "move": -7.5,
+     "series": [
+      1074,
+      1058,
+      1056,
+      1062,
+      1060
+     ],
+     "dates": [
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
+     ],
+     "eventIndex": 5,
+     "currency": "NOK"
+    }
+   ],
+   "cov": 0.67,
+   "imp": 0.72,
+   "title": "European shares slide as rate worries and AI funding fears bite",
+   "dek": "European stocks fell as hawkish rate expectations and the AI financing story weighed on risk appetite.",
+   "body": [
+    "European shares had already closed 1.3% lower on Thursday, with the STOXX 600 at 647.81 points, Reuters reported. Chemicals and technology stocks were among the weakest sectors, down 2.4% and 2%, respectively.",
+    "Norwegian industrial investment company Aker fell 7.5% amid its exposure to Nscale’s paused US data-centre project. The next session’s European stock futures were also lower in Asian trading."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "European shares slide after hawkish Fed",
+     "url": "https://www.brecorder.com/news/amp/40453122"
+    },
+    {
+     "pub": "Reuters",
+     "title": "Morning Bid: AI, AI, AI... so who pays for it?",
+     "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-11/"
+    }
+   ]
+  },
+  {
+   "id": "20261211-am-ai-borrowing-boom-unsettles-corporate-cr",
+   "date": "2026-12-11",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Alternatives",
+   "sentiment": "Negative",
+   "themes": [
+    "Private markets",
+    "AI",
+    "Rates"
+   ],
+   "keywords": [
+    "AI debt",
+    "credit markets",
+    "borrowing",
+    "funding costs"
+   ],
+   "companies": [],
+   "cov": 0.6,
+   "imp": 0.66,
+   "title": "AI borrowing boom unsettles corporate credit markets",
+   "dek": "AI-related borrowing is adding strain to credit markets beyond technology stocks.",
+   "body": [
+    "An AI borrowing surge is rattling corporate credit markets and pushing up funding costs for weaker companies, Reuters reported. Investors are increasingly concerned that even stronger borrowers may face difficulty absorbing a large wave of new debt supply.",
+    "The pressure adds a credit-market dimension to the equity selloff driven by doubts about financing the expansion of AI infrastructure."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "AI debt binge is starting to rattle credit markets",
+     "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/"
+    }
+   ]
+  },
+  {
+   "id": "20261211-am-japan-renews-warnings-over-excessive-cur",
+   "date": "2026-12-11",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "FX",
+   "sentiment": "Neutral",
+   "themes": [
+    "FX",
+    "Rates"
+   ],
+   "keywords": [
+    "Japan",
+    "yen",
+    "currency intervention",
+    "dollar"
+   ],
+   "companies": [],
+   "cov": 0.52,
+   "imp": 0.55,
+   "title": "Japan renews warnings over excessive currency swings",
+   "dek": "Tokyo signalled concern about rapid currency moves as the dollar strengthened.",
+   "body": [
+    "Japan stepped up its warnings against sharp currency swings on Friday. Top currency diplomat Atsushi Mimura said markets were overreacting to developments that had already been well telegraphed, Reuters reported.",
+    "The comments followed a dollar rally as investors recalibrated expectations for US interest rates after the Federal Reserve’s rate increase."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Japan steps up currency warnings as officials flag excessive FX moves",
+     "url": "https://www.reuters.com/markets/asia/japan-steps-up-currency-warnings-officials-flag-excessive-fx-moves-2026-12-11/"
+    }
+   ]
+  },
   {
    "id": "20261204-md-us-payrolls-unexpectedly-fell-in-novembe",
    "date": "2026-12-04",
@@ -110,7 +675,11 @@
       109.59,
       108.1,
       97.38,
-      93.24
+      91.32,
+      98.55,
+      98.67,
+      107.39,
+      100.59
      ],
      "dates": [
       "2026-11-27",
@@ -118,7 +687,11 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -175,7 +748,11 @@
       156.67,
       151.72,
       150.57,
-      137.915
+      138.81,
+      130.87,
+      129.86,
+      132.82,
+      125.57
      ],
      "dates": [
       "2026-11-27",
@@ -183,7 +760,11 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -240,7 +821,10 @@
       14106,
       14394,
       14350,
-      14684
+      14568,
+      14498,
+      14538,
+      14458
      ],
      "dates": [
       "2026-11-27",
@@ -248,7 +832,10 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -263,7 +850,10 @@
       1926,
       1997.5,
       1986,
-      2050
+      2022,
+      2040,
+      2021,
+      2002
      ],
      "dates": [
       "2026-11-27",
@@ -271,7 +861,10 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -286,7 +879,10 @@
       4609,
       4666,
       4588,
-      4712
+      4668,
+      4663,
+      4619,
+      4550
      ],
      "dates": [
       "2026-11-27",
@@ -294,7 +890,10 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -346,7 +945,11 @@
       155.75,
       155.75,
       152.6,
-      144.05
+      143.8,
+      148.55,
+      151.2,
+      151.3,
+      149.55
      ],
      "dates": [
       "2026-11-27",
@@ -354,7 +957,11 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "CHF"
@@ -369,7 +976,10 @@
       28240,
       28320,
       27840,
-      32180
+      32920,
+      33840,
+      32800,
+      32840
      ],
      "dates": [
       "2026-11-27",
@@ -377,7 +987,10 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
      ],
      "eventIndex": 5,
      "currency": "PLN"
@@ -392,7 +1005,10 @@
       182,
       183.2,
       182.6,
-      176.4
+      175.9,
+      172.4,
+      171.3,
+      174.2
      ],
      "dates": [
       "2026-11-27",
@@ -400,7 +1016,10 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -568,7 +1187,11 @@
       155.75,
       155.75,
       152.6,
-      144.05
+      143.8,
+      148.55,
+      151.2,
+      151.3,
+      149.55
      ],
      "dates": [
       "2026-11-27",
@@ -576,7 +1199,11 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "CHF"
@@ -716,7 +1343,11 @@
       156.67,
       151.72,
       150.57,
-      137.915
+      138.81,
+      130.87,
+      129.86,
+      132.82,
+      125.57
      ],
      "dates": [
       "2026-11-25",
@@ -725,7 +1356,11 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -741,7 +1376,11 @@
       397.57,
       404.58,
       461.91,
-      465.14
+      466.61,
+      455.14,
+      471.11,
+      455.87,
+      439.12
      ],
      "dates": [
       "2026-11-25",
@@ -750,7 +1389,11 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -766,7 +1409,11 @@
       232.97,
       239.25,
       271.62,
-      268.26
+      267.31,
+      245.47,
+      257.23,
+      246.37,
+      234.57
      ],
      "dates": [
       "2026-11-25",
@@ -775,7 +1422,11 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -791,7 +1442,11 @@
       257.89,
       264.94,
       302.75,
-      298.32
+      296.94,
+      273.85,
+      287.36,
+      275.07,
+      262.33
      ],
      "dates": [
       "2026-11-25",
@@ -800,7 +1455,11 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -894,7 +1553,11 @@
       156.67,
       151.72,
       150.57,
-      137.915
+      138.81,
+      130.87,
+      129.86,
+      132.82,
+      125.57
      ],
      "dates": [
       "2026-11-25",
@@ -903,7 +1566,11 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1038,7 +1705,11 @@
       194.49,
       192.37,
       182.88,
-      187.095
+      180.23,
+      180.21,
+      183.38,
+      174.77,
+      169.42
      ],
      "dates": [
       "2026-11-25",
@@ -1047,7 +1718,11 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1063,7 +1738,11 @@
       299.72,
       298.75,
       283.61,
-      289.6799
+      293.19,
+      282.53,
+      298.28,
+      292.24,
+      279.39
      ],
      "dates": [
       "2026-11-25",
@@ -1072,7 +1751,11 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1124,7 +1807,11 @@
       134.43,
       133.32,
       134.02,
-      138.845
+      138.17,
+      139.56,
+      136.71,
+      134.67,
+      134.83
      ],
      "dates": [
       "2026-11-25",
@@ -1133,7 +1820,11 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1149,7 +1840,11 @@
       66.31,
       66.94,
       67.75,
-      71.95
+      70.3,
+      70.32,
+      69.51,
+      68.12,
+      67.63
      ],
      "dates": [
       "2026-11-25",
@@ -1158,7 +1853,11 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1174,7 +1873,11 @@
       22.2,
       22.07,
       19.51,
-      20.065
+      20.3,
+      19.84,
+      19.4,
+      19.41,
+      19.06
      ],
      "dates": [
       "2026-11-25",
@@ -1183,7 +1886,11 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1236,7 +1943,10 @@
       29.18,
       41.92,
       44.08,
-      44.08
+      44.1,
+      44.04,
+      44.3,
+      44.36
      ],
      "dates": [
       "2026-11-26",
@@ -1245,7 +1955,10 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -1261,7 +1974,10 @@
       304,
       308.2,
       314.2,
-      313.5
+      310,
+      308.2,
+      305.9,
+      317
      ],
      "dates": [
       "2026-11-26",
@@ -1270,7 +1986,10 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
      ],
      "eventIndex": 5,
      "currency": "EUR"
