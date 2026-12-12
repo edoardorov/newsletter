@@ -1,8 +1,564 @@
 {
- "today": "2026-12-11",
- "updated": "2026-12-11T07:06:17.259Z",
+ "today": "2026-12-12",
+ "updated": "2026-12-12T07:02:57.722Z",
  "edition": "AM",
  "stories": [
+  {
+   "id": "20261212-am-us-technology-shares-rebound-while-the-d",
+   "date": "2026-12-12",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Tech",
+    "Growth",
+    "Earnings"
+   ],
+   "keywords": [
+    "US stocks",
+    "AI investment",
+    "Nasdaq",
+    "weekly losses"
+   ],
+   "companies": [],
+   "cov": 0.95,
+   "imp": 0.76,
+   "title": "US technology shares rebound, while the Dow slips",
+   "dek": "A rebound in technology shares helped lift the Nasdaq and S&P 500, but the Dow fell and the week remained sharply negative.",
+   "body": [
+    "US shares recovered some ground on Friday after Thursday’s technology-led rout, as investors reconsidered AI investment concerns and lower oil prices lifted risk appetite.",
+    "The Nasdaq rose 1.09% to 23,587.96 and the S&P 500 gained 0.28% to 7,066.17. The Dow fell 0.31% to 48,993.88. All three indexes still logged weekly losses."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+     "url": "https://www.reuters.com/video/watch/idRW499311122026RP1/?chan=business"
+    },
+    {
+     "pub": "Reuters via Nikkei Asia",
+     "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+     "url": "https://t.co/lWbasgB0nS"
+    }
+   ]
+  },
+  {
+   "id": "20261212-am-asian-markets-slide-as-ai-funding-fears-",
+   "date": "2026-12-12",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Tech",
+    "Rates",
+    "Growth"
+   ],
+   "keywords": [
+    "Asia stocks",
+    "AI financing",
+    "Kospi",
+    "chips"
+   ],
+   "companies": [
+    {
+     "name": "Samsung Electronics",
+     "ticker": "005930.KS",
+     "move": 0,
+     "series": [
+      185500,
+      187000,
+      182400,
+      186900,
+      175900
+     ],
+     "dates": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "eventIndex": 5,
+     "currency": "KRW"
+    },
+    {
+     "name": "SK Hynix",
+     "ticker": "000660.KS",
+     "move": 0,
+     "series": [
+      1234000,
+      1270000,
+      1229000,
+      1268000,
+      1165000
+     ],
+     "dates": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "eventIndex": 5,
+     "currency": "KRW"
+    }
+   ],
+   "cov": 0.85,
+   "imp": 0.83,
+   "title": "Asian markets slide as AI funding fears hit chip shares",
+   "dek": "AI financing anxieties and the prospect of tighter US policy hit the region’s technology-heavy markets particularly hard.",
+   "body": [
+    "Asian markets fell on Friday, with renewed worries about financing for AI infrastructure and expectations of further US rate increases weighing on technology shares.",
+    "South Korea’s Kospi dropped 5.36%, Taiwan’s Taiex fell 5.31% and Japan’s Nikkei 225 lost 3.76%. The regional sell-off came despite Friday’s subsequent rebound in US stocks."
+   ],
+   "sources": [
+    {
+     "pub": "The Sun",
+     "title": "Tech leads fresh rout on global stock markets",
+     "url": "https://thesun-ipaper.cld.bz/20261212/13/"
+    }
+   ]
+  },
+  {
+   "id": "20261212-am-brent-drops-6-as-geopolitical-risk-premi",
+   "date": "2026-12-12",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Commodities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Commodities",
+    "Geopolitics",
+    "Rates"
+   ],
+   "keywords": [
+    "Brent crude",
+    "Iran",
+    "geopolitics",
+    "Federal Reserve"
+   ],
+   "companies": [],
+   "cov": 0.85,
+   "imp": 0.74,
+   "title": "Brent drops 6% as geopolitical risk premium eases",
+   "dek": "Oil’s sharp decline helped equities recover, while shifting geopolitical risks and a hawkish rates outlook shaped trading.",
+   "body": [
+    "Brent crude futures settled down 6% on Friday. The fall helped support risk appetite in US equities after the previous session’s technology-led sell-off.",
+    "Reuters said the decline followed a US House vote to curb the Iran war and the removal of some geopolitical risk premium. Fed officials’ comments about possible further rate increases in 2027 also weighed on sentiment late in the session."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+     "url": "https://www.reuters.com/video/watch/idRW499311122026RP1/?chan=business"
+    }
+   ]
+  },
+  {
+   "id": "20261212-am-uk-gdp-stalls-in-october-complicating-th",
+   "date": "2026-12-12",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "UK",
+   "asset": "Rates",
+   "sentiment": "Negative",
+   "themes": [
+    "Growth",
+    "Rates",
+    "Inflation"
+   ],
+   "keywords": [
+    "UK GDP",
+    "October",
+    "ONS",
+    "Bank of England"
+   ],
+   "companies": [],
+   "cov": 0.9,
+   "imp": 0.66,
+   "title": "UK GDP stalls in October, complicating the rate outlook",
+   "dek": "Flat monthly GDP landed below expectations and added uncertainty to the Bank of England’s policy outlook.",
+   "body": [
+    "The UK economy recorded no growth in October, after expanding 0.2% in September, according to figures reported by Reuters from the Office for National Statistics.",
+    "GDP was 2.2% higher than a year earlier, while output rose 0.6% over the three months to October compared with the previous three months. The weak monthly reading complicates the Bank of England’s rate outlook ahead of its next decision."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "UK economy stalls in October but AI-linked sectors race ahead",
+     "url": "http://reuters.com/world/uk/uk-economy-shows-no-growth-october-2026-12-11/"
+    }
+   ]
+  },
+  {
+   "id": "20261212-am-segro-completes-1-billion-uk-logistics-j",
+   "date": "2026-12-12",
+   "ed": "AM",
+   "scope": "Micro",
+   "region": "UK",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Real estate",
+    "Private markets",
+    "Earnings"
+   ],
+   "keywords": [
+    "SEGRO",
+    "logistics",
+    "joint venture",
+    "PSP Investments"
+   ],
+   "companies": [
+    {
+     "name": "SEGRO",
+     "ticker": "SGRO.L",
+     "move": 0,
+     "series": [
+      933.4,
+      936,
+      929.8,
+      928.2,
+      919.4
+     ],
+     "dates": [
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
+     ],
+     "eventIndex": 5,
+     "currency": "GBp"
+    }
+   ],
+   "cov": 0.62,
+   "imp": 0.4,
+   "title": "SEGRO completes £1 billion UK logistics joint venture",
+   "dek": "The property group is partnering with PSP Investments on a £1 billion logistics portfolio and will provide ongoing management services.",
+   "body": [
+    "SEGRO has completed a 50:50 UK logistics joint venture with Canada’s Public Sector Pension Investment Board, transferring three parks in Radlett, Coventry and Northampton into the partnership.",
+    "The parks comprise 225,000 square metres of fully leased space generating £25 million in headline rent, alongside 380 acres of developable land. SEGRO will manage the venture and earn fees; the company said the assets were valued at about £1 billion."
+   ],
+   "sources": [
+    {
+     "pub": "Morningstar, via Alliance News",
+     "title": "LONDON BRIEFING: UK economy stalls, Segro forms GBP1 billion JV",
+     "url": "https://global.morningstar.com/en-gb/news/alliance-news/1796976030634987600/london-briefing-uk-economy-stalls-segro-forms-gbp1-billion-jv"
+    },
+    {
+     "pub": "Reuters via TradingView",
+     "title": "Segro And PSP Investments Form UK Joint Venture",
+     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47L2ID:0-segro-and-psp-investments-form-uk-joint-venture/"
+    }
+   ]
+  },
+  {
+   "id": "20261212-am-bitcoin-rebounds-above-47-000-but-mining",
+   "date": "2026-12-12",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Crypto",
+   "sentiment": "Neutral",
+   "themes": [
+    "Crypto",
+    "Commodities",
+    "Growth"
+   ],
+   "keywords": [
+    "Bitcoin",
+    "miners",
+    "capital outflows",
+    "Ether"
+   ],
+   "companies": [],
+   "cov": 0.55,
+   "imp": 0.55,
+   "title": "Bitcoin rebounds above $47,000, but mining pressures persist",
+   "dek": "Bitcoin bounced from recent losses, but miner economics and fund outflows remained sources of pressure.",
+   "body": [
+    "Bitcoin rose around 1.9% to approximately $47,500 on Saturday, recovering from a sharp decline earlier in the week, according to Investing.com.",
+    "The report cited record-low mining revenues, weaker crypto trading activity and continuing institutional outflows as risks to the recovery. Ether also edged higher in the reported market snapshot."
+   ],
+   "sources": [
+    {
+     "pub": "Investing.com via Yahoo Finance",
+     "title": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh",
+     "url": "https://au.finance.yahoo.com/news/bitcoin-rebounds-above-47k-miner-061507294.html"
+    }
+   ]
+  },
+  {
+   "id": "20261212-am-no-s-p-500-results-after-the-bell-as-two",
+   "date": "2026-12-12",
+   "ed": "AM",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Earnings",
+    "Consumer"
+   ],
+   "keywords": [
+    "after-hours",
+    "US equities",
+    "Snap-on",
+    "Principal Financial"
+   ],
+   "companies": [
+    {
+     "name": "Snap-on",
+     "ticker": "SNA",
+     "move": -5.1,
+     "series": [
+      357.18,
+      354.59,
+      354.74,
+      344.95,
+      345.05
+     ],
+     "dates": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Principal Financial Group",
+     "ticker": "PFG",
+     "move": 4.9,
+     "series": [
+      107.19,
+      108.41,
+      107.47,
+      98.11,
+      89.64
+     ],
+     "dates": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.25,
+   "imp": 0.25,
+   "title": "No S&P 500 results after the bell as two stocks move",
+   "dek": "There were no major index-company results after the bell, though two stocks recorded notable after-hours moves.",
+   "body": [
+    "No S&P 500 company reported earnings after Friday’s close, according to WiseView’s after-hours roundup.",
+    "The source reported Snap-on down 5.09% and Principal Financial Group up 4.86% in after-hours trading. It did not attribute either move to a new earnings release."
+   ],
+   "sources": [
+    {
+     "pub": "WiseView",
+     "title": "After the bell: no S&P 500 reports; Snap-on falls 5% and Principal rises after hours",
+     "url": "https://wiseview.ai/news/earnings-after-the-bell-2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "20261212-am-ftse-100-ends-a-two-week-run-as-energy-a",
+   "date": "2026-12-12",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "UK",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Growth",
+    "Rates",
+    "Banking"
+   ],
+   "keywords": [
+    "FTSE 100",
+    "UK banks",
+    "energy shares",
+    "GDP"
+   ],
+   "companies": [],
+   "cov": 0.72,
+   "imp": 0.52,
+   "title": "FTSE 100 ends a two-week run as energy and banks fall",
+   "dek": "Energy and bank shares weighed on London equities as weak growth data added uncertainty over monetary policy.",
+   "body": [
+    "The FTSE 100 fell 0.79% on Friday to 10,790.92, snapping a two-week winning streak, while the FTSE 250 lost 0.3%.",
+    "Reuters attributed pressure on the blue-chip index to energy and banking stocks. The UK’s stagnant October GDP also led investors to reassess the Bank of England rate outlook."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters via MarketScreener",
+     "title": "FTSE 100 snaps two-week rally as energy, bank stocks fall",
+     "url": "https://hk.marketscreener.com/news/ftse-100-snaps-two-week-rally-as-energy-bank-stocks-fall-ce7850d9d98cf025"
+    }
+   ]
+  },
+  {
+   "id": "20261212-am-oracle-and-micron-results-loom-after-a-b",
+   "date": "2026-12-12",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Earnings",
+    "Tech",
+    "Growth"
+   ],
+   "keywords": [
+    "Oracle",
+    "Micron",
+    "AI investment",
+    "US data"
+   ],
+   "companies": [
+    {
+     "name": "Oracle",
+     "ticker": "ORCL",
+     "move": 0,
+     "series": [
+      94.8,
+      97.18,
+      99.35,
+      96.76,
+      97.18
+     ],
+     "dates": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Micron Technology",
+     "ticker": "MU",
+     "move": 0,
+     "series": [
+      678.12,
+      665.15,
+      739.08,
+      709.77,
+      756.75
+     ],
+     "dates": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.7,
+   "imp": 0.47,
+   "title": "Oracle and Micron results loom after a bruising week for US stocks",
+   "dek": "The coming week’s tech earnings and economic releases will test sentiment after a bruising stretch for US stocks.",
+   "body": [
+    "The Nasdaq and S&P 500 recovered on Friday, but the S&P 500 remained 9.6% below its October 6 record high, Reuters reported.",
+    "Investors are set to focus next week on Oracle and Micron results, alongside US retail sales, producer inflation and manufacturing data. The reports may help investors assess the outlook for AI investment and the wider economy."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Wall St Week Ahead Investors seek balm in tech earnings after bruising week",
+     "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-rocky-week-2026-12-11/"
+    }
+   ]
+  },
+  {
+   "id": "20261212-am-sterling-recovers-modestly-but-remains-s",
+   "date": "2026-12-12",
+   "ed": "AM",
+   "scope": "Macro",
+   "region": "UK",
+   "asset": "FX",
+   "sentiment": "Neutral",
+   "themes": [
+    "FX",
+    "Rates",
+    "Growth"
+   ],
+   "keywords": [
+    "sterling",
+    "GBP/USD",
+    "UK GDP",
+    "BoE"
+   ],
+   "companies": [],
+   "cov": 0.65,
+   "imp": 0.36,
+   "title": "Sterling recovers modestly but remains set for a weekly fall",
+   "dek": "The pound recovered part of its previous-session loss but remained on track for another weekly decline.",
+   "body": [
+    "Sterling was little changed by Friday’s UK GDP report, with Reuters reporting a 0.3% rise to $1.2945 after the pound had fallen 1.1% in the previous session.",
+    "The currency was still set for a second consecutive weekly decline. Investors were weighing the flat growth data alongside the prospect of a Bank of England rate decision the following week."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Sterling recoups some losses versus dollar, but set for weekly fall",
+     "url": "http://reuters.com/world/uk/sterling-recoups-some-losses-versus-dollar-set-weekly-fall-2026-12-11/"
+    }
+   ]
+  },
+  {
+   "id": "20261212-am-us-semiconductor-shares-rebound-after-st",
+   "date": "2026-12-12",
+   "ed": "AM",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Tech",
+    "AI",
+    "Earnings"
+   ],
+   "keywords": [
+    "semiconductors",
+    "AI",
+    "data centres",
+    "US stocks"
+   ],
+   "companies": [],
+   "cov": 0.6,
+   "imp": 0.51,
+   "title": "US semiconductor shares rebound after steep sell-off",
+   "dek": "Chip shares rallied as investors reassessed the technology sell-off, although financing concerns remained in focus.",
+   "body": [
+    "The US semiconductor index gained 4.2% on Friday, rebounding after a 4.7% fall in the previous session, as technology shares recovered some losses.",
+    "Reuters reported that the rebound followed concerns over returns from major AI data-centre spending and borrowing tied to infrastructure projects. The move offered some relief but did not erase the week’s broader market losses."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters via Yahoo Finance",
+     "title": "US stocks end mostly higher and bonds gain as oil drops",
+     "url": "https://sg.finance.yahoo.com/news/stocks-slide-ai-financing-worries-013122665.html"
+    }
+   ]
+  },
   {
    "id": "20261211-am-ai-funding-worries-trigger-a-global-tech",
    "date": "2026-12-11",
@@ -32,14 +588,16 @@
       130.87,
       129.86,
       132.82,
-      125.57
+      125.57,
+      127.53
      ],
      "dates": [
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -243,14 +801,16 @@
       1096.73,
       1085.86,
       1081.25,
-      1066.3199
+      1066.3199,
+      1048.88
      ],
      "dates": [
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -296,18 +856,18 @@
      "ticker": "NOVO-B.CO",
      "move": 0,
      "series": [
-      288.1,
       286.2,
       282.75,
       281.8,
-      285.15
+      285.15,
+      286.2
      ],
      "dates": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "DKK"
@@ -353,20 +913,20 @@
      "ticker": "BTC-USD",
      "move": -3.9,
      "series": [
-      43018.3359,
       46408.9492,
       47403.4336,
       47297.5195,
       50420.1289,
-      46796.6211
+      46876.6289,
+      47536.4883
      ],
      "dates": [
-      "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-11"
+      "2026-12-10",
+      "2026-12-12"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -376,20 +936,20 @@
      "ticker": "ETH-USD",
      "move": -2,
      "series": [
-      1327.8859,
       1431.2723,
       1442.1001,
       1428.8314,
       1509.6072,
-      1446.12
+      1448.0616,
+      1460.2
      ],
      "dates": [
-      "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-11"
+      "2026-12-10",
+      "2026-12-12"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -399,20 +959,20 @@
      "ticker": "XRP-USD",
      "move": -3.6,
      "series": [
-      0.7364,
       0.7701,
       0.7879,
       0.7889,
       0.8157,
-      0.7816
+      0.7805,
+      0.7784
      ],
      "dates": [
-      "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-11"
+      "2026-12-10",
+      "2026-12-12"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -459,18 +1019,18 @@
      "ticker": "AKER.OL",
      "move": -7.5,
      "series": [
-      1074,
       1058,
       1056,
       1062,
-      1060
+      1060,
+      981
      ],
      "dates": [
-      "2026-12-03",
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "NOK"
@@ -679,7 +1239,8 @@
       98.55,
       98.67,
       107.39,
-      100.59
+      100.59,
+      97.53
      ],
      "dates": [
       "2026-11-27",
@@ -691,7 +1252,8 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -752,7 +1314,8 @@
       130.87,
       129.86,
       132.82,
-      125.57
+      125.57,
+      127.53
      ],
      "dates": [
       "2026-11-27",
@@ -764,7 +1327,8 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -824,7 +1388,8 @@
       14568,
       14498,
       14538,
-      14458
+      14458,
+      14294
      ],
      "dates": [
       "2026-11-27",
@@ -835,7 +1400,8 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -853,7 +1419,8 @@
       2022,
       2040,
       2021,
-      2002
+      2002,
+      1980
      ],
      "dates": [
       "2026-11-27",
@@ -864,7 +1431,8 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -882,7 +1450,8 @@
       4668,
       4663,
       4619,
-      4550
+      4550,
+      4540
      ],
      "dates": [
       "2026-11-27",
@@ -893,7 +1462,8 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -949,7 +1519,8 @@
       148.55,
       151.2,
       151.3,
-      149.55
+      149.55,
+      147.55
      ],
      "dates": [
       "2026-11-27",
@@ -961,7 +1532,8 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "eventIndex": 5,
      "currency": "CHF"
@@ -979,7 +1551,8 @@
       32920,
       33840,
       32800,
-      32840
+      32840,
+      31960
      ],
      "dates": [
       "2026-11-27",
@@ -990,7 +1563,8 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "PLN"
@@ -1008,7 +1582,8 @@
       175.9,
       172.4,
       171.3,
-      174.2
+      174.2,
+      170.5
      ],
      "dates": [
       "2026-11-27",
@@ -1019,7 +1594,8 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -1191,7 +1767,8 @@
       148.55,
       151.2,
       151.3,
-      149.55
+      149.55,
+      147.55
      ],
      "dates": [
       "2026-11-27",
@@ -1203,7 +1780,8 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "eventIndex": 5,
      "currency": "CHF"
@@ -1946,7 +2524,8 @@
       44.1,
       44.04,
       44.3,
-      44.36
+      44.36,
+      44.3
      ],
      "dates": [
       "2026-11-26",
@@ -1958,7 +2537,8 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -1977,7 +2557,8 @@
       310,
       308.2,
       305.9,
-      317
+      317,
+      317.1
      ],
      "dates": [
       "2026-11-26",
@@ -1989,7 +2570,8 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
      ],
      "eventIndex": 5,
      "currency": "EUR"
