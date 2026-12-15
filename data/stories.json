@@ -1,8 +1,712 @@
 {
- "today": "2026-12-12",
- "updated": "2026-12-12T07:02:57.722Z",
- "edition": "AM",
+ "today": "2026-12-15",
+ "updated": "2026-12-15T14:58:45.631Z",
+ "edition": "MD",
  "stories": [
+  {
+   "id": "20261215-md-european-shares-fall-as-banks-and-tech-w",
+   "date": "2026-12-15",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Rates",
+    "Tech",
+    "Banking"
+   ],
+   "keywords": [
+    "STOXX 600",
+    "FTSE 100",
+    "banks",
+    "AI spending"
+   ],
+   "companies": [
+    {
+     "name": "Lloyds Banking Group",
+     "ticker": "LLOY.L",
+     "move": -1.7,
+     "series": [
+      94.2,
+      95.18,
+      93.42,
+      91.86,
+      92.04,
+      88.91
+     ],
+     "dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "eventIndex": 5,
+     "currency": "GBp"
+    },
+    {
+     "name": "Barclays",
+     "ticker": "BARC.L",
+     "move": -2,
+     "series": [
+      411.15,
+      417.6,
+      409.55,
+      402.2,
+      400.7,
+      388.6
+     ],
+     "dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "eventIndex": 5,
+     "currency": "GBp"
+    },
+    {
+     "name": "3i Group",
+     "ticker": "III.L",
+     "move": 0,
+     "series": [
+      2617,
+      2634,
+      2635,
+      2627,
+      2642,
+      2534
+     ],
+     "dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "eventIndex": 5,
+     "currency": "GBp"
+    }
+   ],
+   "cov": 0.95,
+   "imp": 0.65,
+   "title": "European shares fall as banks and tech weigh on markets",
+   "dek": "European equities slipped as banks and technology shares fell amid policy and AI-spending concerns.",
+   "body": [
+    "European shares weakened as technology and banking stocks weighed on the market, with the STOXX 600 down 0.4% at 1006 GMT. Investors were weighing persistent doubts about AI spending and the prospect of central-bank rate moves this week.",
+    "The UK FTSE 100 was down 0.49% at 10,705.02 by 1024 GMT. Lloyds and Barclays each fell nearly 2%, while 3i Group, ICG and St James’s Place dropped between 1.6% and 2.1%."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "European shares slip as tech and banks drag",
+     "url": "https://www.reuters.com/markets/europe/european-shares-open-lower-tech-banks-weigh-2026-12-15/"
+    },
+    {
+     "pub": "Reuters",
+     "title": "Financials pull FTSE lower ahead of BoE decision",
+     "url": "https://www.reuters.com/world/uk/financials-pull-ftse-lower-ahead-boe-decision-2026-12-15/?outputType=chromeless"
+    }
+   ]
+  },
+  {
+   "id": "20261215-md-uk-labour-data-cools-rate-hike-expectati",
+   "date": "2026-12-15",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "UK",
+   "asset": "Rates",
+   "sentiment": "Neutral",
+   "themes": [
+    "Labour market",
+    "Rates",
+    "Inflation"
+   ],
+   "keywords": [
+    "UK jobs",
+    "wages",
+    "Bank of England",
+    "rate expectations"
+   ],
+   "companies": [],
+   "cov": 0.9,
+   "imp": 0.65,
+   "title": "UK labour data cools rate-hike expectations slightly",
+   "dek": "Unemployment increased and wage growth cooled, trimming expectations for a Bank of England rate rise.",
+   "body": [
+    "UK unemployment rose to 4.7% in the three months to October from 4.6%, while regular pay growth slowed to 3.4% from 3.6%. The softer labour figures eased some pressure on the Bank of England ahead of its decision this week.",
+    "Markets priced a 75% chance of a rate increase, down from 80% on Monday, according to LSEG data cited by Reuters. UK inflation figures due Wednesday will provide another signal before the decision."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Financials pull FTSE lower ahead of BoE decision",
+     "url": "https://www.reuters.com/world/uk/financials-pull-ftse-lower-ahead-boe-decision-2026-12-15/?outputType=chromeless"
+    }
+   ]
+  },
+  {
+   "id": "20261215-md-us-producer-prices-dip-though-annual-inf",
+   "date": "2026-12-15",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Rates",
+   "sentiment": "Neutral",
+   "themes": [
+    "Inflation",
+    "Rates",
+    "Growth"
+   ],
+   "keywords": [
+    "US PPI",
+    "wholesale prices",
+    "services",
+    "energy"
+   ],
+   "companies": [],
+   "cov": 0.9,
+   "imp": 0.6,
+   "title": "US producer prices dip, though annual inflation stays high",
+   "dek": "US wholesale prices fell month on month, but annual inflation remained elevated and services costs rose.",
+   "body": [
+    "US producer prices for final demand fell 0.1% in November after a revised 0.1% increase in October, according to the Labor Department. Economists polled by Reuters had expected a 0.2% decline.",
+    "Prices were still 5.7% higher than a year earlier, down from 6.3% in October. Reuters reported that higher service costs could keep inflation elevated even as energy prices fell."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "US producer prices ease in November amid lower energy prices",
+     "url": "https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/"
+    },
+    {
+     "pub": "US Bureau of Labor Statistics",
+     "title": "Producer Price Index News Release",
+     "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm"
+    }
+   ]
+  },
+  {
+   "id": "20261215-md-euro-zone-industrial-production-beats-fo",
+   "date": "2026-12-15",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Rates",
+   "sentiment": "Positive",
+   "themes": [
+    "Growth",
+    "Inflation",
+    "Rates"
+   ],
+   "keywords": [
+    "euro zone",
+    "industrial production",
+    "October",
+    "Eurostat"
+   ],
+   "companies": [],
+   "cov": 0.75,
+   "imp": 0.4,
+   "title": "Euro zone industrial production beats forecasts in October",
+   "dek": "Monthly euro zone factory output unexpectedly increased, although it remained below year-earlier levels.",
+   "body": [
+    "Euro zone industrial production rose 0.2% in October from September, beating Reuters-polled economists’ forecast for a 0.1% decline. September’s monthly increase was revised to 0.3%.",
+    "Output was down 0.2% from a year earlier, a smaller fall than the 1.2% decline economists had expected. The figures offered a more resilient monthly reading but showed annual industrial output remained lower."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Zone euro-Hausse surprise de la production industrielle en octobre",
+     "url": "https://www.reuters.com/fr/economie/zone-euro-hausse-surprise-de-la-production-industrielle-en-octobre-2026-12-15/"
+    }
+   ]
+  },
+  {
+   "id": "20261215-md-oracle-forecast-and-42-billion-in-contra",
+   "date": "2026-12-15",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Earnings",
+    "AI",
+    "Tech"
+   ],
+   "keywords": [
+    "Oracle",
+    "AI",
+    "contracts",
+    "US futures"
+   ],
+   "companies": [
+    {
+     "name": "Oracle",
+     "ticker": "ORCL",
+     "move": 1.8,
+     "series": [
+      97.18,
+      99.35,
+      96.76,
+      97.18,
+      98.6,
+      106.31
+     ],
+     "dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Alphabet",
+     "ticker": "GOOGL",
+     "move": 0,
+     "series": [
+      284.55,
+      282.54,
+      271.98,
+      268.85,
+      266.59,
+      267.47
+     ],
+     "dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Meta Platforms",
+     "ticker": "META",
+     "move": 0,
+     "series": [
+      660.62,
+      651.17,
+      649.34,
+      687.34,
+      659.14,
+      667.13
+     ],
+     "dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.9,
+   "imp": 0.7,
+   "title": "Oracle forecast and $42 billion in contracts lift premarket mood",
+   "dek": "Oracle’s outlook and large new contracts buoyed premarket sentiment despite a backlog decline.",
+   "body": [
+    "Oracle shares rose 1.8% in premarket trading after the company forecast third-quarter revenue above Wall Street estimates and disclosed $42 billion in new contracts with hyperscalers including Google and Meta.",
+    "The results helped lift US index futures as investors looked for reassurance about AI infrastructure spending. Oracle’s contracted backlog had fallen, however, and broader concern about the sector remained."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Wall St futures rebound as Oracle results ease AI nervousness",
+     "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+    }
+   ]
+  },
+  {
+   "id": "20261215-md-cloudflare-raises-forecast-after-signing",
+   "date": "2026-12-15",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Earnings",
+    "AI",
+    "Tech"
+   ],
+   "keywords": [
+    "Cloudflare",
+    "AI deal",
+    "revenue forecast",
+    "premarket"
+   ],
+   "companies": [
+    {
+     "name": "Cloudflare",
+     "ticker": "NET",
+     "move": 4.5,
+     "series": [
+      376,
+      349.6,
+      330.87,
+      309.43,
+      311.54,
+      321.78
+     ],
+     "dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.7,
+   "imp": 0.55,
+   "title": "Cloudflare raises forecast after signing major AI agreement",
+   "dek": "A multiyear AI customer agreement and higher revenue forecast sent Cloudflare higher before the US open.",
+   "body": [
+    "Cloudflare gained 4.5% in premarket trading after signing a seven-year agreement worth more than $8.6 billion with an unnamed AI company. The company also raised its fourth-quarter revenue forecast.",
+    "The announcement came as investors scrutinised the financing needs of AI infrastructure projects and the durability of demand."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Wall St futures rebound as Oracle results ease AI nervousness",
+     "url": "https://www.reuters.com/business/wall-st-futures-rebound-oracle-results-ease-ai-nervousness-2026-12-15/"
+    }
+   ]
+  },
+  {
+   "id": "20261215-md-nvidia-s-reported-china-shipment-pause-h",
+   "date": "2026-12-15",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "Global",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Tech",
+    "Geopolitics",
+    "AI"
+   ],
+   "keywords": [
+    "Nvidia",
+    "China",
+    "export controls",
+    "semiconductors"
+   ],
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "move": 0,
+     "series": [
+      129.86,
+      132.82,
+      125.57,
+      127.53,
+      123.62,
+      122.6366
+     ],
+     "dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "ASML",
+     "ticker": "ASML.AS",
+     "move": 0,
+     "series": [
+      1223,
+      1200,
+      1185,
+      1214.8,
+      1214.6,
+      1203
+     ],
+     "dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    },
+    {
+     "name": "Infineon Technologies",
+     "ticker": "IFX.DE",
+     "move": 0,
+     "series": [
+      45.765,
+      46.225,
+      45.595,
+      45.415,
+      44.895,
+      44.56
+     ],
+     "dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    }
+   ],
+   "cov": 0.85,
+   "imp": 0.65,
+   "title": "Nvidia’s reported China shipment pause hits European chip stocks",
+   "dek": "Nvidia’s reported halt to China shipments weighed on European semiconductor shares.",
+   "body": [
+    "Nvidia told Chinese customers it was suspending shipments of several AI chips designed to comply with US export controls, according to people familiar with the matter cited by Reuters.",
+    "The reported reversal added to pressure on European chip and equipment shares in early trading: ASML, Aixtron and BE Semiconductor fell between 1.4% and 2%, while Infineon and STMicroelectronics dropped more than 1.5%."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "European shares open lower as tech and banks weigh",
+     "url": "https://reuters.com/markets/europe/european-shares-open-lower-tech-banks-weigh-2026-12-15/"
+    },
+    {
+     "pub": "Reuters",
+     "title": "Europe's market rally faces a 2027 stress test",
+     "url": "https://www.reuters.com/business/finance/europes-market-rally-faces-2027-stress-test-2026-12-15/"
+    }
+   ]
+  },
+  {
+   "id": "20261215-md-santander-expects-2026-underlying-profit",
+   "date": "2026-12-15",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Earnings",
+    "Banking",
+    "M&A"
+   ],
+   "keywords": [
+    "Santander",
+    "profit outlook",
+    "acquisitions",
+    "banking"
+   ],
+   "companies": [
+    {
+     "name": "Banco Santander",
+     "ticker": "SAN.MC",
+     "move": 0,
+     "series": [
+      10.612,
+      10.758,
+      10.55,
+      10.342,
+      10.27,
+      10.158
+     ],
+     "dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    }
+   ],
+   "cov": 0.65,
+   "imp": 0.5,
+   "title": "Santander expects 2026 underlying profit to top €15 billion",
+   "dek": "Santander’s 2026 profit outlook tops its existing target, with acquisitions contributing to the expected result.",
+   "body": [
+    "Santander said it expects underlying profit to exceed €15 billion in 2026, supported by recent acquisitions in Britain and the United States.",
+    "On a comparable basis excluding acquisitions, the bank expects profit of around €14.5 billion, up 10% from 2025 and above its target of at least €14.1 billion."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Spain's Santander expects to exceed €15 billion in underlying profit for 2026",
+     "url": "http://reuters.com/business/finance/spains-santander-expects-exceed-15-billion-underlying-profit-2026-2026-12-15/"
+    }
+   ]
+  },
+  {
+   "id": "20261215-md-abb-commits-200-million-to-expand-europe",
+   "date": "2026-12-15",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "AI",
+    "Energy",
+    "Growth"
+   ],
+   "keywords": [
+    "ABB",
+    "investment",
+    "data centres",
+    "electrification"
+   ],
+   "companies": [
+    {
+     "name": "ABB",
+     "ticker": "ABBN.SW",
+     "move": 0,
+     "series": [
+      69.2,
+      69.6,
+      69.36,
+      68.24,
+      68.76,
+      67.52
+     ],
+     "dates": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "eventIndex": 5,
+     "currency": "CHF"
+    }
+   ],
+   "cov": 0.6,
+   "imp": 0.35,
+   "title": "ABB commits $200 million to expand European factories",
+   "dek": "The Swiss engineering group is expanding factories to meet demand from data centres and electrification.",
+   "body": [
+    "ABB said it will invest $200 million to expand European production capacity for data-centre and electrification components, including circuit breakers.",
+    "Around $110 million is earmarked for a factory in Frosinone, Italy, with the remaining investment spread across sites in Bulgaria, France, Finland, Germany, Switzerland and the Czech Republic."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "ABB to spend $200 million expanding factories for data centres, electrification components",
+     "url": "https://www.reuters.com/technology/abb-spend-200-million-expanding-factories-data-centres-electrification-2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "20261215-md-bitcoin-slides-below-44-000-amid-risk-an",
+   "date": "2026-12-15",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Crypto",
+   "sentiment": "Negative",
+   "themes": [
+    "Crypto",
+    "Rates",
+    "Tech"
+   ],
+   "keywords": [
+    "Bitcoin",
+    "Ether",
+    "risk aversion",
+    "security"
+   ],
+   "companies": [
+    {
+     "name": "Bitcoin",
+     "ticker": "BTC-USD",
+     "move": 0,
+     "series": [
+      46876.6289,
+      46930.4453,
+      47602.0625,
+      47585.7734,
+      45696.6406,
+      45045.7305
+     ],
+     "dates": [
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Ethereum",
+     "ticker": "ETH-USD",
+     "move": 0,
+     "series": [
+      1448.0616,
+      1448.6273,
+      1457.7064,
+      1469.5276,
+      1383.4368,
+      1389.6
+     ],
+     "dates": [
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.8,
+   "imp": 0.75,
+   "title": "Bitcoin slides below $44,000 amid risk and security concerns",
+   "dek": "Bitcoin approached its recent lows as risk aversion and security concerns weighed on crypto markets.",
+   "body": [
+    "Bitcoin fell as low as $43,654 before paring losses, remaining near lows reached earlier in December, Reuters reported. Ether also weakened, trading around $1,385 in the market report.",
+    "Reuters cited wider risk aversion and concerns about the security of crypto encryption amid AI-related breakthroughs, alongside investor caution before major central-bank decisions this week."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Dollar rises into slew of central bank meetings",
+     "url": "https://www.reuters.com/world/africa/dollar-one-year-high-pressure-ahead-central-bank-rate-moves-2026-12-15/"
+    }
+   ]
+  },
   {
    "id": "20261212-am-us-technology-shares-rebound-while-the-d",
    "date": "2026-12-12",
@@ -73,14 +777,18 @@
       187000,
       182400,
       186900,
-      175900
+      175900,
+      175500,
+      171700
      ],
      "dates": [
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
      ],
      "eventIndex": 5,
      "currency": "KRW"
@@ -94,14 +802,18 @@
       1270000,
       1229000,
       1268000,
-      1165000
+      1165000,
+      1191000,
+      1155000
      ],
      "dates": [
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
      ],
      "eventIndex": 5,
      "currency": "KRW"
@@ -220,18 +932,22 @@
      "ticker": "SGRO.L",
      "move": 0,
      "series": [
-      933.4,
       936,
       929.8,
       928.2,
-      919.4
+      919.4,
+      925,
+      932.6,
+      947.15
      ],
      "dates": [
-      "2026-12-04",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -322,14 +1038,18 @@
       354.59,
       354.74,
       344.95,
-      345.05
+      345.05,
+      340.61,
+      339.77
      ],
      "dates": [
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -343,14 +1063,18 @@
       108.41,
       107.47,
       98.11,
-      89.64
+      89.64,
+      94.12,
+      95.22
      ],
      "dates": [
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -437,14 +1161,18 @@
       97.18,
       99.35,
       96.76,
-      97.18
+      97.18,
+      98.6,
+      106.35
      ],
      "dates": [
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -458,14 +1186,18 @@
       665.15,
       739.08,
       709.77,
-      756.75
+      756.75,
+      739.65,
+      759.46
      ],
      "dates": [
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -589,7 +1321,9 @@
       129.86,
       132.82,
       125.57,
-      127.53
+      127.53,
+      123.62,
+      122.6331
      ],
      "dates": [
       "2026-12-04",
@@ -597,7 +1331,9 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -802,7 +1538,9 @@
       1085.86,
       1081.25,
       1066.3199,
-      1048.88
+      1048.88,
+      1036.5601,
+      1030.54
      ],
      "dates": [
       "2026-12-04",
@@ -810,7 +1548,9 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -860,14 +1600,20 @@
       282.75,
       281.8,
       285.15,
-      286.2
+      286.2,
+      286.55,
+      278.9,
+      273.25
      ],
      "dates": [
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
      ],
      "eventIndex": 5,
      "currency": "DKK"
@@ -918,7 +1664,11 @@
       47297.5195,
       50420.1289,
       46876.6289,
-      47536.4883
+      46930.4453,
+      47602.0625,
+      47585.7734,
+      45696.6406,
+      45025.9688
      ],
      "dates": [
       "2026-12-06",
@@ -926,7 +1676,11 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-12"
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -941,7 +1695,11 @@
       1428.8314,
       1509.6072,
       1448.0616,
-      1460.2
+      1448.6273,
+      1457.7064,
+      1469.5276,
+      1383.4368,
+      1389.6
      ],
      "dates": [
       "2026-12-06",
@@ -949,7 +1707,11 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-12"
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -964,7 +1726,11 @@
       0.7889,
       0.8157,
       0.7805,
-      0.7784
+      0.7747,
+      0.7775,
+      0.7859,
+      0.745,
+      0.7498
      ],
      "dates": [
       "2026-12-06",
@@ -972,7 +1738,11 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-12"
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1023,14 +1793,20 @@
       1056,
       1062,
       1060,
-      981
+      981,
+      939,
+      968,
+      960
      ],
      "dates": [
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15"
      ],
      "eventIndex": 5,
      "currency": "NOK"
