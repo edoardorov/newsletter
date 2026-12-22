@@ -1,8 +1,686 @@
 {
- "today": "2026-12-15",
- "updated": "2026-12-15T14:58:45.631Z",
+ "today": "2026-12-22",
+ "updated": "2026-12-22T14:36:17.624Z",
  "edition": "MD",
  "stories": [
+  {
+   "id": "20261222-md-us-chip-export-legislation-rekindles-anx",
+   "date": "2026-12-22",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Tech",
+    "Geopolitics",
+    "AI"
+   ],
+   "keywords": [
+    "AI trade",
+    "chip exports",
+    "China",
+    "semiconductors"
+   ],
+   "companies": [
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "move": -5.2,
+     "series": [
+      119.22,
+      123.28,
+      137.77,
+      141.22,
+      141.44,
+      135.78
+     ],
+     "dates": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Advanced Micro Devices",
+     "ticker": "AMD",
+     "move": -5.7,
+     "series": [
+      415.79,
+      454.45,
+      507.18,
+      512.84,
+      504.94,
+      469.7582
+     ],
+     "dates": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Micron Technology",
+     "ticker": "MU",
+     "move": -5.5,
+     "series": [
+      743.26,
+      801.79,
+      859.81,
+      806.37,
+      800,
+      763.18
+     ],
+     "dates": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.95,
+   "imp": 0.82,
+   "title": "US chip-export legislation rekindles anxiety over the AI trade.",
+   "dek": "Fresh US chip-export curbs unsettled semiconductor shares and revived doubts about the AI trade ahead of key inflation data.",
+   "body": [
+    "The US House approved legislation to tighten restrictions on exports of advanced AI chips to China and other countries, reviving concerns about the AI trade. Before the US open, Nasdaq 100 futures fell as much as 1.19%, while Nvidia, AMD and Micron were down 5.2%, 5.7% and 5.5%, respectively, in premarket trading.",
+    "The move pressured chipmakers in Europe and the US, while Microsoft and Apple were among the large technology stocks showing gains in premarket trading. Investors were also looking ahead to Wednesday’s US PCE inflation report."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters",
+     "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261222-md-european-equities-rise-as-banks-and-defe",
+   "date": "2026-12-22",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Tech",
+    "Growth"
+   ],
+   "keywords": [
+    "STOXX 600",
+    "banks",
+    "defence",
+    "chipmakers"
+   ],
+   "companies": [
+    {
+     "name": "ASML",
+     "ticker": "ASML.AS",
+     "move": -2.8,
+     "series": [
+      1197.4,
+      1226,
+      1299,
+      1322.6,
+      1295.4,
+      1252
+     ],
+     "dates": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    },
+    {
+     "name": "BE Semiconductor Industries",
+     "ticker": "BESI.AS",
+     "move": -2.8,
+     "series": [
+      133.65,
+      135.5,
+      144.35,
+      145.8,
+      142.35,
+      136.95
+     ],
+     "dates": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    },
+    {
+     "name": "Aixtron",
+     "ticker": "AIXA.DE",
+     "move": -4.2,
+     "series": [
+      28.61,
+      28.65,
+      30.49,
+      31.93,
+      31.52,
+      30.39
+     ],
+     "dates": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    }
+   ],
+   "cov": 0.84,
+   "imp": 0.55,
+   "title": "European equities rise as banks and defence offset chip-sector weakness.",
+   "dek": "Banks and defence lifted European benchmarks, but technology shares lagged on the US chip-export story.",
+   "body": [
+    "European shares were higher in the session, with the STOXX 600 up 0.64% at 651.25 by 0815 GMT and near a two-week high. Banking and defence stocks led early gains, while the technology sector fell 1.2% as chip-export curbs weighed on equipment makers.",
+    "ASML and BE Semiconductor each fell 2.8% in the early session, while Aixtron was down 4.2%. Later Reuters reporting put the DAX 0.7% higher around midday."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "European shares near two-week high on broad gains; tech lags",
+     "url": "https://www.reuters.com/business/aerospace-defense/european-shares-rise-banks-defence-stocks-gain-tech-lags-2026-12-22/"
+    },
+    {
+     "pub": "Reuters",
+     "title": "Jahresendrally beim Dax nimmt weiter Fahrt auf - Tech-Werte tiefer",
+     "url": "https://www.reuters.com/de/unternehmen/jahresendrally-beim-dax-nimmt-weiter-fahrt-auf-tech-werte-tiefer-2026-12-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261222-md-reckitt-cuts-its-sales-outlook-again-as-",
+   "date": "2026-12-22",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "UK",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Earnings",
+    "Consumer"
+   ],
+   "keywords": [
+    "China",
+    "sales guidance",
+    "consumer goods",
+    "forecast"
+   ],
+   "companies": [
+    {
+     "name": "Reckitt",
+     "ticker": "RKT.L",
+     "move": -8.2,
+     "series": [
+      5530,
+      5472,
+      5396,
+      5426,
+      5464,
+      4972
+     ],
+     "dates": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "eventIndex": 5,
+     "currency": "GBp"
+    }
+   ],
+   "cov": 0.92,
+   "imp": 0.75,
+   "title": "Reckitt cuts its sales outlook again as China trading deteriorates.",
+   "dek": "The Dettol and Lysol maker lowered its sales outlook for a second time in two months, while holding its profit expectations.",
+   "body": [
+    "Reckitt cut its 2026 core like-for-like sales growth forecast to 3%–3.5%, from 3.5%–4.5%, citing weaker China trading and tighter restrictions on marketing through social-commerce channels. It expects fourth-quarter like-for-like sales in China to fall by a mid-teens percentage.",
+    "The company kept its profit and margin expectations unchanged. Its shares fell as much as 8.2% to 5,018 pence, according to Reuters."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Reckitt cuts annual sales view again on weak China",
+     "url": "https://www.reuters.com/world/china/reckitt-cuts-annual-sales-view-again-weak-china-2026-12-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261222-md-bkw-lowers-its-2026-earnings-target-as-e",
+   "date": "2026-12-22",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Earnings",
+    "Energy"
+   ],
+   "keywords": [
+    "BKW",
+    "earnings outlook",
+    "power generation",
+    "geopolitics"
+   ],
+   "companies": [
+    {
+     "name": "BKW",
+     "ticker": "BKW.SW",
+     "move": -9.2,
+     "series": [
+      127.2,
+      126.7,
+      127.8,
+      128.5,
+      129.3,
+      111.4
+     ],
+     "dates": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "eventIndex": 5,
+     "currency": "CHF"
+    }
+   ],
+   "cov": 0.55,
+   "imp": 0.68,
+   "title": "BKW lowers its 2026 earnings target as energy results fall short.",
+   "dek": "Weak Energy Solutions earnings prompted a sharp downgrade to the Swiss company’s annual profit outlook.",
+   "body": [
+    "Swiss power company BKW lowered its 2026 EBIT forecast to CHF490m–CHF550m from its previous expectation of the lower end of a CHF650m–CHF750m range. It blamed markedly weaker-than-expected results in Energy Solutions, citing weather conditions and geopolitics.",
+    "Reuters reported the shares were down 9.2% after the announcement."
+   ],
+   "sources": [
+    {
+     "pub": "BKW",
+     "title": "BKW lowers guidance for 2026*",
+     "url": "https://www.bkw.com/en/press-releases/bkw-lowers-guidance-for-2026"
+    },
+    {
+     "pub": "Reuters",
+     "title": "European shares near two-week high on broad gains; tech lags",
+     "url": "https://www.reuters.com/business/aerospace-defense/european-shares-rise-banks-defence-stocks-gain-tech-lags-2026-12-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261222-md-bitcoin-s-brief-rebound-leaves-it-on-cou",
+   "date": "2026-12-22",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Crypto",
+   "sentiment": "Negative",
+   "themes": [
+    "Crypto",
+    "Regulation"
+   ],
+   "keywords": [
+    "Bitcoin",
+    "ETF outflows",
+    "security",
+    "PCE"
+   ],
+   "companies": [
+    {
+     "name": "Bitcoin",
+     "ticker": "BTC-USD",
+     "move": 0,
+     "series": [
+      44772.5352,
+      45702.8281,
+      47046.8398,
+      46406.3281,
+      44984.3203,
+      45440.3789
+     ],
+     "dates": [
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.8,
+   "imp": 0.7,
+   "title": "Bitcoin’s brief rebound leaves it on course for its worst quarter since 2022.",
+   "dek": "A modest London bounce has done little to reverse Bitcoin’s steep quarterly loss as investors remain wary of outflows and security concerns.",
+   "body": [
+    "Bitcoin was around $45,400 in London trading, up about 1.1% on the day, but remained on course for a quarterly decline of roughly 45.5%. Bloomberg said that would be its steepest quarterly fall since the three months through June 2022.",
+    "ETF outflows and concern about the long-term security of crypto networks have weighed on sentiment. A Dow Jones report said Bitcoin ETF outflows were close to $1.7bn so far this month; US PCE inflation and the final Q3 GDP estimate are due Wednesday."
+   ],
+   "sources": [
+    {
+     "pub": "Bloomberg",
+     "title": "Bitcoin Nears Its Worst Quarter Since 2022 Crypto Collapse",
+     "url": "https://news.bloomberglaw.com/business-and-practice/bitcoin-nears-its-worst-quarter-since-2022-crypto-collapse"
+    },
+    {
+     "pub": "Dow Jones via Morningstar",
+     "title": "Bitcoin Back Above $45,000 But Sustained Rebound Remains Elusive — Update",
+     "url": "https://www.morningstar.com/news/dow-jones/202612221911/bitcoin-back-above-45000-but-sustained-rebound-remains-elusive-update"
+    }
+   ]
+  },
+  {
+   "id": "20261222-md-nordex-books-about-550mw-of-us-wind-turb",
+   "date": "2026-12-22",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Energy",
+    "Earnings"
+   ],
+   "keywords": [
+    "Nordex",
+    "wind power",
+    "US orders",
+    "407MW"
+   ],
+   "companies": [
+    {
+     "name": "Nordex",
+     "ticker": "NDX1.DE",
+     "move": 0.8,
+     "series": [
+      39.38,
+      39.06,
+      39.08,
+      39.22,
+      39.16,
+      39.68
+     ],
+     "dates": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    }
+   ],
+   "cov": 0.5,
+   "imp": 0.35,
+   "title": "Nordex books about 550MW of US wind-turbine orders.",
+   "dek": "The German turbine maker’s new US orders include its largest North American project to date.",
+   "body": [
+    "Nordex said it secured US wind-turbine orders totalling about 550 megawatts, including a 407MW project that it described as its largest single project in North America. Installation is scheduled for 2027 and 2028.",
+    "Reuters reported Nordex shares edged higher in European trading."
+   ],
+   "sources": [
+    {
+     "pub": "Nordex",
+     "title": "Nordex Group secures 550 MW in new U.S. orders, including its largest project in North America",
+     "url": "https://www.nordex-online.com/en/2026/12/nordex-group-secures-550-mw-in-new-u-s-orders-including-its-largest-project-in-north-america/"
+    },
+    {
+     "pub": "Reuters via MarketScreener",
+     "title": "Jahresendrally beim Dax nimmt weiter Fahrt auf - Tech-Werte tiefer",
+     "url": "https://www.reuters.com/de/unternehmen/jahresendrally-beim-dax-nimmt-weiter-fahrt-auf-tech-werte-tiefer-2026-12-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261222-md-hornbach-shares-gain-after-strong-quarte",
+   "date": "2026-12-22",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Earnings",
+    "Consumer"
+   ],
+   "keywords": [
+    "Hornbach",
+    "quarterly results",
+    "retail",
+    "Germany"
+   ],
+   "companies": [
+    {
+     "name": "Hornbach Holding",
+     "ticker": "HBH.DE",
+     "move": 1.9,
+     "series": [
+      96.2,
+      95.3,
+      94.2,
+      94.9,
+      93.6,
+      94.6
+     ],
+     "dates": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    }
+   ],
+   "cov": 0.4,
+   "imp": 0.25,
+   "title": "Hornbach shares gain after strong quarterly results.",
+   "dek": "The retailer’s quarterly update drew buying interest in a session when European technology stocks were under pressure.",
+   "body": [
+    "German home-improvement retailer Hornbach rose nearly 2% after reporting strong quarterly results, according to Reuters. The available market report did not detail the results figures.",
+    "The move stood out against weakness in chip-related shares in the German market."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters via MarketScreener",
+     "title": "Year-end rally in DAX gathers pace, tech stocks lower",
+     "url": "https://sa.marketscreener.com/news/year-end-rally-in-dax-gathers-pace-tech-stocks-lower-ce7850d3de8df021"
+    }
+   ]
+  },
+  {
+   "id": "20261222-md-london-shares-rise-as-financial-and-ener",
+   "date": "2026-12-22",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "UK",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Growth",
+    "Energy"
+   ],
+   "keywords": [
+    "FTSE 100",
+    "FTSE 250",
+    "energy",
+    "financials"
+   ],
+   "companies": [],
+   "cov": 0.72,
+   "imp": 0.35,
+   "title": "London shares rise as financial and energy stocks support the FTSE 100.",
+   "dek": "Financial and energy shares helped London’s main index advance despite pressure on technology and consumer names.",
+   "body": [
+    "London’s FTSE 100 rose 0.39% by 1039 GMT, while the FTSE 250 gained 0.12%, Reuters reported. Financial and energy shares supported the blue-chip index as broader global sentiment was pressured by renewed AI concerns.",
+    "Reckitt was a notable laggard after cutting its sales outlook."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "FTSE 100 gains as financial and energy stocks advance; Reckitt falls",
+     "url": "https://www.reuters.com/world/uk/ftse-100-gains-financial-energy-stocks-advance-reckitt-falls-2026-12-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261222-md-markets-price-another-ecb-rate-increase-",
+   "date": "2026-12-22",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Rates",
+   "sentiment": "Negative",
+   "themes": [
+    "Rates",
+    "Inflation"
+   ],
+   "keywords": [
+    "ECB",
+    "rates",
+    "PCE",
+    "inflation"
+   ],
+   "companies": [],
+   "cov": 0.46,
+   "imp": 0.42,
+   "title": "Markets price another ECB rate increase by June as investors await US PCE.",
+   "dek": "Rate expectations point to another ECB increase by mid-2027, while US inflation data remains the next near-term focus.",
+   "body": [
+    "Markets were pricing in a quarter-point ECB rate increase by June next year, following a similar-sized move last week, according to LSEG estimates cited by Reuters. The pricing underscores a shift toward expectations of tighter policy in the months ahead.",
+    "Investors were also waiting for Wednesday’s US PCE inflation report for clues on the Federal Reserve’s rate path."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "European shares near two-week high on broad gains; tech lags",
+     "url": "https://www.reuters.com/business/aerospace-defense/european-shares-rise-banks-defence-stocks-gain-tech-lags-2026-12-22/"
+    }
+   ]
+  },
+  {
+   "id": "20261222-md-european-banks-and-defence-shares-lead-t",
+   "date": "2026-12-22",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Banking",
+    "Geopolitics"
+   ],
+   "keywords": [
+    "banks",
+    "defence",
+    "Societe Generale",
+    "Renk"
+   ],
+   "companies": [
+    {
+     "name": "Societe Generale",
+     "ticker": "GLE.PA",
+     "move": 1.8,
+     "series": [
+      64.29,
+      63.68,
+      65.83,
+      67.37,
+      68.34,
+      68.95
+     ],
+     "dates": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    },
+    {
+     "name": "Renk Group",
+     "ticker": "R3NK.DE",
+     "move": 2.3,
+     "series": [
+      36.945,
+      35.87,
+      36.05,
+      35.9,
+      37.555,
+      38.13
+     ],
+     "dates": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    }
+   ],
+   "cov": 0.52,
+   "imp": 0.32,
+   "title": "European banks and defence shares lead the session’s gainers.",
+   "dek": "Banks and defence stocks outperformed across Europe, cushioning the effect of weakness in technology.",
+   "body": [
+    "European banking shares rose 1.3% in early trading, with Societe Generale up 1.8%; aerospace and defence gained 1%, and Renk Group advanced 2.3%. These gains helped offset losses among technology shares.",
+    "The moves reflected a sector rotation as investors weighed chip-export restrictions and positioned ahead of the holiday period."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters via Euronext",
+     "title": "European shares rise as banks, defence stocks gain; tech lags",
+     "url": "https://live.euronext.com/fr/node/12932304"
+    }
+   ]
+  },
   {
    "id": "20261215-md-european-shares-fall-as-banks-and-tech-w",
    "date": "2026-12-15",
@@ -33,7 +711,12 @@
       93.42,
       91.86,
       92.04,
-      88.91
+      89.32,
+      88.22,
+      90,
+      91.82,
+      92.58,
+      92.88
      ],
      "dates": [
       "2026-12-08",
@@ -41,7 +724,12 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -56,7 +744,12 @@
       409.55,
       402.2,
       400.7,
-      388.6
+      385.9,
+      383,
+      397.2,
+      401,
+      404.5,
+      403.3761
      ],
      "dates": [
       "2026-12-08",
@@ -64,7 +757,12 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -79,7 +777,12 @@
       2635,
       2627,
       2642,
-      2534
+      2527,
+      2555,
+      2565,
+      2627,
+      2634,
+      2638
      ],
      "dates": [
       "2026-12-08",
@@ -87,7 +790,12 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -257,7 +965,12 @@
       96.76,
       97.18,
       98.6,
-      106.31
+      108.32,
+      112.42,
+      120.01,
+      120.46,
+      120.98,
+      117.93
      ],
      "dates": [
       "2026-12-08",
@@ -265,7 +978,12 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -280,7 +998,12 @@
       271.98,
       268.85,
       266.59,
-      267.47
+      262.57,
+      266,
+      279.92,
+      282.49,
+      290.16,
+      287.66
      ],
      "dates": [
       "2026-12-08",
@@ -288,7 +1011,12 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -303,7 +1031,12 @@
       649.34,
       687.34,
       659.14,
-      667.13
+      657.72,
+      677.91,
+      703.8,
+      712.46,
+      722.49,
+      727.9065
      ],
      "dates": [
       "2026-12-08",
@@ -311,7 +1044,12 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -363,7 +1101,12 @@
       330.87,
       309.43,
       311.54,
-      321.78
+      343.54,
+      348.51,
+      366.05,
+      374.83,
+      398,
+      389.505
      ],
      "dates": [
       "2026-12-08",
@@ -371,7 +1114,12 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -423,7 +1171,12 @@
       125.57,
       127.53,
       123.62,
-      122.6366
+      119.22,
+      123.28,
+      137.77,
+      141.22,
+      141.44,
+      135.7793
      ],
      "dates": [
       "2026-12-08",
@@ -431,7 +1184,12 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -446,7 +1204,12 @@
       1185,
       1214.8,
       1214.6,
-      1203
+      1197.4,
+      1226,
+      1299,
+      1322.6,
+      1295.4,
+      1252
      ],
      "dates": [
       "2026-12-08",
@@ -454,7 +1217,12 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -469,7 +1237,12 @@
       45.595,
       45.415,
       44.895,
-      44.56
+      44.655,
+      45.19,
+      47.96,
+      50,
+      49.795,
+      48.765
      ],
      "dates": [
       "2026-12-08",
@@ -477,7 +1250,12 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -534,7 +1312,12 @@
       10.55,
       10.342,
       10.27,
-      10.158
+      10.138,
+      9.988,
+      10.17,
+      10.252,
+      10.43,
+      10.546
      ],
      "dates": [
       "2026-12-08",
@@ -542,7 +1325,12 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -594,7 +1382,12 @@
       69.36,
       68.24,
       68.76,
-      67.52
+      67.52,
+      66.56,
+      68.52,
+      69.2,
+      69.26,
+      68.72
      ],
      "dates": [
       "2026-12-08",
@@ -602,7 +1395,12 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22"
      ],
      "eventIndex": 5,
      "currency": "CHF"
@@ -654,7 +1452,12 @@
       47602.0625,
       47585.7734,
       45696.6406,
-      45045.7305
+      44234.3945,
+      43988.5391,
+      44772.5352,
+      45702.8281,
+      47046.8398,
+      46406.3281
      ],
      "dates": [
       "2026-12-10",
@@ -662,7 +1465,12 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -677,7 +1485,12 @@
       1457.7064,
       1469.5276,
       1383.4368,
-      1389.6
+      1379.5851,
+      1358.8394,
+      1435.2389,
+      1514.7931,
+      1563.3582,
+      1540.1575
      ],
      "dates": [
       "2026-12-10",
@@ -685,7 +1498,12 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -779,7 +1597,11 @@
       186900,
       175900,
       175500,
-      171700
+      171700,
+      174000,
+      179000,
+      178100,
+      185600
      ],
      "dates": [
       "2026-12-07",
@@ -788,7 +1610,11 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21"
      ],
      "eventIndex": 5,
      "currency": "KRW"
@@ -804,7 +1630,11 @@
       1268000,
       1165000,
       1191000,
-      1155000
+      1155000,
+      1176000,
+      1224000,
+      1225000,
+      1247000
      ],
      "dates": [
       "2026-12-07",
@@ -813,7 +1643,11 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21"
      ],
      "eventIndex": 5,
      "currency": "KRW"
@@ -938,7 +1772,11 @@
       919.4,
       925,
       932.6,
-      947.15
+      945,
+      927.8,
+      946,
+      960,
+      950
      ],
      "dates": [
       "2026-12-07",
@@ -947,7 +1785,11 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -1040,7 +1882,11 @@
       344.95,
       345.05,
       340.61,
-      339.77
+      334.25,
+      335.16,
+      339.24,
+      340.58,
+      344.03
      ],
      "dates": [
       "2026-12-07",
@@ -1049,7 +1895,11 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1065,7 +1915,11 @@
       98.11,
       89.64,
       94.12,
-      95.22
+      93.22,
+      92.41,
+      94.64,
+      95.77,
+      96.58
      ],
      "dates": [
       "2026-12-07",
@@ -1074,7 +1928,11 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1163,7 +2021,11 @@
       96.76,
       97.18,
       98.6,
-      106.35
+      108.32,
+      112.42,
+      120.01,
+      120.46,
+      120.98
      ],
      "dates": [
       "2026-12-07",
@@ -1172,7 +2034,11 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1188,7 +2054,11 @@
       709.77,
       756.75,
       739.65,
-      759.46
+      743.26,
+      801.79,
+      859.81,
+      806.37,
+      800
      ],
      "dates": [
       "2026-12-07",
@@ -1197,7 +2067,11 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21"
      ],
      "eventIndex": 5,
      "currency": "USD"
