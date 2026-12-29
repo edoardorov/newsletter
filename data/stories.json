@@ -1,8 +1,519 @@
 {
  "today": "2026-12-29",
- "updated": "2026-12-29T15:25:26.181Z",
- "edition": "MD",
+ "updated": "2026-12-29T21:10:29.759Z",
+ "edition": "PM",
  "stories": [
+  {
+   "id": "20261229-pm-technology-weakness-leaves-us-shares-low",
+   "date": "2026-12-29",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Tech",
+    "Rates"
+   ],
+   "keywords": [
+    "US equities",
+    "Nasdaq-100",
+    "technology",
+    "energy"
+   ],
+   "companies": [
+    {
+     "name": "Microsoft",
+     "ticker": "MSFT",
+     "move": -0.5,
+     "series": [
+      458.76,
+      458.91,
+      460.21,
+      466.63,
+      463.73,
+      461.84
+     ],
+     "dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "move": -0.1,
+     "series": [
+      141.44,
+      134.93,
+      140.81,
+      141.83,
+      141.85,
+      140.11
+     ],
+     "dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.65,
+   "imp": 0.45,
+   "title": "Technology weakness leaves US shares lower in late-session trading",
+   "dek": "Late-session reporting showed a modestly mixed-to-lower US market, with technology weighing and energy outperforming.",
+   "body": [
+    "US shares were lower in late-session reporting, with the S&P 500 down 0.35% and Nasdaq-100 down 0.64%; the Dow was fractionally higher, up 0.02%. The available post-market report did not provide verified final closing levels.",
+    "Reuters’ session coverage showed technology among the drags: the S&P 500 technology sector was down 0.3%, with Microsoft off 0.5% and Nvidia down 0.1%. Energy was the exception, up 1% in morning trading as oil prices rose."
+   ],
+   "sources": [
+    {
+     "pub": "NextFin",
+     "title": "US Stock Post-Market Report - December 29, 2026",
+     "url": "https://www.nextfin.ai/en/news/us-stock-post-market-report-december-29-2026-cef5eea8a9"
+    },
+    {
+     "pub": "Reuters",
+     "title": "Wall Street muted as AI trade jitters, rising yields sap risk appetite",
+     "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+    }
+   ]
+  },
+  {
+   "id": "20261229-pm-treasury-yields-stay-above-5-as-traders-",
+   "date": "2026-12-29",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Rates",
+   "sentiment": "Negative",
+   "themes": [
+    "Rates",
+    "Inflation"
+   ],
+   "keywords": [
+    "Treasury yields",
+    "Federal Reserve",
+    "minutes",
+    "rate outlook"
+   ],
+   "companies": [],
+   "cov": 0.9,
+   "imp": 0.75,
+   "title": "Treasury yields stay above 5% as traders await Fed minutes",
+   "dek": "Treasury yields remained elevated ahead of the Federal Reserve minutes due Wednesday.",
+   "body": [
+    "The 10-year Treasury yield rose above 5%, its highest level since December 4, Reuters reported, adding to pressure on equities.",
+    "Investors were looking to Wednesday’s Federal Reserve meeting minutes for clues on the rate outlook. Reuters reported that markets were pricing an 83% chance of a quarter-point Fed increase at the next meeting."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Wall Street muted as AI trade jitters, rising yields sap risk appetite",
+     "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+    },
+    {
+     "pub": "Reuters",
+     "title": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+     "url": "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/"
+    }
+   ]
+  },
+  {
+   "id": "20261229-pm-retailers-lead-reported-us-gainers-as-te",
+   "date": "2026-12-29",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Consumer",
+    "Earnings"
+   ],
+   "keywords": [
+    "retail",
+    "Dollar Tree",
+    "Target",
+    "stock movers"
+   ],
+   "companies": [
+    {
+     "name": "Dollar Tree",
+     "ticker": "DLTR",
+     "move": 4.3,
+     "series": [
+      145.5,
+      147.02,
+      148.06,
+      147.31,
+      153.58,
+      151.14
+     ],
+     "dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Target",
+     "ticker": "TGT",
+     "move": 2.7,
+     "series": [
+      159.19,
+      160.64,
+      160.39,
+      157.95,
+      162.17,
+      162.01
+     ],
+     "dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Best Buy",
+     "ticker": "BBY",
+     "move": 2.5,
+     "series": [
+      91.88,
+      92.53,
+      92.47,
+      92.65,
+      94.98,
+      95.105
+     ],
+     "dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.55,
+   "imp": 0.35,
+   "title": "Retailers lead reported US gainers as technology and travel shares lag",
+   "dek": "Discount and big-box retailers featured among the prior session’s standout gainers, while travel and tech shares lagged.",
+   "body": [
+    "Dollar Tree was among the strongest reported US stock performers, rising 4.3%, while Target gained 2.7% and Best Buy added 2.5%, according to the Associated Press account of the latest completed US session.",
+    "Retail gains contrasted with declines among travel names and large technology companies. Those reported moves were from the prior session, rather than a verified Tuesday close."
+   ],
+   "sources": [
+    {
+     "pub": "Associated Press republished by Jackson Hole News & Guide",
+     "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks",
+     "url": "https://www.jhnewsandguide.com/jackson_hole_daily/state_and_regional/us-stocks-slip-following-us-strikes-on-cuba-pullback-in-big-tech-stocks/article_1984e9a4-91f1-5531-a0d4-5d0355304528.html"
+    }
+   ]
+  },
+  {
+   "id": "20261229-pm-energy-stands-out-as-the-us-market-s-ear",
+   "date": "2026-12-29",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Energy",
+    "Commodities"
+   ],
+   "keywords": [
+    "energy shares",
+    "oil",
+    "S&P 500",
+    "sector performance"
+   ],
+   "companies": [],
+   "cov": 0.55,
+   "imp": 0.4,
+   "title": "Energy stands out as the US market’s early-session sector gainer",
+   "dek": "Energy was the only major S&P sector reported higher in early trading as oil prices advanced.",
+   "body": [
+    "Reuters’ US session report showed energy stocks rising 1% in morning trading, the strongest major sector, tracking firmer oil prices.",
+    "The broader market was subdued: at 10:15 a.m. ET, the Dow, S&P 500 and Nasdaq were all slightly lower. The available sources did not establish final Tuesday sector closing performance."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Wall Street muted as AI trade jitters, rising yields sap risk appetite",
+     "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+    }
+   ]
+  },
+  {
+   "id": "20261229-pm-stoxx-600-extends-its-winning-streak-to-",
+   "date": "2026-12-29",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Growth",
+    "Energy"
+   ],
+   "keywords": [
+    "STOXX 600",
+    "FTSE 100",
+    "DAX",
+    "European close"
+   ],
+   "companies": [],
+   "cov": 0.75,
+   "imp": 0.4,
+   "title": "STOXX 600 extends its winning streak to eight sessions",
+   "dek": "European equities recorded an eighth straight advance, with gains in energy and banks offsetting weaker defensive stocks.",
+   "body": [
+    "European shares extended their winning streak, with the STOXX Europe 600 closing 0.07% higher at 662.01, according to Reuters. It was the index’s eighth consecutive daily gain.",
+    "The FTSE 100 rose 0.07% to 10,945.47 and Germany’s DAX added 0.15%; France’s CAC 40 slipped 0.06%. Energy and banking shares helped offset weakness in defensive sectors."
+   ],
+   "sources": [
+    {
+     "pub": "Euronext, carrying Reuters",
+     "title": "STOXX 600 closes flat but marks longest winning streak in 19 months",
+     "url": "https://live.euronext.com/en/financial-news/stoxx-600-closes-flat-marks-longest-winning-streak-19-months"
+    },
+    {
+     "pub": "Asymmetry News",
+     "title": "Europe Close: STOXX 600 Ekes Out an Eighth Straight Gain as Oil Stocks Rise and Bond Yields Climb",
+     "url": "https://asymmetry.news/europe-close-december-29-2026/"
+    }
+   ]
+  },
+  {
+   "id": "20261229-pm-bitok-estimates-coinbase-attacker-stole-",
+   "date": "2026-12-29",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "Global",
+   "asset": "Crypto",
+   "sentiment": "Negative",
+   "themes": [
+    "Crypto",
+    "Regulation"
+   ],
+   "keywords": [
+    "Coinbase",
+    "crypto security",
+    "BitOK",
+    "USDC"
+   ],
+   "companies": [
+    {
+     "name": "Coinbase",
+     "ticker": "COIN",
+     "move": 0,
+     "series": [
+      96.83,
+      97.08,
+      98.23,
+      101.72,
+      98.08,
+      96.4
+     ],
+     "dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.75,
+   "imp": 0.65,
+   "title": "BitOK estimates Coinbase attacker stole $87.56 million after months of testing",
+   "dek": "New blockchain analysis put the estimated corporate-funds loss at $87.56 million and traced extensive testing before the incident.",
+   "body": [
+    "Blockchain analytics firm BitOK estimated that the attacker behind Coinbase’s Christmas Day theft took $87.56 million, after running 340 tests at other exchanges, according to Unchained’s report.",
+    "Coinbase said it fixed the deposit-processing bug and that customer funds were not affected. BitOK’s estimate is not a loss figure confirmed by Coinbase."
+   ],
+   "sources": [
+    {
+     "pub": "Unchained via Yahoo Finance",
+     "title": "Coinbase’s Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-christmas-day-theft-followed-093007074.html"
+    },
+    {
+     "pub": "Cointelegraph",
+     "title": "Coinbase Hacker Spent 19 Months Preparing for Attack: BitOK",
+     "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack"
+    }
+   ]
+  },
+  {
+   "id": "20261229-pm-dollar-stays-firm-near-a-21-month-high-a",
+   "date": "2026-12-29",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "FX",
+   "sentiment": "Neutral",
+   "themes": [
+    "FX",
+    "Rates"
+   ],
+   "keywords": [
+    "US dollar",
+    "euro",
+    "Fed",
+    "safe haven"
+   ],
+   "companies": [],
+   "cov": 0.8,
+   "imp": 0.5,
+   "title": "Dollar stays firm near a 21-month high as traders price Fed tightening",
+   "dek": "The dollar held firm near a multi-month high while the euro edged higher against it.",
+   "body": [
+    "The dollar index was around 106.38, near a 21-month high, as markets weighed US geopolitical risk and expectations of further Federal Reserve tightening, Reuters reported.",
+    "The euro edged up to $1.0672. Reuters said traders were pricing an 83% probability of a quarter-point Fed rate increase at the next meeting."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+     "url": "https://www.reuters.com/world/africa/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen-lingers-2026-12-29/"
+    }
+   ]
+  },
+  {
+   "id": "20261229-pm-gold-rebounds-as-dollar-pauses-with-fed-",
+   "date": "2026-12-29",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Commodities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Commodities",
+    "Rates"
+   ],
+   "keywords": [
+    "gold",
+    "Treasury yields",
+    "Fed minutes",
+    "safe haven"
+   ],
+   "companies": [],
+   "cov": 0.7,
+   "imp": 0.4,
+   "title": "Gold rebounds as dollar pauses, with Fed minutes in focus",
+   "dek": "Gold recovered from the previous session’s decline, but higher yields continued to constrain the metal.",
+   "body": [
+    "Spot gold rose 0.7% to $3,618.09 an ounce by 0831 GMT, after touching a session low of $3,581.44 on Monday, Reuters reported.",
+    "The dollar’s pause and bargain buying supported gold, while elevated US Treasury yields and expectations of further Fed tightening limited gains. Investors were awaiting the Fed minutes due Wednesday."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Gold ticks higher with market focus on Fed minutes",
+     "url": "https://www.reuters.com/world/india/gold-inches-higher-investors-await-fed-minutes-rate-clues-2026-12-29/"
+    }
+   ]
+  },
+  {
+   "id": "20261229-pm-uk-30-year-gilt-yield-reaches-its-highes",
+   "date": "2026-12-29",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "UK",
+   "asset": "Rates",
+   "sentiment": "Negative",
+   "themes": [
+    "Rates",
+    "FX"
+   ],
+   "keywords": [
+    "gilts",
+    "sterling",
+    "bond yields",
+    "UK rates"
+   ],
+   "companies": [],
+   "cov": 0.6,
+   "imp": 0.55,
+   "title": "UK 30-year gilt yield reaches its highest level since early December",
+   "dek": "Long-dated gilt yields climbed while sterling modestly recovered against the dollar.",
+   "body": [
+    "The yield on the UK 30-year gilt rose to 5.67%, its highest since December 4, after climbing more than 10 basis points from its Christmas Eve close, Reuters reported.",
+    "Sterling edged up 0.2% to $1.2795. Investors were weighing geopolitical risks and the outlook for US and UK interest rates, with the Fed minutes due Wednesday."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Sterling edges up as market reaction to Cuba strike eases",
+     "url": "https://www.reuters.com/markets/europe/sterling-edges-up-market-reaction-cuba-strike-eases-2026-12-29/"
+    }
+   ]
+  },
+  {
+   "id": "20261229-pm-gold-remains-on-course-for-its-steepest-",
+   "date": "2026-12-29",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Commodities",
+   "sentiment": "Negative",
+   "themes": [
+    "Commodities",
+    "Inflation"
+   ],
+   "keywords": [
+    "gold",
+    "annual performance",
+    "Treasury yields",
+    "Fed"
+   ],
+   "companies": [],
+   "cov": 0.65,
+   "imp": 0.35,
+   "title": "Gold remains on course for its steepest annual fall since 2013",
+   "dek": "The longer-term gold slide remained pronounced even after a modest session recovery.",
+   "body": [
+    "Reuters reported that gold’s gains were capped by elevated Treasury yields and expectations of further Fed tightening, despite bargain buying and a pause in the dollar’s rally.",
+    "The report also said gold was down more than 16% so far this year and on track for its largest annual decline since 2013. These figures reflect the year-to-date backdrop, rather than a new evening catalyst."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Gold inches higher as investors await Fed minutes for rate clues",
+     "url": "https://www.reuters.com/world/india/gold-inches-higher-investors-await-fed-minutes-rate-clues-2026-12-29/"
+    }
+   ]
+  },
   {
    "id": "20261229-md-us-10-year-yield-tops-5-as-markets-brace",
    "date": "2026-12-29",
@@ -108,7 +619,7 @@
       566.4,
       564.1,
       561.7,
-      577.4
+      576.5
      ],
      "dates": [
       "2026-12-18",
@@ -131,7 +642,7 @@
       3811.5,
       3821.5,
       3836,
-      3898
+      3887.5
      ],
      "dates": [
       "2026-12-18",
@@ -154,7 +665,7 @@
       246,
       243.8,
       243.2,
-      250.8
+      253
      ],
      "dates": [
       "2026-12-18",
@@ -253,7 +764,7 @@
       419.6,
       426.9,
       429.2,
-      420.9
+      421
      ],
      "dates": [
       "2026-12-18",
@@ -276,7 +787,7 @@
       456,
       463.3,
       464.7,
-      456.9
+      457.3
      ],
      "dates": [
       "2026-12-18",
@@ -299,7 +810,7 @@
       283,
       286,
       293.3,
-      297.7
+      297.8
      ],
      "dates": [
       "2026-12-18",
@@ -397,7 +908,7 @@
       58,
       57.07,
       58.44,
-      57.885
+      57.5
      ],
      "dates": [
       "2026-12-21",
@@ -420,7 +931,7 @@
       487.62,
       481.1,
       484.13,
-      481.845
+      476.95
      ],
      "dates": [
       "2026-12-21",
@@ -443,7 +954,7 @@
       399.65,
       398.38,
       404.12,
-      405.24
+      397.98
      ],
      "dates": [
       "2026-12-21",
@@ -466,7 +977,7 @@
       140.81,
       141.83,
       141.85,
-      142.025
+      140.11
      ],
      "dates": [
       "2026-12-21",
@@ -525,7 +1036,7 @@
       12.39,
       12.42,
       12.37,
-      11.97
+      12.14
      ],
      "dates": [
       "2026-12-21",
@@ -617,7 +1128,7 @@
       31.21,
       31.02,
       29.57,
-      33.48
+      32.09
      ],
      "dates": [
       "2026-12-21",
@@ -715,7 +1226,7 @@
       140.81,
       141.83,
       141.85,
-      142.025
+      140.11
      ],
      "dates": [
       "2026-12-15",
@@ -746,7 +1257,7 @@
       487.62,
       481.1,
       484.13,
-      481.845
+      476.95
      ],
      "dates": [
       "2026-12-15",
@@ -777,7 +1288,7 @@
       771.03,
       760.19,
       746.26,
-      728.585
+      712.35
      ],
      "dates": [
       "2026-12-15",
@@ -844,7 +1355,7 @@
       1262.2,
       1271.8,
       1298,
-      1297
+      1297.2
      ],
      "dates": [
       "2026-12-15",
@@ -875,7 +1386,7 @@
       138.2,
       140.5,
       142.3,
-      142.2
+      142.25
      ],
      "dates": [
       "2026-12-15",
@@ -905,7 +1416,7 @@
       30.14,
       30.12,
       30.48,
-      30.69
+      30.47
      ],
      "dates": [
       "2026-12-15",
@@ -975,7 +1486,7 @@
       5042,
       5100,
       5106,
-      5068
+      5090
      ],
      "dates": [
       "2026-12-15",
@@ -1040,7 +1551,7 @@
       114.9,
       115.3,
       115.9,
-      116.3
+      115.4
      ],
      "dates": [
       "2026-12-15",
@@ -1184,7 +1695,7 @@
       39.64,
       40.86,
       41.54,
-      41.84
+      42.2
      ],
      "dates": [
       "2026-12-15",
@@ -1254,7 +1765,7 @@
       93.7,
       96.4,
       94.6,
-      95.9
+      96.5
      ],
      "dates": [
       "2026-12-15",
@@ -1390,7 +1901,7 @@
       69.79,
       69.98,
       70.46,
-      70.8
+      70.95
      ],
      "dates": [
       "2026-12-15",
@@ -1420,7 +1931,7 @@
       38.28,
       38.815,
       40.08,
-      40.615
+      40.325
      ],
      "dates": [
       "2026-12-15",
