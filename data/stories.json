@@ -1,8 +1,686 @@
 {
- "today": "2026-12-22",
- "updated": "2026-12-22T14:36:17.624Z",
+ "today": "2026-12-29",
+ "updated": "2026-12-29T15:25:26.181Z",
  "edition": "MD",
  "stories": [
+  {
+   "id": "20261229-md-us-10-year-yield-tops-5-as-markets-brace",
+   "date": "2026-12-29",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Rates",
+   "sentiment": "Negative",
+   "themes": [
+    "Rates",
+    "Inflation",
+    "Geopolitics"
+   ],
+   "keywords": [
+    "Treasury yields",
+    "Federal Reserve",
+    "inflation",
+    "AI investment"
+   ],
+   "companies": [],
+   "cov": 0.86,
+   "imp": 0.78,
+   "title": "US 10-year yield tops 5% as markets brace for Fed minutes",
+   "dek": "A jump in borrowing costs added pressure to risk assets as markets looked ahead to the Fed’s final meeting minutes of the year.",
+   "body": [
+    "US Treasury yields climbed as investors weighed persistent inflation, geopolitical risks and the inflationary cost of AI investment. The 10-year yield rose 6 basis points to 5.0989%, its highest since December 4, while traders awaited Wednesday’s Federal Reserve meeting minutes and signals on the rate outlook."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Stocks rise as markets shrug off US attack on Cuba",
+     "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/"
+    }
+   ]
+  },
+  {
+   "id": "20261229-md-wall-street-opens-lower-as-chip-curbs-an",
+   "date": "2026-12-29",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Tech",
+    "Geopolitics",
+    "Rates"
+   ],
+   "keywords": [
+    "Wall Street",
+    "chip exports",
+    "Cuba",
+    "Treasury yields"
+   ],
+   "companies": [],
+   "cov": 0.83,
+   "imp": 0.62,
+   "title": "Wall Street opens lower as chip curbs and rising yields weigh",
+   "dek": "Wall Street began the session under pressure as chip-export concerns and higher yields offset hopes that tensions around Cuba would not escalate.",
+   "body": [
+    "US stocks opened lower, with the Dow down 0.05%, the S&P 500 off 0.16% and the Nasdaq down 0.14%. Export restrictions on advanced chips to China and elevated Treasury yields weighed on sentiment, alongside uncertainty after US strikes on Cuba. The moves came in holiday-thinned trading; no major US economic release was expected to drive the session."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Wall St opens lower as AI trade worries, rising yields hurt risk appetite",
+     "url": "http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KBN3XY17N?channel=frL012"
+    },
+    {
+     "pub": "Reuters",
+     "title": "US stock futures slip as AI trade and Cuba jitters persist; yields jump",
+     "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+    }
+   ]
+  },
+  {
+   "id": "20261229-md-brent-tops-90-as-gulf-tensions-lift-oil-",
+   "date": "2026-12-29",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Commodities",
+   "sentiment": "Positive",
+   "themes": [
+    "Commodities",
+    "Energy",
+    "Geopolitics"
+   ],
+   "keywords": [
+    "Brent crude",
+    "Strait of Hormuz",
+    "BP",
+    "Shell"
+   ],
+   "companies": [
+    {
+     "name": "BP",
+     "ticker": "BP.L",
+     "move": 0,
+     "series": [
+      545.9,
+      557.6,
+      566.4,
+      564.1,
+      561.7,
+      577.4
+     ],
+     "dates": [
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "GBp"
+    },
+    {
+     "name": "Shell",
+     "ticker": "SHEL.L",
+     "move": 0,
+     "series": [
+      3665,
+      3722.5,
+      3811.5,
+      3821.5,
+      3836,
+      3898
+     ],
+     "dates": [
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "GBp"
+    },
+    {
+     "name": "Ithaca Energy",
+     "ticker": "ITH.L",
+     "move": 0,
+     "series": [
+      235.6,
+      241.8,
+      246,
+      243.8,
+      243.2,
+      250.8
+     ],
+     "dates": [
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "GBp"
+    }
+   ],
+   "cov": 0.75,
+   "imp": 0.7,
+   "title": "Brent tops $90 as Gulf tensions lift oil stocks",
+   "dek": "Oil climbed above $90 as traders priced in supply risk, supporting UK energy shares.",
+   "body": [
+    "Brent crude traded above $90 a barrel as renewed tensions in the Gulf and attacks on shipping in the Strait of Hormuz sharpened supply concerns. Energy shares outperformed in London: BP, Ithaca and Shell gained between 1.2% and 3.2% in the morning, helping the FTSE 100 edge higher."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Energy stocks lift FTSE 100 as markets weigh US strikes",
+     "url": "https://www.reuters.com/world/uk/energy-stocks-lift-ftse-100-markets-weigh-us-strikes-2026-12-29/"
+    }
+   ]
+  },
+  {
+   "id": "20261229-md-european-stocks-pause-as-cuba-risk-hits-",
+   "date": "2026-12-29",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Geopolitics",
+    "Energy",
+    "Growth"
+   ],
+   "keywords": [
+    "STOXX 600",
+    "airlines",
+    "Cuba",
+    "energy shares"
+   ],
+   "companies": [],
+   "cov": 0.78,
+   "imp": 0.42,
+   "title": "European stocks pause as Cuba risk hits airlines",
+   "dek": "European markets balanced relief over Cuba against travel disruption and continuing geopolitical risk.",
+   "body": [
+    "European shares were little changed around seven-week highs, with the STOXX 600 pausing after a run of gains. Investors took some comfort from Cuba’s lack of immediate retaliation to US strikes, while airlines were among the weaker groups after the EU aviation agency advised carriers to avoid the Havana flight information region. Energy shares benefited from firmer oil."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "European shares climb as Cuba does not retaliate to US strikes",
+     "url": "https://www.reuters.com/markets/europe/european-shares-climb-cuba-does-not-retaliate-us-strikes-2026-12-29/"
+    },
+    {
+     "pub": "Investing.com",
+     "title": "European shares pause at 7-week highs amid Cuba caution, Fed cues",
+     "url": "https://uk.investing.com/news/stock-market-news/european-shares-hover-at-7week-highs-amid--tech-caution-fed-cues-5053663"
+    }
+   ]
+  },
+  {
+   "id": "20261229-md-ftse-edges-up-as-oil-gains-offset-airlin",
+   "date": "2026-12-29",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "UK",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Growth",
+    "Energy",
+    "Consumer"
+   ],
+   "keywords": [
+    "FTSE 100",
+    "IAG",
+    "Marks & Spencer",
+    "oil"
+   ],
+   "companies": [
+    {
+     "name": "Marks & Spencer",
+     "ticker": "MKS.L",
+     "move": 0,
+     "series": [
+      419.6,
+      419.8,
+      419.6,
+      426.9,
+      429.2,
+      420.9
+     ],
+     "dates": [
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "GBp"
+    },
+    {
+     "name": "International Consolidated Airlines Group",
+     "ticker": "IAG.L",
+     "move": -1.8,
+     "series": [
+      455.6,
+      460.4,
+      456,
+      463.3,
+      464.7,
+      456.9
+     ],
+     "dates": [
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "GBp"
+    },
+    {
+     "name": "Barratt Redrow",
+     "ticker": "BTRW.L",
+     "move": 0,
+     "series": [
+      280.7,
+      281.6,
+      283,
+      286,
+      293.3,
+      297.7
+     ],
+     "dates": [
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "GBp"
+    }
+   ],
+   "cov": 0.72,
+   "imp": 0.43,
+   "title": "FTSE edges up as oil gains offset airline and retail weakness",
+   "dek": "Energy strength helped London’s main index while airline disruption and weaker consumer names weighed elsewhere.",
+   "body": [
+    "London’s FTSE 100 edged 0.10% higher by 0958 GMT, while the FTSE 250 rose 0.48%. Energy names supported the blue-chip index, but Marks & Spencer fell more than 2% and IAG lost 1.8% as airlines cancelled or rerouted Cuba flights. The FTSE 100 remained on track for a sixth consecutive annual gain, according to Reuters."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Energy stocks lift FTSE 100 as markets weigh US strikes",
+     "url": "https://www.reuters.com/world/uk/energy-stocks-lift-ftse-100-markets-weigh-us-strikes-2026-12-29/"
+    }
+   ]
+  },
+  {
+   "id": "20261229-md-us-home-price-momentum-cools-in-october",
+   "date": "2026-12-29",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Rates",
+   "sentiment": "Negative",
+   "themes": [
+    "Growth",
+    "Rates"
+   ],
+   "keywords": [
+    "US housing",
+    "FHFA",
+    "Case-Shiller",
+    "October"
+   ],
+   "companies": [],
+   "cov": 0.68,
+   "imp": 0.34,
+   "title": "US home-price momentum cools in October",
+   "dek": "Monthly prices fell in the FHFA measure while annual gains slowed across both major house-price gauges.",
+   "body": [
+    "US house prices presented a mixed picture in October. The FHFA index fell 0.6% month on month but was 1.5% higher than a year earlier; September’s monthly change was revised up to 0.1%. Separately, the Case-Shiller national index recorded a 1.9% annual gain, down from 2.1% in September."
+   ],
+   "sources": [
+    {
+     "pub": "Federal Housing Finance Agency",
+     "title": "FHFA House Price Index® Down 0.6 Percent in October; Up 1.5 Percent from Last Year",
+     "url": "https://www.fhfa.gov/news/news-release/fhfa-house-price-index-down-0.6-percent-in-october-up-1.5-percent-from-last-year"
+    },
+    {
+     "pub": "S&P Dow Jones Indices",
+     "title": "S&P Cotality Case-Shiller Index Reports Annual Gains in October 2026",
+     "url": "https://www.spglobal.com/spdji/en/index-announcements/article/sp-cotality-case-shiller-index-reports-annual-gains-in-october-2026/"
+    }
+   ]
+  },
+  {
+   "id": "20261229-md-chip-stocks-slip-in-premarket-as-export-",
+   "date": "2026-12-29",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Commodities",
+   "sentiment": "Negative",
+   "themes": [
+    "Tech",
+    "AI",
+    "Geopolitics"
+   ],
+   "keywords": [
+    "semiconductors",
+    "export controls",
+    "Intel",
+    "Nvidia"
+   ],
+   "companies": [
+    {
+     "name": "Intel",
+     "ticker": "INTC",
+     "move": -1.1,
+     "series": [
+      59.2,
+      56.87,
+      58,
+      57.07,
+      58.44,
+      57.885
+     ],
+     "dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Advanced Micro Devices",
+     "ticker": "AMD",
+     "move": -0.6,
+     "series": [
+      504.94,
+      475.64,
+      487.62,
+      481.1,
+      484.13,
+      481.845
+     ],
+     "dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Broadcom",
+     "ticker": "AVGO",
+     "move": -0.6,
+     "series": [
+      399.79,
+      388.94,
+      399.65,
+      398.38,
+      404.12,
+      405.24
+     ],
+     "dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "move": 0,
+     "series": [
+      141.44,
+      134.93,
+      140.81,
+      141.83,
+      141.85,
+      142.025
+     ],
+     "dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.76,
+   "imp": 0.49,
+   "title": "Chip stocks slip in premarket as export-curb risks linger",
+   "dek": "Chipmakers were mostly weaker in premarket trading as investors assessed the risk of tighter China export controls.",
+   "body": [
+    "US futures were modestly lower before the open, with the Dow E-minis down 0.21%, S&P 500 E-minis off 0.12% and Nasdaq 100 E-minis down 0.23%. In premarket trading Intel fell 1.1%, while AMD and Broadcom each lost 0.6%; Nvidia was flat. The chip sector remained in focus amid proposed restrictions on exports to China."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "US stock futures slip as AI trade and Cuba jitters persist; yields jump",
+     "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+    }
+   ]
+  },
+  {
+   "id": "20261229-md-liberty-global-to-sell-majority-wyre-sta",
+   "date": "2026-12-29",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "Europe",
+   "asset": "Alternatives",
+   "sentiment": "Neutral",
+   "themes": [
+    "M&A",
+    "Telecom",
+    "Private markets"
+   ],
+   "keywords": [
+    "Liberty Global",
+    "Ardian",
+    "Wyre",
+    "Belgium"
+   ],
+   "companies": [
+    {
+     "name": "Liberty Global",
+     "ticker": "LBTYA",
+     "move": 0,
+     "series": [
+      12.3,
+      12.32,
+      12.39,
+      12.42,
+      12.37,
+      11.97
+     ],
+     "dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.58,
+   "imp": 0.46,
+   "title": "Liberty Global to sell majority Wyre stake to Ardian for €711 million",
+   "dek": "The sale raises cash for Liberty Global and brings Ardian into control of the Belgian network venture.",
+   "body": [
+    "Liberty Global agreed to sell 56.8% of Belgian broadband joint venture Wyre to private markets firm Ardian for €711 million. Telenet is expected to sell 33.4% and Liberty Global 23.4%; Liberty Global said its proceeds will help repay a loan secured against the stake. The transaction is expected to close in mid-2027, with Liberty Global retaining 10%."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "US-listed Liberty Global to sell majority stake in Belgium's Wyre to Ardian",
+     "url": "https://www.fidelity.com/news/article/company-news/202612290735RTRSNEWSCOMBINED_L6N4840CO_1"
+    }
+   ]
+  },
+  {
+   "id": "20261229-md-bitcoin-slips-as-us-futures-fall-and-ris",
+   "date": "2026-12-29",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Crypto",
+   "sentiment": "Negative",
+   "themes": [
+    "Crypto",
+    "Geopolitics"
+   ],
+   "keywords": [
+    "Bitcoin",
+    "risk appetite",
+    "Cuba",
+    "liquidity"
+   ],
+   "companies": [],
+   "cov": 0.57,
+   "imp": 0.48,
+   "title": "Bitcoin slips as US futures fall and risk appetite fades",
+   "dek": "Bitcoin turned lower alongside risk sentiment, extending a fragile recovery in holiday-thinned markets.",
+   "body": [
+    "Bitcoin weakened in European midday trade, falling 0.8% to $48,252 as US stock futures pointed to a lower open, according to LSEG data cited by Dow Jones. The coin remained below $49,000, with thin holiday liquidity and geopolitical uncertainty limiting appetite for risk assets."
+   ],
+   "sources": [
+    {
+     "pub": "Dow Jones Newswires via Morningstar",
+     "title": "Bitcoin Turns Lower as U.S. Stock Futures Fall — Update",
+     "url": "https://www.morningstar.com/news/dow-jones/202612291110/bitcoin-turns-lower-as-u-s-stock-futures-fall-update"
+    }
+   ]
+  },
+  {
+   "id": "20261229-md-ionq-gains-in-premarket-after-expected-m",
+   "date": "2026-12-29",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Tech",
+    "AI"
+   ],
+   "keywords": [
+    "IonQ",
+    "S&P MidCap 400",
+    "quantum computing",
+    "index inclusion"
+   ],
+   "companies": [
+    {
+     "name": "IonQ",
+     "ticker": "IONQ",
+     "move": 4.8,
+     "series": [
+      36.23,
+      32.7,
+      31.21,
+      31.02,
+      29.57,
+      33.48
+     ],
+     "dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.45,
+   "imp": 0.31,
+   "title": "IonQ gains in premarket after expected MidCap 400 inclusion",
+   "dek": "The expected index addition boosted IonQ ahead of the start of 2027.",
+   "body": [
+    "IonQ gained 4.8% before the bell after the quantum-computing company was set to join the S&P MidCap 400, effective January 4. The index inclusion was a notable single-stock exception in a generally cautious premarket session."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "US stock futures slip as AI trade and Cuba jitters persist; yields jump",
+     "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+    }
+   ]
+  },
+  {
+   "id": "20261229-md-global-deal-value-rises-15-to-5-2-trilli",
+   "date": "2026-12-29",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "M&A",
+    "Private markets",
+    "AI"
+   ],
+   "keywords": [
+    "M&A",
+    "LSEG",
+    "megadeals",
+    "AI"
+   ],
+   "companies": [],
+   "cov": 0.49,
+   "imp": 0.37,
+   "title": "Global deal value rises 15% to $5.2 trillion through year-end",
+   "dek": "Deal value reached a new annual high as large transactions helped sustain the global M&A boom.",
+   "body": [
+    "Global M&A value rose 15% to $5.2 trillion through December 29, according to LSEG data cited by Reuters. Deals valued above $5 billion reached a record high, and bankers expected large transactions to remain a feature of the market into 2027, with AI-driven change among the forces shaping corporate dealmaking."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "UPDATE 1-Megadeals to drive global M&A surge into 2027, bankers say",
+     "url": "https://www.schwab.wallst.com/schwab/Prospect/research/stocks/news.asp?symbol=NVDA&doc=3200-nL6N4840E4-1"
+    }
+   ]
+  },
   {
    "id": "20261222-md-us-chip-export-legislation-rekindles-anx",
    "date": "2026-12-22",
@@ -33,7 +711,11 @@
       137.77,
       141.22,
       141.44,
-      135.78
+      134.93,
+      140.81,
+      141.83,
+      141.85,
+      142.025
      ],
      "dates": [
       "2026-12-15",
@@ -41,7 +723,11 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -56,7 +742,11 @@
       507.18,
       512.84,
       504.94,
-      469.7582
+      475.64,
+      487.62,
+      481.1,
+      484.13,
+      481.845
      ],
      "dates": [
       "2026-12-15",
@@ -64,7 +754,11 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -79,7 +773,11 @@
       859.81,
       806.37,
       800,
-      763.18
+      773.92,
+      771.03,
+      760.19,
+      746.26,
+      728.585
      ],
      "dates": [
       "2026-12-15",
@@ -87,7 +785,11 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -138,7 +840,11 @@
       1299,
       1322.6,
       1295.4,
-      1252
+      1254,
+      1262.2,
+      1271.8,
+      1298,
+      1297
      ],
      "dates": [
       "2026-12-15",
@@ -146,7 +852,11 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -161,7 +871,11 @@
       144.35,
       145.8,
       142.35,
-      136.95
+      137,
+      138.2,
+      140.5,
+      142.3,
+      142.2
      ],
      "dates": [
       "2026-12-15",
@@ -169,7 +883,11 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -184,7 +902,10 @@
       30.49,
       31.93,
       31.52,
-      30.39
+      30.14,
+      30.12,
+      30.48,
+      30.69
      ],
      "dates": [
       "2026-12-15",
@@ -192,7 +913,10 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-28",
+      "2026-12-29"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -248,7 +972,10 @@
       5396,
       5426,
       5464,
-      4972
+      5042,
+      5100,
+      5106,
+      5068
      ],
      "dates": [
       "2026-12-15",
@@ -256,7 +983,10 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-29"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -307,7 +1037,10 @@
       127.8,
       128.5,
       129.3,
-      111.4
+      114.9,
+      115.3,
+      115.9,
+      116.3
      ],
      "dates": [
       "2026-12-15",
@@ -315,7 +1048,10 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-28",
+      "2026-12-29"
      ],
      "eventIndex": 5,
      "currency": "CHF"
@@ -371,7 +1107,12 @@
       47046.8398,
       46406.3281,
       44984.3203,
-      45440.3789
+      47983.5195,
+      46998.7852,
+      49187.4961,
+      49856.1289,
+      49297.6445,
+      49236.9883
      ],
      "dates": [
       "2026-12-17",
@@ -379,7 +1120,12 @@
       "2026-12-19",
       "2026-12-20",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -435,7 +1181,10 @@
       39.08,
       39.22,
       39.16,
-      39.68
+      39.64,
+      40.86,
+      41.54,
+      41.84
      ],
      "dates": [
       "2026-12-15",
@@ -443,7 +1192,10 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-28",
+      "2026-12-29"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -499,7 +1251,10 @@
       94.2,
       94.9,
       93.6,
-      94.6
+      93.7,
+      96.4,
+      94.6,
+      95.9
      ],
      "dates": [
       "2026-12-15",
@@ -507,7 +1262,10 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-28",
+      "2026-12-29"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -628,7 +1386,11 @@
       65.83,
       67.37,
       68.34,
-      68.95
+      68.94,
+      69.79,
+      69.98,
+      70.46,
+      70.8
      ],
      "dates": [
       "2026-12-15",
@@ -636,7 +1398,11 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -651,7 +1417,10 @@
       36.05,
       35.9,
       37.555,
-      38.13
+      38.28,
+      38.815,
+      40.08,
+      40.615
      ],
      "dates": [
       "2026-12-15",
@@ -659,7 +1428,10 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-28",
+      "2026-12-29"
      ],
      "eventIndex": 5,
      "currency": "EUR"
