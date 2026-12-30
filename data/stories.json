@@ -1,8 +1,467 @@
 {
  "today": "2026-12-30",
- "updated": "2026-12-30T14:41:47.619Z",
- "edition": "MD",
+ "updated": "2026-12-30T20:45:19.810Z",
+ "edition": "PM",
  "stories": [
+  {
+   "id": "20261230-pm-fed-minutes-show-policymakers-broadly-ex",
+   "date": "2026-12-30",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Rates",
+   "sentiment": "Negative",
+   "themes": [
+    "Rates",
+    "Inflation",
+    "Growth"
+   ],
+   "keywords": [
+    "Fed minutes",
+    "Inflation",
+    "Rate hikes",
+    "2027"
+   ],
+   "companies": [],
+   "cov": 0.95,
+   "imp": 0.9,
+   "title": "Fed minutes show policymakers broadly expect more rate hikes in 2027",
+   "dek": "Minutes pointed to broad support for more tightening as policymakers remain concerned about persistent inflation.",
+   "body": [
+    "The Fed’s December minutes showed “almost all” officials thought further rate increases would likely be appropriate, with inflation progress stalled and demand not yet sufficiently restrained.",
+    "The Fed raised its policy rate by 25 basis points at that meeting, to 4.00%-4.25%. Reuters reported that the minutes reinforced expectations for additional hikes in 2027; stocks extended losses after their release."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+     "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
+    }
+   ]
+  },
+  {
+   "id": "20261230-pm-us-indexes-slide-around-1-as-investors-d",
+   "date": "2026-12-30",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Growth",
+    "Rates",
+    "AI"
+   ],
+   "keywords": [
+    "Wall Street",
+    "US close",
+    "Fed",
+    "AI trade"
+   ],
+   "companies": [],
+   "cov": 0.95,
+   "imp": 0.85,
+   "title": "US indexes slide around 1% as investors digest Fed minutes",
+   "dek": "All three major US indexes fell around 1% as the hawkish Fed minutes added to risk aversion.",
+   "body": [
+    "US stocks ended lower after the Fed minutes. The Dow fell 1.01% to 49,948.02, the S&P 500 lost 1.04% to 7,316.80 and the Nasdaq dropped 1.18% to 24,641.62.",
+    "The declines came as investors weighed the Fed’s inflation concerns alongside doubts about the AI trade and geopolitical tensions. Trading was thin in the year-end session."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters via Euronext",
+     "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+     "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise"
+    }
+   ]
+  },
+  {
+   "id": "20261230-pm-stoxx-600-adds-to-its-nine-session-winni",
+   "date": "2026-12-30",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Growth",
+    "Earnings",
+    "Commodities"
+   ],
+   "keywords": [
+    "STOXX 600",
+    "Europe close",
+    "Travel",
+    "Year-end"
+   ],
+   "companies": [],
+   "cov": 0.85,
+   "imp": 0.45,
+   "title": "STOXX 600 adds to its nine-session winning streak",
+   "dek": "Europe closed modestly higher even as US equities fell, extending the regional benchmark’s run of gains.",
+   "body": [
+    "European shares bucked the US sell-off: the STOXX 600 closed up 0.2%, extending its winning streak to nine sessions and remaining on course for its strongest monthly advance since April.",
+    "Reuters’ market wrap said the benchmark’s relative lack of technology exposure had helped it weather concerns about AI spending. Travel and leisure shares had earlier benefited from lower oil prices."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters via Euronext",
+     "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+     "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise"
+    }
+   ]
+  },
+  {
+   "id": "20261230-pm-dollar-holds-firm-after-hawkish-fed-minu",
+   "date": "2026-12-30",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "FX",
+   "sentiment": "Neutral",
+   "themes": [
+    "FX",
+    "Rates"
+   ],
+   "keywords": [
+    "US dollar",
+    "Euro",
+    "Yen",
+    "Fed"
+   ],
+   "companies": [],
+   "cov": 0.8,
+   "imp": 0.55,
+   "title": "Dollar holds firm after hawkish Fed minutes; yen edges higher",
+   "dek": "The dollar held firm after the Fed minutes reinforced expectations for further tightening.",
+   "body": [
+    "The dollar index rose 0.08% to 106.86 in late trading, while the euro slipped 0.14% to $1.0609. The greenback remained near a 22-month high against the euro after the Fed minutes indicated broad support for further rate increases.",
+    "The yen strengthened 0.34% against the dollar to 162.2 per dollar. Reuters noted that thin holiday trading was contributing to currency moves."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters via Euronext",
+     "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+     "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise"
+    }
+   ]
+  },
+  {
+   "id": "20261230-pm-oil-drops-as-us-crude-inventories-rise-b",
+   "date": "2026-12-30",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Commodities",
+   "sentiment": "Negative",
+   "themes": [
+    "Commodities",
+    "Energy",
+    "Geopolitics"
+   ],
+   "keywords": [
+    "Oil",
+    "Inventories",
+    "Brent",
+    "WTI"
+   ],
+   "companies": [],
+   "cov": 0.9,
+   "imp": 0.7,
+   "title": "Oil drops as US crude inventories rise by 5 million barrels",
+   "dek": "A larger-than-expected US crude build weighed on prices despite fresh geopolitical risks.",
+   "body": [
+    "Oil fell more than 2% after US government data showed crude inventories rose by 5 million barrels to 428.3 million in the week ended December 25. Analysts polled by Reuters had expected a 2.1 million-barrel draw.",
+    "In late trading, Brent was down 2.71% at $86.95 a barrel and US crude was down 3.29% at $76.33. The inventory increase outweighed fresh Houthi strikes in Saudi Arabia and geopolitical risks around Cuba."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters via Euronext",
+     "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+     "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise"
+    },
+    {
+     "pub": "Reuters via Euronext",
+     "title": "Oil down more than 2% as US inventories rise, prices still up sharply for year",
+     "url": "https://live.euronext.com/en/financial-news/oil-down-more-2-us-inventories-rise-prices-still-sharply-year"
+    }
+   ]
+  },
+  {
+   "id": "20261230-pm-cybersecurity-shares-rise-as-wall-street",
+   "date": "2026-12-30",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Tech",
+    "AI"
+   ],
+   "keywords": [
+    "Cybersecurity",
+    "Palantir",
+    "AI",
+    "US stocks"
+   ],
+   "companies": [
+    {
+     "name": "CrowdStrike",
+     "ticker": "CRWD",
+     "move": 0,
+     "series": [
+      253.46,
+      257.07,
+      259.64,
+      259.28,
+      263.13,
+      273.31
+     ],
+     "dates": [
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Palo Alto Networks",
+     "ticker": "PANW",
+     "move": 0,
+     "series": [
+      492.88,
+      496.6,
+      500.95,
+      500.11,
+      507.71,
+      523.35
+     ],
+     "dates": [
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Palantir Technologies",
+     "ticker": "PLTR",
+     "move": 2.6,
+     "series": [
+      205.75,
+      207.83,
+      208.16,
+      206.82,
+      208.53,
+      212.64
+     ],
+     "dates": [
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.7,
+   "imp": 0.55,
+   "title": "Cybersecurity shares rise as Wall Street ends lower",
+   "dek": "Cybersecurity stocks outperformed in the session, while Palantir set a record high despite a weaker market.",
+   "body": [
+    "Cybersecurity shares were among the day’s notable gainers: CrowdStrike and Palo Alto Networks rose more than 5% during trading, while Palantir gained 2.6% to a record high, according to Reuters’ US session coverage.",
+    "The moves came amid heightened attention to cyber risks following reports of breaches and theft of AI-model code. The broader US market nevertheless closed sharply lower."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters via MarketScreener",
+     "title": "Wall St muted as megacaps, chips seesaw ahead of Fed minutes",
+     "url": "https://www.marketscreener.com/news/wall-st-muted-as-megacaps-chips-seesaw-ahead-of-fed-minutes-ce7959d8d180f32c"
+    }
+   ]
+  },
+  {
+   "id": "20261230-pm-nrg-agrees-15-year-power-deal-tied-to-a-",
+   "date": "2026-12-30",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Energy",
+    "AI",
+    "Earnings"
+   ],
+   "keywords": [
+    "NRG",
+    "Power deal",
+    "AI data centres",
+    "Texas"
+   ],
+   "companies": [
+    {
+     "name": "NRG Energy",
+     "ticker": "NRG",
+     "move": 2.6,
+     "series": [
+      107.82,
+      108.79,
+      109.45,
+      107.72,
+      107.61,
+      106.73
+     ],
+     "dates": [
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.65,
+   "imp": 0.55,
+   "title": "NRG agrees 15-year power deal tied to a $3.2 billion Texas project",
+   "dek": "A long-term power contract links NRG’s planned Texas generation investment to rising data-centre demand.",
+   "body": [
+    "NRG Energy signed a 15-year power-purchase agreement to supply about 1 gigawatt to a cloud and AI hyperscaler on the Texas grid. The agreement supports a planned $3.2 billion generation project.",
+    "NRG said the first unit is expected to come online in late 2029, with the full contracted capacity anticipated in early 2030. The shares rose 2.6% in Wednesday trading, Reuters reported."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "NRG to invest $3.2 billion in Texas gas plant for AI data center deal",
+     "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/"
+    }
+   ]
+  },
+  {
+   "id": "20261230-pm-rs-group-warns-cyber-incident-will-hit-f",
+   "date": "2026-12-30",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "UK",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Tech",
+    "Earnings"
+   ],
+   "keywords": [
+    "RS Group",
+    "Cyber incident",
+    "Guidance",
+    "Europe"
+   ],
+   "companies": [
+    {
+     "name": "RS Group",
+     "ticker": "RS1R.L",
+     "move": -7.7
+    }
+   ],
+   "cov": 0.55,
+   "imp": 0.6,
+   "title": "RS Group warns cyber incident will hit fiscal 2027 revenue and profit",
+   "dek": "The company warned of a fiscal-year impact after a cyber incident disrupted operations across several regions.",
+   "body": [
+    "RS Group said a cybersecurity incident affected operations in Europe, the Middle East, Africa and Asia Pacific. The British industrial and electronic components supplier warned the incident would hurt fiscal 2027 revenue and profit.",
+    "Reuters reported the shares fell 7.7%, making RS Group the STOXX 600’s biggest decliner in the session."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "UK industrial supplier RS Group expects profit, sales hit after cyber security incident",
+     "url": "https://www.reuters.com/world/uk/uk-industrial-supplier-rs-group-expects-profit-sales-hit-after-cyber-security-2026-12-30/"
+    }
+   ]
+  },
+  {
+   "id": "20261230-pm-china-joins-condemnation-of-us-strikes-o",
+   "date": "2026-12-30",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Geopolitics"
+   ],
+   "keywords": [
+    "Cuba",
+    "China",
+    "US strikes",
+    "Geopolitics"
+   ],
+   "companies": [],
+   "cov": 0.65,
+   "imp": 0.4,
+   "title": "China joins condemnation of US strikes on Cuba as pressure mounts on Washington",
+   "dek": "International pressure over the US strikes on Cuba added to a tense backdrop for markets.",
+   "body": [
+    "China joined international criticism of US airstrikes on Cuba, as the White House faced pressure from other nations to provide evidence that Cuba posed a threat serious enough to justify the attacks.",
+    "The development added to geopolitical uncertainty cited by Reuters as a restraint on risk appetite. The news report did not identify a specific market price reaction attributable to the diplomatic response."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters via Euronext",
+     "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+     "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise"
+    }
+   ]
+  },
+  {
+   "id": "20261230-pm-crypto-market-rises-ahead-of-fed-minutes",
+   "date": "2026-12-30",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "Global",
+   "asset": "Crypto",
+   "sentiment": "Neutral",
+   "themes": [
+    "Crypto",
+    "Regulation"
+   ],
+   "keywords": [
+    "Bitcoin",
+    "TAO",
+    "Bittensor",
+    "Fed minutes"
+   ],
+   "companies": [],
+   "cov": 0.35,
+   "imp": 0.45,
+   "title": "Crypto market rises ahead of Fed minutes amid Bittensor hack reports",
+   "dek": "Crypto prices rose before the Fed release as traders also assessed reports of a Bittensor-related hack.",
+   "body": [
+    "Cryptocurrencies rose ahead of the Fed minutes, with bitcoin trading between $47,661 and $49,179 during the 24-hour period covered by RTTNews. The outlet reported that total crypto-market capitalisation rose 1.54% to $1.78 trillion.",
+    "The same report said markets were digesting reports of a Bittensor blockchain hack involving about $36 million of TAO. The figures describe the period before the Fed minutes, rather than a post-release closing price."
+   ],
+   "sources": [
+    {
+     "pub": "RTTNews",
+     "title": "Cryptos Rise Ahead Of Release Of FOMC Minutes",
+     "url": "https://www.rttnews.com/3726141/cryptos-rise-ahead-of-release-of-fomc-minutes.aspx?type=cryp"
+    }
+   ]
+  },
   {
    "id": "20261230-md-markets-await-fed-minutes-as-traders-pri",
    "date": "2026-12-30",
@@ -144,7 +603,7 @@
       5100,
       5106,
       5090,
-      5206
+      5166
      ],
      "dates": [
       "2026-12-21",
@@ -262,7 +721,7 @@
       398.38,
       404.12,
       397.98,
-      399.475
+      393.5486
      ],
      "dates": [
       "2026-12-22",
@@ -285,7 +744,7 @@
       481.1,
       484.13,
       476.95,
-      480.39
+      473.43
      ],
      "dates": [
       "2026-12-22",
@@ -308,7 +767,7 @@
       57.07,
       58.44,
       57.5,
-      57.39
+      56.5831
      ],
      "dates": [
       "2026-12-22",
@@ -331,7 +790,7 @@
       141.83,
       141.85,
       140.11,
-      137.055
+      136.2306
      ],
      "dates": [
       "2026-12-22",
@@ -390,7 +849,7 @@
       292.91,
       290.16,
       285.55,
-      284.1999
+      281.65
      ],
      "dates": [
       "2026-12-22",
@@ -591,7 +1050,7 @@
       466.63,
       463.73,
       461.84,
-      462.66
+      461.32
      ],
      "dates": [
       "2026-12-21",
@@ -616,7 +1075,7 @@
       141.83,
       141.85,
       140.11,
-      137.055
+      136.25
      ],
      "dates": [
       "2026-12-21",
@@ -722,7 +1181,7 @@
       147.31,
       153.58,
       151.14,
-      150.95
+      149.42
      ],
      "dates": [
       "2026-12-21",
@@ -747,7 +1206,7 @@
       157.95,
       162.17,
       161.96,
-      161.595
+      159.1
      ],
      "dates": [
       "2026-12-21",
@@ -772,7 +1231,7 @@
       92.65,
       94.98,
       95.12,
-      95.245
+      94.03
      ],
      "dates": [
       "2026-12-21",
@@ -908,7 +1367,7 @@
       101.72,
       98.08,
       96.4,
-      95.57
+      93.15
      ],
      "dates": [
       "2026-12-21",
@@ -1190,7 +1649,7 @@
       564.1,
       561.7,
       576.5,
-      574.496
+      575.7
      ],
      "dates": [
       "2026-12-18",
@@ -1215,7 +1674,7 @@
       3821.5,
       3836,
       3887.5,
-      3882.5
+      3886.5
      ],
      "dates": [
       "2026-12-18",
@@ -1240,7 +1699,7 @@
       243.8,
       243.2,
       253,
-      249.582
+      249.4
      ],
      "dates": [
       "2026-12-18",
@@ -1341,7 +1800,7 @@
       426.9,
       429.2,
       421,
-      418.3
+      421
      ],
      "dates": [
       "2026-12-18",
@@ -1366,7 +1825,7 @@
       463.3,
       464.7,
       457.3,
-      460
+      463.9
      ],
      "dates": [
       "2026-12-18",
@@ -1391,7 +1850,7 @@
       286,
       293.3,
       297.8,
-      300.012
+      297.9
      ],
      "dates": [
       "2026-12-18",
@@ -1491,7 +1950,7 @@
       57.07,
       58.44,
       57.5,
-      57.4099
+      56.5831
      ],
      "dates": [
       "2026-12-21",
@@ -1516,7 +1975,7 @@
       481.1,
       484.13,
       476.95,
-      480.39
+      473.57
      ],
      "dates": [
       "2026-12-21",
@@ -1541,7 +2000,7 @@
       398.38,
       404.12,
       397.98,
-      399.455
+      393.5486
      ],
      "dates": [
       "2026-12-21",
@@ -1566,7 +2025,7 @@
       141.83,
       141.85,
       140.11,
-      137.055
+      136.235
      ],
      "dates": [
       "2026-12-21",
@@ -1627,7 +2086,7 @@
       12.42,
       12.37,
       12.14,
-      12.085
+      12.075
      ],
      "dates": [
       "2026-12-21",
@@ -1721,7 +2180,7 @@
       31.02,
       29.57,
       32.05,
-      32.31
+      34.2701
      ],
      "dates": [
       "2026-12-21",
@@ -1821,7 +2280,7 @@
       141.83,
       141.85,
       140.11,
-      137.055
+      136.25
      ],
      "dates": [
       "2026-12-15",
@@ -1854,7 +2313,7 @@
       481.1,
       484.13,
       476.95,
-      480.39
+      473.43
      ],
      "dates": [
       "2026-12-15",
@@ -1887,7 +2346,7 @@
       760.19,
       746.26,
       712.35,
-      711.3625
+      697
      ],
      "dates": [
       "2026-12-15",
@@ -1956,7 +2415,7 @@
       1271.8,
       1298,
       1297.2,
-      1306
+      1294.6
      ],
      "dates": [
       "2026-12-15",
@@ -1989,7 +2448,7 @@
       140.5,
       142.3,
       142.25,
-      141.7
+      141
      ],
      "dates": [
       "2026-12-15",
@@ -2093,7 +2552,7 @@
       5100,
       5106,
       5090,
-      5206
+      5166
      ],
      "dates": [
       "2026-12-15",
@@ -2516,7 +2975,7 @@
       69.98,
       70.46,
       70.95,
-      71.27
+      71.29
      ],
      "dates": [
       "2026-12-15",
