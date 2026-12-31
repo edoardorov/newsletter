@@ -1,8 +1,441 @@
 {
- "today": "2026-12-30",
- "updated": "2026-12-30T20:45:19.810Z",
- "edition": "PM",
+ "today": "2026-12-31",
+ "updated": "2026-12-31T14:53:27.357Z",
+ "edition": "MD",
  "stories": [
+  {
+   "id": "20261231-md-oil-surged-as-markets-weighed-possible-f",
+   "date": "2026-12-31",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Commodities",
+   "sentiment": "Negative",
+   "themes": [
+    "Geopolitics",
+    "Energy",
+    "Commodities"
+   ],
+   "keywords": [
+    "Brent crude",
+    "Iran",
+    "supply risk",
+    "geopolitics"
+   ],
+   "companies": [],
+   "cov": 0.95,
+   "imp": 0.85,
+   "title": "Oil surged as markets weighed possible fresh US strikes on Iran.",
+   "dek": "Iran-related supply worries drove oil sharply higher on the final trading day of the year.",
+   "body": [
+    "Brent crude rose about 5% to nearly $90 a barrel after a New York Times report said President Donald Trump was weighing fresh attacks on Iran. The move added to supply concerns following Houthi strikes on Saudi Arabia.",
+    "Reuters said Brent was up about 45% for 2026, its biggest annual rise since 2021, as geopolitical risk kept energy prices in focus."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
+     "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-md-copper-jumped-as-trump-s-refined-metal-t",
+   "date": "2026-12-31",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Commodities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Commodities",
+    "Geopolitics"
+   ],
+   "keywords": [
+    "copper",
+    "US tariffs",
+    "refined imports",
+    "metals"
+   ],
+   "companies": [],
+   "cov": 0.85,
+   "imp": 0.75,
+   "title": "Copper jumped as Trump’s refined-metal tariffs take effect tomorrow.",
+   "dek": "A new US import levy added to a volatile session for industrial metals.",
+   "body": [
+    "Copper prices surged as much as 9% after Trump announced a 15% tariff on refined copper imports from January 1, 2027, rising to 30% a year later.",
+    "The tariff announcement lifted basic-resources shares in Europe, even as the wider market was little changed in thin year-end trading."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "European stocks muted in year-end trade; set for yearly gain",
+     "url": "https://www.reuters.com/markets/europe/european-stocks-muted-year-end-trade-set-yearly-gain-2026-12-31/"
+    },
+    {
+     "pub": "Reuters",
+     "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
+     "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-md-european-stocks-edged-lower-in-a-subdued",
+   "date": "2026-12-31",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Growth",
+    "Energy"
+   ],
+   "keywords": [
+    "STOXX 600",
+    "year-end",
+    "travel",
+    "energy"
+   ],
+   "companies": [],
+   "cov": 0.85,
+   "imp": 0.35,
+   "title": "European stocks edged lower in a subdued final session.",
+   "dek": "European shares eased on the last session of 2026 but remained on course for a strong annual advance.",
+   "body": [
+    "The pan-European STOXX 600 slipped around 0.1% in light year-end trading, with weakness in travel and leisure offsetting gains in energy and basic resources.",
+    "The index was on track for an annual gain of about 12%, its fourth consecutive yearly rise. London, Paris, Amsterdam and Madrid held half-day sessions; several other European markets were closed."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "European stocks muted in year-end trade; set for yearly gain",
+     "url": "https://www.reuters.com/markets/europe/european-stocks-muted-year-end-trade-set-yearly-gain-2026-12-31/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-md-the-ftse-was-flat-as-london-headed-for-a",
+   "date": "2026-12-31",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "UK",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Growth",
+    "Commodities"
+   ],
+   "keywords": [
+    "FTSE 100",
+    "FTSE 250",
+    "London",
+    "miners"
+   ],
+   "companies": [],
+   "cov": 0.65,
+   "imp": 0.25,
+   "title": "The FTSE was flat as London headed for a sixth annual gain in a row.",
+   "dek": "London’s market ended the year with little movement as commodity-linked shares offered support.",
+   "body": [
+    "The FTSE 100 was little changed in the final UK session of the year, with strength in miners and energy stocks offsetting broader declines. The FTSE 250 was down 0.08% in morning trading.",
+    "The blue-chip index was on course for a sixth consecutive annual rise."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "London's FTSE muted in year-end trade; heads for sixth straight annual gain",
+     "url": "https://www.reuters.com/business/finance/londons-ftse-muted-year-end-trade-heads-sixth-straight-annual-gain-2026-12-31/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-md-us-jobless-claims-rose-modestly-while-st",
+   "date": "2026-12-31",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Rates",
+   "sentiment": "Neutral",
+   "themes": [
+    "Labour market",
+    "Growth"
+   ],
+   "keywords": [
+    "jobless claims",
+    "labour market",
+    "cyberattacks",
+    "US data"
+   ],
+   "companies": [],
+   "cov": 0.85,
+   "imp": 0.35,
+   "title": "US jobless claims rose modestly, while state cyber disruptions clouded the data.",
+   "dek": "Claims remained low, but state system disruptions make the labour-market reading less clear.",
+   "body": [
+    "US initial jobless claims rose by 6,000 to a seasonally adjusted 188,000 in the week ended December 26, below economists’ forecast of 190,000. Continuing claims fell 1,000 to 1.637 million, their lowest level since February 2023.",
+    "Reuters cautioned that cyberattacks on state unemployment systems have disrupted filing and processing in around 15 states, clouding the signal from the claims data."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "US weekly jobless claims edged up last week",
+     "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-edged-up-last-week-2026-12-31/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-md-wall-street-opened-lower-as-ai-uncertain",
+   "date": "2026-12-31",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Growth",
+    "AI",
+    "Rates"
+   ],
+   "keywords": [
+    "Wall Street",
+    "AI",
+    "Fed",
+    "year-end"
+   ],
+   "companies": [],
+   "cov": 0.9,
+   "imp": 0.5,
+   "title": "Wall Street opened lower as AI uncertainty and rate concerns persisted.",
+   "dek": "US shares began the final session lower as AI doubts and rate concerns weighed on sentiment.",
+   "body": [
+    "Wall Street opened lower in its final 2026 session. At the open, the Dow fell 0.24%, the S&P 500 0.23% and the Nasdaq Composite 0.15%.",
+    "Investors were contending with year-end weakness, uncertainty over AI-related spending and expectations of further Federal Reserve tightening after officials’ inflation concerns in minutes released Wednesday. The S&P 500 was on track for a fourth straight monthly decline, a first since its launch in 1957, according to Reuters."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Wall Street indexes open lower in final trading session of 2026",
+     "url": "http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KBN3Y010E?channel=FBi345"
+    }
+   ]
+  },
+  {
+   "id": "20261231-md-copper-miners-surged-in-premarket-tradin",
+   "date": "2026-12-31",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Commodities",
+    "Earnings"
+   ],
+   "keywords": [
+    "copper miners",
+    "premarket",
+    "tariffs",
+    "metals"
+   ],
+   "companies": [
+    {
+     "name": "Southern Copper",
+     "ticker": "SCCO",
+     "move": 7.3,
+     "series": [
+      143.69,
+      142.69,
+      142.8,
+      140.91,
+      139.6,
+      147.31
+     ],
+     "dates": [
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Freeport-McMoRan",
+     "ticker": "FCX",
+     "move": 11.6,
+     "series": [
+      51.53,
+      51.18,
+      51.47,
+      50.77,
+      50.03,
+      56.855
+     ],
+     "dates": [
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.75,
+   "imp": 0.65,
+   "title": "Copper miners surged in premarket trading after the tariff announcement.",
+   "dek": "US-listed miners rose sharply before the bell as the copper tariff news lifted metal prices.",
+   "body": [
+    "Copper miners rallied in US premarket trading after copper surged on the announced US import tariffs. Southern Copper was up 7.3% and Freeport-McMoRan gained 11.6%, Reuters reported.",
+    "Broader US futures were lower before the opening bell, leaving the miners’ gains as a notable sector-specific move."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
+     "url": "https://www.reuters.com/business/wall-st-set-for-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-md-kering-revealed-it-discarded-more-than-1",
+   "date": "2026-12-31",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Consumer",
+    "Earnings"
+   ],
+   "keywords": [
+    "Kering",
+    "Gucci",
+    "inventory",
+    "luxury"
+   ],
+   "companies": [
+    {
+     "name": "Kering",
+     "ticker": "KER.PA",
+     "move": -1.4,
+     "series": [
+      150,
+      151.14,
+      151.88,
+      150.18,
+      147.06,
+      145.42
+     ],
+     "dates": [
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+     ],
+     "eventIndex": 5,
+     "currency": "EUR"
+    }
+   ],
+   "cov": 0.7,
+   "imp": 0.3,
+   "title": "Kering revealed it discarded more than 150,000 luxury goods last year.",
+   "dek": "The luxury group detailed the scale of unsold inventory waste as it pursues a turnaround.",
+   "body": [
+    "Gucci owner Kering disclosed that it discarded more than 150,000 handbags, shoes and other luxury goods in 2025, with estimated retail value in the tens of millions of dollars, according to Reuters.",
+    "The company said it was working to improve forecasting, production planning and inventory management as part of CEO Luca de Meo’s turnaround effort. Kering shares were down 1.4% at 1214 GMT."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Gucci-owner Kering discarded 157,000 bags, shoes worth tens of millions in 2025",
+     "url": "https://www.reuters.com/business/retail-consumer/gucci-owner-kering-discarded-157000-bags-shoes-worth-tens-millions-2025-2026-12-31/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-md-bitcoin-rallied-above-51-000-on-progress",
+   "date": "2026-12-31",
+   "ed": "MD",
+   "scope": "Micro",
+   "region": "Global",
+   "asset": "Crypto",
+   "sentiment": "Positive",
+   "themes": [
+    "Crypto",
+    "Tech"
+   ],
+   "keywords": [
+    "bitcoin",
+    "quantum security",
+    "Waystone",
+    "crypto"
+   ],
+   "companies": [],
+   "cov": 0.85,
+   "imp": 0.7,
+   "title": "Bitcoin rallied above $51,000 on progress toward a quantum-security plan.",
+   "dek": "A possible path toward quantum-resistant security helped lift bitcoin above $51,000.",
+   "body": [
+    "Bitcoin rose as much as 5.8% to $51,636, then traded around $50,954 in London morning trading, as developers appeared closer to agreement on improving the network’s resistance to quantum-computing threats.",
+    "Ether also advanced, and crypto assets had been under pressure from security concerns and higher rates. Bloomberg reported the rally extended gains from the end of the prior US session."
+   ],
+   "sources": [
+    {
+     "pub": "Bloomberg News",
+     "title": "Bitcoin Tops $51,000 Amid Signs of Consensus on Quantum Security",
+     "url": "https://news.bloomberglaw.com/daily-tax-report-state/bitcoin-tops-51-000-amid-signs-of-consensus-on-quantum-security"
+    },
+    {
+     "pub": "Morningstar, citing Dow Jones Newswires",
+     "title": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes — Update",
+     "url": "https://www.morningstar.com/news/dow-jones/202612311519/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-update"
+    }
+   ]
+  },
+  {
+   "id": "20261231-md-crypto-theft-losses-hit-a-record-9-06-bi",
+   "date": "2026-12-31",
+   "ed": "MD",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Crypto",
+   "sentiment": "Negative",
+   "themes": [
+    "Crypto",
+    "Regulation"
+   ],
+   "keywords": [
+    "crypto hacks",
+    "theft",
+    "DefiLlama",
+    "security"
+   ],
+   "companies": [],
+   "cov": 0.75,
+   "imp": 0.55,
+   "title": "Crypto theft losses hit a record $9.06 billion in 2026, CNBC reports.",
+   "dek": "A record year for crypto theft added to pressure on confidence in digital assets.",
+   "body": [
+    "Crypto hacks caused an estimated $9.06 billion in losses during 2026, more than triple the $2.72 billion recorded in 2025, according to DefiLlama data cited by CNBC.",
+    "The record theft total came as digital assets faced a sharp downturn and growing concern over cyber threats. Bitcoin was down about 42% for the year, CNBC reported."
+   ],
+   "sources": [
+    {
+     "pub": "CNBC",
+     "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+     "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+    }
+   ]
+  },
   {
    "id": "20261230-pm-fed-minutes-show-policymakers-broadly-ex",
    "date": "2026-12-30",
@@ -216,7 +649,8 @@
       259.64,
       259.28,
       263.13,
-      273.31
+      272.1,
+      276.205
      ],
      "dates": [
       "2026-12-22",
@@ -224,7 +658,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -239,7 +674,8 @@
       500.95,
       500.11,
       507.71,
-      523.35
+      522.92,
+      529.84
      ],
      "dates": [
       "2026-12-22",
@@ -247,7 +683,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -262,7 +699,8 @@
       208.16,
       206.82,
       208.53,
-      212.64
+      212.92,
+      212.45
      ],
      "dates": [
       "2026-12-22",
@@ -270,7 +708,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -322,7 +761,8 @@
       109.45,
       107.72,
       107.61,
-      106.73
+      106.74,
+      106.5825
      ],
      "dates": [
       "2026-12-22",
@@ -330,7 +770,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -603,7 +1044,8 @@
       5100,
       5106,
       5090,
-      5166
+      5166,
+      5122
      ],
      "dates": [
       "2026-12-21",
@@ -611,7 +1053,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -662,7 +1105,8 @@
       151.14,
       151.88,
       150.18,
-      147.06
+      147.06,
+      145.42
      ],
      "dates": [
       "2026-12-22",
@@ -670,7 +1114,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "EUR"
@@ -721,7 +1166,8 @@
       398.38,
       404.12,
       397.98,
-      393.5486
+      393.69,
+      388.86
      ],
      "dates": [
       "2026-12-22",
@@ -729,7 +1175,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -744,7 +1191,8 @@
       481.1,
       484.13,
       476.95,
-      473.43
+      473.05,
+      464.11
      ],
      "dates": [
       "2026-12-22",
@@ -752,7 +1200,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -767,7 +1216,8 @@
       57.07,
       58.44,
       57.5,
-      56.5831
+      56.57,
+      55.74
      ],
      "dates": [
       "2026-12-22",
@@ -775,7 +1225,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -790,7 +1241,8 @@
       141.83,
       141.85,
       140.11,
-      136.2306
+      136.67,
+      135.44
      ],
      "dates": [
       "2026-12-22",
@@ -798,7 +1250,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -849,7 +1302,8 @@
       292.91,
       290.16,
       285.55,
-      281.65
+      282.05,
+      280.345
      ],
      "dates": [
       "2026-12-22",
@@ -857,7 +1311,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1050,7 +1505,8 @@
       466.63,
       463.73,
       461.84,
-      461.32
+      462.17,
+      458.88
      ],
      "dates": [
       "2026-12-21",
@@ -1059,7 +1515,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1075,7 +1532,8 @@
       141.83,
       141.85,
       140.11,
-      136.25
+      136.67,
+      135.44
      ],
      "dates": [
       "2026-12-21",
@@ -1084,7 +1542,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1181,7 +1640,8 @@
       147.31,
       153.58,
       151.14,
-      149.42
+      149.38,
+      148.025
      ],
      "dates": [
       "2026-12-21",
@@ -1190,7 +1650,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1206,7 +1667,8 @@
       157.95,
       162.17,
       161.96,
-      159.1
+      158.41,
+      156.84
      ],
      "dates": [
       "2026-12-21",
@@ -1215,7 +1677,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1231,7 +1694,8 @@
       92.65,
       94.98,
       95.12,
-      94.03
+      94.11,
+      92.605
      ],
      "dates": [
       "2026-12-21",
@@ -1240,7 +1704,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1367,7 +1832,8 @@
       101.72,
       98.08,
       96.4,
-      93.15
+      93.3,
+      95.7865
      ],
      "dates": [
       "2026-12-21",
@@ -1376,7 +1842,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1649,7 +2116,8 @@
       564.1,
       561.7,
       576.5,
-      575.7
+      575.7,
+      582.4
      ],
      "dates": [
       "2026-12-18",
@@ -1658,7 +2126,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -1674,7 +2143,8 @@
       3821.5,
       3836,
       3887.5,
-      3886.5
+      3886.5,
+      3924
      ],
      "dates": [
       "2026-12-18",
@@ -1683,7 +2153,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -1699,7 +2170,8 @@
       243.8,
       243.2,
       253,
-      249.4
+      249.4,
+      252.6
      ],
      "dates": [
       "2026-12-18",
@@ -1708,7 +2180,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -1800,7 +2273,8 @@
       426.9,
       429.2,
       421,
-      421
+      421,
+      416.1
      ],
      "dates": [
       "2026-12-18",
@@ -1809,7 +2283,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -1825,7 +2300,8 @@
       463.3,
       464.7,
       457.3,
-      463.9
+      463.9,
+      457.3
      ],
      "dates": [
       "2026-12-18",
@@ -1834,7 +2310,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -1850,7 +2327,8 @@
       286,
       293.3,
       297.8,
-      297.9
+      297.9,
+      295.7
      ],
      "dates": [
       "2026-12-18",
@@ -1859,7 +2337,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "GBp"
@@ -1950,7 +2429,8 @@
       57.07,
       58.44,
       57.5,
-      56.5831
+      56.57,
+      55.74
      ],
      "dates": [
       "2026-12-21",
@@ -1959,7 +2439,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -1975,7 +2456,8 @@
       481.1,
       484.13,
       476.95,
-      473.57
+      473.05,
+      464.11
      ],
      "dates": [
       "2026-12-21",
@@ -1984,7 +2466,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -2000,7 +2483,8 @@
       398.38,
       404.12,
       397.98,
-      393.5486
+      393.69,
+      388.86
      ],
      "dates": [
       "2026-12-21",
@@ -2009,7 +2493,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -2025,7 +2510,8 @@
       141.83,
       141.85,
       140.11,
-      136.235
+      136.67,
+      135.44
      ],
      "dates": [
       "2026-12-21",
@@ -2034,7 +2520,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -2086,7 +2573,8 @@
       12.42,
       12.37,
       12.14,
-      12.075
+      12.07,
+      11.895
      ],
      "dates": [
       "2026-12-21",
@@ -2095,7 +2583,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -2180,7 +2669,8 @@
       31.02,
       29.57,
       32.05,
-      34.2701
+      33.92,
+      33.045
      ],
      "dates": [
       "2026-12-21",
@@ -2189,7 +2679,8 @@
       "2026-12-24",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "USD"
@@ -2280,7 +2771,7 @@
       141.83,
       141.85,
       140.11,
-      136.25
+      136.67
      ],
      "dates": [
       "2026-12-15",
@@ -2313,7 +2804,7 @@
       481.1,
       484.13,
       476.95,
-      473.43
+      473.05
      ],
      "dates": [
       "2026-12-15",
@@ -2346,7 +2837,7 @@
       760.19,
       746.26,
       712.35,
-      697
+      698.22
      ],
      "dates": [
       "2026-12-15",
@@ -2552,7 +3043,8 @@
       5100,
       5106,
       5090,
-      5166
+      5166,
+      5122
      ],
      "dates": [
       "2026-12-15",
@@ -2564,7 +3056,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
      ],
      "eventIndex": 5,
      "currency": "GBp"
