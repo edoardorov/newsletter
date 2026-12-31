@@ -1,8 +1,456 @@
 {
  "today": "2026-12-31",
- "updated": "2026-12-31T14:53:27.357Z",
- "edition": "MD",
+ "updated": "2026-12-31T20:54:36.660Z",
+ "edition": "PM",
  "stories": [
+  {
+   "id": "20261231-pm-wall-street-ended-2026-with-a-steep-fina",
+   "date": "2026-12-31",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Growth",
+    "Rates",
+    "AI"
+   ],
+   "keywords": [
+    "US stocks",
+    "year-end close",
+    "Treasury yields",
+    "AI"
+   ],
+   "companies": [],
+   "cov": 0.95,
+   "imp": 0.85,
+   "title": "Wall Street ended 2026 with a steep final-session slide.",
+   "dek": "Wall Street extended its year-end retreat, with all three major indexes down more than 1% in the final session.",
+   "body": [
+    "US stocks finished the final session of 2026 sharply lower. The Dow fell 1.14% to 49,393.62, the S&P 500 lost 1.24% to 7,240.17 and the Nasdaq dropped 1.42% to 24,379.35.",
+    "The declines left the S&P 500 up about 7% for the year, as investors weighed higher Treasury yields, rate concerns and uncertainty around AI-related trades. U.S. markets are closed Friday for New Year’s Day."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh",
+     "url": "https://www.msn.com/en-us/money/top-stocks/equities-stumble-towards-their-weakest-year-since-2022-as-ai-worries-rate-hikes-weigh/ar-AA2kHhhc"
+    },
+    {
+     "pub": "CNBC",
+     "title": "Dow tumbles nearly 500 points during final session, S&P 500's 2026 gain cut to less than 7%",
+     "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+    }
+   ]
+  },
+  {
+   "id": "20261231-pm-iran-warned-it-was-ready-for-renewed-war",
+   "date": "2026-12-31",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Commodities",
+   "sentiment": "Negative",
+   "themes": [
+    "Geopolitics",
+    "Energy"
+   ],
+   "keywords": [
+    "Iran",
+    "oil",
+    "Hormuz",
+    "US policy"
+   ],
+   "companies": [],
+   "cov": 0.9,
+   "imp": 0.9,
+   "title": "Iran warned it was ready for renewed war as Trump weighed strikes.",
+   "dek": "Tehran warned of a wider regional threat as Washington weighed its next steps in the conflict.",
+   "body": [
+    "Iran said it was ready for renewed warfare after U.S. officials discussed options that include possible military action, Reuters reported. President Donald Trump told Axios he had not decided whether to resume strikes.",
+    "The escalation risk kept oil in focus after prices rose more than 5% during Thursday’s trading. Iran also claimed tankers had hit mines in the Strait of Hormuz, a report Reuters said it could not verify; U.S. Central Command has disputed similar claims."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+     "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-pm-technology-shares-extended-their-year-en",
+   "date": "2026-12-31",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "AI",
+    "Tech"
+   ],
+   "keywords": [
+    "technology",
+    "Microsoft",
+    "Apple",
+    "semiconductors"
+   ],
+   "companies": [
+    {
+     "name": "Microsoft",
+     "ticker": "MSFT",
+     "move": -1.2,
+     "series": [
+      460.21,
+      466.63,
+      463.73,
+      461.84,
+      462.17,
+      456.92
+     ],
+     "dates": [
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Apple",
+     "ticker": "AAPL",
+     "move": -0.7,
+     "series": [
+      342.43,
+      345.67,
+      343.76,
+      343.4,
+      339.98,
+      337.17
+     ],
+     "dates": [
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.85,
+   "imp": 0.75,
+   "title": "Technology shares extended their year-end retreat.",
+   "dek": "Technology led the pressure on Wall Street as investors remained uneasy about AI trades and rates.",
+   "body": [
+    "Information technology shares fell 1.2% in the S&P 500, with Microsoft down 1.2% and Apple off 0.7%, according to Reuters. The technology-heavy Nasdaq finished down 1.42%.",
+    "The declines came amid worries about AI-linked trade volatility and tighter monetary policy. The Philadelphia semiconductor index had nevertheless gained about 34% over 2026, Reuters reported."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Wall St set for weakest year since 2022 as AI jitters, rate hikes hurt",
+     "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-pm-copper-miners-surged-as-the-refined-meta",
+   "date": "2026-12-31",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Positive",
+   "themes": [
+    "Commodities",
+    "Regulation"
+   ],
+   "keywords": [
+    "copper",
+    "tariffs",
+    "miners",
+    "Freeport"
+   ],
+   "companies": [
+    {
+     "name": "Freeport-McMoRan",
+     "ticker": "FCX",
+     "move": 12.4,
+     "series": [
+      51.53,
+      51.18,
+      51.47,
+      50.77,
+      50.03,
+      56.315
+     ],
+     "dates": [
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    },
+    {
+     "name": "Southern Copper",
+     "ticker": "SCCO",
+     "move": 5.2,
+     "series": [
+      143.69,
+      142.69,
+      142.8,
+      140.91,
+      139.6,
+      145.96
+     ],
+     "dates": [
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.8,
+   "imp": 0.75,
+   "title": "Copper miners surged as the refined-metal tariff deadline arrived.",
+   "dek": "Copper producers rallied against the market’s direction ahead of the new U.S. import tariff.",
+   "body": [
+    "U.S. copper miners rose as President Donald Trump’s 15% tariff on refined copper imports took effect January 1. Freeport-McMoRan jumped 12.4% and Southern Copper gained 5.2%, Reuters reported.",
+    "The gains contrasted with the broad market sell-off, as investors reassessed the effect of the import levy on domestic producers."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh",
+     "url": "https://www.msn.com/en-us/money/top-stocks/equities-stumble-towards-their-weakest-year-since-2022-as-ai-worries-rate-hikes-weigh/ar-AA2kHhhc"
+    }
+   ]
+  },
+  {
+   "id": "20261231-pm-european-markets-closed-mixed-as-the-sto",
+   "date": "2026-12-31",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Growth"
+   ],
+   "keywords": [
+    "Europe",
+    "STOXX 600",
+    "FTSE 100",
+    "annual returns"
+   ],
+   "companies": [],
+   "cov": 0.75,
+   "imp": 0.35,
+   "title": "European markets closed mixed as the STOXX 600 logged a strong year.",
+   "dek": "A marginal daily decline did little to dent Europe’s fourth consecutive annual gain.",
+   "body": [
+    "European shares closed the final session of 2026 lower: the STOXX 600 slipped 0.05% to 662.73, while the FTSE 100 edged up 0.05%. France’s CAC 40 fell 0.32% and Spain’s IBEX 35 lost 0.24%.",
+    "The STOXX 600 still gained 11.9% over the year, its fourth consecutive annual advance. Germany’s DAX and several other European markets were closed for the holiday."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "European shares end 2026 with fourth straight annual gain",
+     "url": "https://www.ledger-enquirer.com/news/nation-world/national/article318808434.html"
+    }
+   ]
+  },
+  {
+   "id": "20261231-pm-bitcoin-s-rally-reversed-as-risk-appetit",
+   "date": "2026-12-31",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "Global",
+   "asset": "Crypto",
+   "sentiment": "Negative",
+   "themes": [
+    "Crypto",
+    "Rates"
+   ],
+   "keywords": [
+    "Bitcoin",
+    "crypto",
+    "risk appetite",
+    "rates"
+   ],
+   "companies": [],
+   "cov": 0.8,
+   "imp": 0.65,
+   "title": "Bitcoin’s rally reversed as risk appetite deteriorated.",
+   "dek": "The cryptocurrency’s quantum-security-fueled advance faded as broader risk markets weakened.",
+   "body": [
+    "Bitcoin gave back much of its year-end rally, retreating from an intraday high above $51,000 to trade around $48,900, Bloomberg reported. Ether moved in a similar direction.",
+    "The pullback came as U.S. stocks and Treasuries slid, crude rose and investors weighed Middle East tensions, tech-sector doubts and the prospect of further Federal Reserve rate increases."
+   ],
+   "sources": [
+    {
+     "pub": "Bloomberg",
+     "title": "Bitcoin Briefly Tops $50,000 on Quantum Security Plan Optimism",
+     "url": "https://news.bloomberglaw.com/business-and-practice/bitcoin-tops-51-000-amid-signs-of-consensus-on-quantum-security"
+    }
+   ]
+  },
+  {
+   "id": "20261231-pm-rising-yields-kept-rate-fears-at-the-cen",
+   "date": "2026-12-31",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Rates",
+   "sentiment": "Negative",
+   "themes": [
+    "Rates",
+    "Inflation"
+   ],
+   "keywords": [
+    "Treasuries",
+    "yields",
+    "Federal Reserve",
+    "2027"
+   ],
+   "companies": [],
+   "cov": 0.75,
+   "imp": 0.65,
+   "title": "Rising yields kept rate fears at the center of the U.S. sell-off.",
+   "dek": "Bond-market pressure and expectations of tighter policy weighed on equities into year-end.",
+   "body": [
+    "Reuters linked Thursday’s U.S. equity decline to rising Treasury yields and tighter monetary policy, against a backdrop of investor concern that rate increases could return in 2027.",
+    "The pressure was broad enough to leave the Dow, S&P 500 and Nasdaq each more than 1% lower at the close. The final session followed the release of Federal Reserve meeting minutes on Wednesday."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Wall St set for weakest year since 2022 as AI jitters, rate hikes hurt",
+     "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-pm-renewed-iran-strike-concerns-supported-o",
+   "date": "2026-12-31",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Commodities",
+   "sentiment": "Negative",
+   "themes": [
+    "Energy",
+    "Geopolitics"
+   ],
+   "keywords": [
+    "oil",
+    "Iran",
+    "Saudi Arabia",
+    "travel"
+   ],
+   "companies": [],
+   "cov": 0.8,
+   "imp": 0.8,
+   "title": "Renewed Iran-strike concerns supported oil and weighed on travel shares.",
+   "dek": "Renewed conflict concerns added a geopolitical premium to energy markets and pressured travel stocks.",
+   "body": [
+    "Oil prices rose more than 5% on Thursday as reports that Trump was considering renewed strikes on Iran compounded supply concerns linked to Houthi attacks on Saudi Arabia, Reuters reported.",
+    "The geopolitical risk also weighed on travel and leisure shares in Europe, which were among the STOXX 600’s weakest sectors during the session."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
+     "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-pm-there-were-no-major-u-s-after-hours-earn",
+   "date": "2026-12-31",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Earnings"
+   ],
+   "keywords": [
+    "earnings",
+    "after-hours",
+    "US calendar",
+    "holiday"
+   ],
+   "companies": [],
+   "cov": 0.35,
+   "imp": 0.1,
+   "title": "There were no major U.S. after-hours earnings reports on the calendar.",
+   "dek": "The year’s final U.S. session ended without a major scheduled after-hours earnings report.",
+   "body": [
+    "No major S&P 500 company was scheduled to report earnings after Thursday’s close, according to a market calendar cross-check reported by NDAQ.com. The holiday-shortened session therefore brought no large-cap after-hours earnings catalyst.",
+    "U.S. markets will be closed on Friday for New Year’s Day."
+   ],
+   "sources": [
+    {
+     "pub": "NDAQ.com",
+     "title": "Midday Market Check — Thursday, December 31, 2026",
+     "url": "https://ndaq.com/midday-market-check-thursday-december-31-2026/"
+    }
+   ]
+  },
+  {
+   "id": "20261231-pm-investors-carried-war-cyber-and-ai-risks",
+   "date": "2026-12-31",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Geopolitics",
+    "Inflation"
+   ],
+   "keywords": [
+    "geopolitical risk",
+    "Iran war",
+    "inflation",
+    "2027"
+   ],
+   "companies": [],
+   "cov": 0.65,
+   "imp": 0.55,
+   "title": "Investors carried war, cyber and AI risks into the new year.",
+   "dek": "The Iran conflict remained a central risk for markets as investors looked toward 2027.",
+   "body": [
+    "Investors entered 2027 with the U.S.-Iran conflict among the most immediate geopolitical risks, Reuters reported, alongside cyberattacks and possible AI-related shocks.",
+    "The conflict has pushed energy prices and inflation higher during 2026, while the latest threat of renewed military action revived concerns about further disruption to oil supplies and regional shipping."
+   ],
+   "sources": [
+    {
+     "pub": "Reuters",
+     "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
+     "url": "https://www.reuters.com/world/china/wars-hacks-ai-race-top-investors-2027-geopolitical-risk-watchlist-2026-12-31/"
+    }
+   ]
+  },
   {
    "id": "20261231-md-oil-surged-as-markets-weighed-possible-f",
    "date": "2026-12-31",
@@ -249,7 +697,7 @@
       142.8,
       140.91,
       139.6,
-      147.31
+      145.96
      ],
      "dates": [
       "2026-12-23",
@@ -272,7 +720,7 @@
       51.47,
       50.77,
       50.03,
-      56.855
+      56.315
      ],
      "dates": [
       "2026-12-23",
@@ -650,7 +1098,7 @@
       259.28,
       263.13,
       272.1,
-      276.205
+      270.86
      ],
      "dates": [
       "2026-12-22",
@@ -675,7 +1123,7 @@
       500.11,
       507.71,
       522.92,
-      529.84
+      516.01
      ],
      "dates": [
       "2026-12-22",
@@ -700,7 +1148,7 @@
       206.82,
       208.53,
       212.92,
-      212.45
+      211.305
      ],
      "dates": [
       "2026-12-22",
@@ -762,7 +1210,7 @@
       107.72,
       107.61,
       106.74,
-      106.5825
+      104.73
      ],
      "dates": [
       "2026-12-22",
@@ -1167,7 +1615,7 @@
       404.12,
       397.98,
       393.69,
-      388.86
+      385.895
      ],
      "dates": [
       "2026-12-22",
@@ -1192,7 +1640,7 @@
       484.13,
       476.95,
       473.05,
-      464.11
+      462.3738
      ],
      "dates": [
       "2026-12-22",
@@ -1217,7 +1665,7 @@
       58.44,
       57.5,
       56.57,
-      55.74
+      54.9115
      ],
      "dates": [
       "2026-12-22",
@@ -1242,7 +1690,7 @@
       141.85,
       140.11,
       136.67,
-      135.44
+      134.45
      ],
      "dates": [
       "2026-12-22",
@@ -1303,7 +1751,7 @@
       290.16,
       285.55,
       282.05,
-      280.345
+      280.285
      ],
      "dates": [
       "2026-12-22",
@@ -1506,7 +1954,7 @@
       463.73,
       461.84,
       462.17,
-      458.88
+      456.95
      ],
      "dates": [
       "2026-12-21",
@@ -1533,7 +1981,7 @@
       141.85,
       140.11,
       136.67,
-      135.44
+      134.45
      ],
      "dates": [
       "2026-12-21",
@@ -1641,7 +2089,7 @@
       153.58,
       151.14,
       149.38,
-      148.025
+      147.555
      ],
      "dates": [
       "2026-12-21",
@@ -1668,7 +2116,7 @@
       162.17,
       161.96,
       158.41,
-      156.84
+      156.5
      ],
      "dates": [
       "2026-12-21",
@@ -1695,7 +2143,7 @@
       94.98,
       95.12,
       94.11,
-      92.605
+      93.3
      ],
      "dates": [
       "2026-12-21",
@@ -1833,7 +2281,7 @@
       98.08,
       96.4,
       93.3,
-      95.7865
+      94.48
      ],
      "dates": [
       "2026-12-21",
@@ -2430,7 +2878,7 @@
       58.44,
       57.5,
       56.57,
-      55.74
+      54.9102
      ],
      "dates": [
       "2026-12-21",
@@ -2457,7 +2905,7 @@
       484.13,
       476.95,
       473.05,
-      464.11
+      462.3738
      ],
      "dates": [
       "2026-12-21",
@@ -2484,7 +2932,7 @@
       404.12,
       397.98,
       393.69,
-      388.86
+      385.78
      ],
      "dates": [
       "2026-12-21",
@@ -2511,7 +2959,7 @@
       141.85,
       140.11,
       136.67,
-      135.44
+      134.4455
      ],
      "dates": [
       "2026-12-21",
@@ -2574,7 +3022,7 @@
       12.37,
       12.14,
       12.07,
-      11.895
+      11.645
      ],
      "dates": [
       "2026-12-21",
@@ -2670,7 +3118,7 @@
       29.57,
       32.05,
       33.92,
-      33.045
+      32.32
      ],
      "dates": [
       "2026-12-21",
