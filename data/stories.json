@@ -1,8 +1,381 @@
 {
- "today": "2026-12-31",
- "updated": "2026-12-31T20:54:36.660Z",
+ "today": "2027-01-01",
+ "updated": "2027-01-01T21:18:21.455Z",
  "edition": "PM",
  "stories": [
+  {
+   "id": "20270101-pm-us-markets-were-shut-for-new-year-s-day-",
+   "date": "2027-01-01",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Growth"
+   ],
+   "keywords": [
+    "US stocks",
+    "market holiday",
+    "Dow",
+    "Nasdaq"
+   ],
+   "companies": [],
+   "cov": 0.8,
+   "imp": 0.15,
+   "title": "US markets were shut for New Year’s Day after a broad year-end decline.",
+   "dek": "The New Year’s holiday left Thursday’s sell-off as the latest US market session.",
+   "body": [
+    "US cash equity markets were closed on New Year’s Day, so there was no Friday session, closing index move or after-hours earnings trading. The next session was scheduled for Monday, January 4.",
+    "The latest available US close was Thursday, December 31: the Dow fell 0.89% to 49,518.46, the S&P 500 lost 0.90% to 7,265.31 and the Nasdaq Composite declined 0.96% to 24,493.17."
+   ],
+   "sources": [
+    {
+     "pub": "Associated Press",
+     "title": "US stocks fall nearly 1% to close out 2026",
+     "url": "https://www.aa.com.tr/en/economy/us-stocks-fall-nearly-1-to-close-out-2026/4177531"
+    },
+    {
+     "pub": "Associated Press",
+     "title": "Global markets are closed, set to reopen next week for the new year",
+     "url": "https://wtop.com/world/2027/01/markets-are-closed-in-asia-set-to-reopen-next-week-for-the-new-year/"
+    }
+   ]
+  },
+  {
+   "id": "20270101-pm-trump-raises-tariffs-on-canadian-autos-t",
+   "date": "2027-01-01",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Commodities",
+   "sentiment": "Negative",
+   "themes": [
+    "Geopolitics",
+    "Inflation"
+   ],
+   "keywords": [
+    "Canada",
+    "auto tariffs",
+    "USMCA",
+    "trade"
+   ],
+   "companies": [],
+   "cov": 0.85,
+   "imp": 0.5,
+   "title": "Trump raises tariffs on Canadian autos to 35%, prompting Ottawa’s warning.",
+   "dek": "The tariff escalation risks adding pressure to integrated North American auto supply chains.",
+   "body": [
+    "President Donald Trump raised US tariffs on cars and car parts imported from Canada to 35% from 25%, according to the White House fact sheet reported by the Associated Press.",
+    "For vehicles and parts qualifying for duty-free treatment under USMCA, the tariff applies only to non-US content. The measure takes effect a week after the Commerce Department publishes a Federal Register notice. Canadian Prime Minister Mark Carney called the tariffs unjustified and said Canada was prepared to respond."
+   ],
+   "sources": [
+    {
+     "pub": "Associated Press",
+     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+     "url": "https://wtop.com/national/2027/01/trump-boosts-tariff-on-autos-imported-from-canada-to-35-from-25-in-latest-protectionist-move/"
+    }
+   ]
+  },
+  {
+   "id": "20270101-pm-iran-conflict-concerns-helped-drive-a-ne",
+   "date": "2027-01-01",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "Commodities",
+   "sentiment": "Negative",
+   "themes": [
+    "Geopolitics",
+    "Commodities"
+   ],
+   "keywords": [
+    "oil",
+    "Iran",
+    "geopolitics",
+    "inflation"
+   ],
+   "companies": [],
+   "cov": 0.55,
+   "imp": 0.65,
+   "title": "Iran conflict concerns helped drive a near-7% oil surge on Thursday.",
+   "dek": "Renewed Iran-related risk lifted oil sharply in the final trading session of 2026.",
+   "body": [
+    "Oil prices jumped nearly 7% on Thursday after reports that senior US security officials discussed next steps in the Iran conflict, according to Reuters coverage republished by Pakistan Today.",
+    "The price move followed renewed geopolitical risk and added to concern that higher energy costs could complicate the inflation outlook. US markets were closed on Friday, leaving no fresh US cash-market close to assess the reaction."
+   ],
+   "sources": [
+    {
+     "pub": "Pakistan Today",
+     "title": "US dollar posts strongest annual gain in a decade, rising 9.32% in 2026",
+     "url": "https://profit.pakistantoday.com.pk/2027/01/01/us-dollar-posts-strongest-annual-gain-in-a-decade-rising-932percent-in-2026"
+    }
+   ]
+  },
+  {
+   "id": "20270101-pm-bitcoin-started-2027-below-50-000-after-",
+   "date": "2027-01-01",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "Global",
+   "asset": "Crypto",
+   "sentiment": "Negative",
+   "themes": [
+    "Crypto"
+   ],
+   "keywords": [
+    "Bitcoin",
+    "crypto",
+    "ETF flows",
+    "risk appetite"
+   ],
+   "companies": [],
+   "cov": 0.65,
+   "imp": 0.4,
+   "title": "Bitcoin started 2027 below $50,000 after losing more than 43% last year.",
+   "dek": "The largest cryptocurrency began 2027 below a key round-number level after a weak annual performance.",
+   "body": [
+    "Bitcoin traded below $50,000 on Friday after briefly topping $51,000 on New Year’s Eve. A market report put it near $49,200, while noting that it had lost 43.6% in 2026.",
+    "The same report said the US spot bitcoin ETF market was closed for the holiday, limiting fresh fund-flow signals. Crypto markets remained open despite the US stock-market closure."
+   ],
+   "sources": [
+    {
+     "pub": "Yahoo Finance",
+     "title": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-starts-2027-below-50k-183300481.html"
+    }
+   ]
+  },
+  {
+   "id": "20270101-pm-european-shares-ended-2026-mixed-in-thin",
+   "date": "2027-01-01",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Europe",
+   "asset": "Equities",
+   "sentiment": "Neutral",
+   "themes": [
+    "Growth"
+   ],
+   "keywords": [
+    "Europe",
+    "Stoxx 600",
+    "FTSE 100",
+    "holiday trading"
+   ],
+   "companies": [],
+   "cov": 0.55,
+   "imp": 0.15,
+   "title": "European shares ended 2026 mixed in thin holiday trading.",
+   "dek": "European markets had no Friday session; Thursday’s final closes were mixed and modest.",
+   "body": [
+    "European stock markets were closed on New Year’s Day, with trading due to resume Monday. The latest available closes were from Thursday’s holiday-thinned New Year’s Eve session.",
+    "The Stoxx Europe 600 slipped 0.05% to 662.68 and the Euro Stoxx 50 fell 0.17% to 6,300.81. The UK’s FTSE 100 rose 0.11% to 10,960.29, while France’s CAC 40 lost 0.32% and Spain’s IBEX 35 fell 0.24%."
+   ],
+   "sources": [
+    {
+     "pub": "Jiji Press / Kazinform",
+     "title": "European stocks wrap up 2026 with mixed results",
+     "url": "https://jen.jiji.com/partners/kazinform/20270101KAZ-5d0783c6-fea5-45d9-9/"
+    }
+   ]
+  },
+  {
+   "id": "20270101-pm-the-dollar-capped-its-strongest-year-in-",
+   "date": "2027-01-01",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "Global",
+   "asset": "FX",
+   "sentiment": "Positive",
+   "themes": [
+    "FX",
+    "Rates"
+   ],
+   "keywords": [
+    "US dollar",
+    "DXY",
+    "rates",
+    "safe haven"
+   ],
+   "companies": [],
+   "cov": 0.45,
+   "imp": 0.35,
+   "title": "The dollar capped its strongest year in more than a decade.",
+   "dek": "The dollar’s year-end strength reflected rates, investment flows and demand for safety.",
+   "body": [
+    "The US dollar index rose 0.43% to 107.46 on Thursday, according to Reuters reporting republished by Pakistan Today, and the dollar recorded its strongest annual gain since 2015.",
+    "The report attributed support to elevated interest rates, investment flows linked to artificial intelligence and safe-haven demand. Trading was thin ahead of the New Year’s holiday."
+   ],
+   "sources": [
+    {
+     "pub": "Pakistan Today",
+     "title": "US dollar posts strongest annual gain in a decade, rising 9.32% in 2026",
+     "url": "https://profit.pakistantoday.com.pk/2027/01/01/us-dollar-posts-strongest-annual-gain-in-a-decade-rising-932percent-in-2026"
+    }
+   ]
+  },
+  {
+   "id": "20270101-pm-traders-priced-in-three-fed-hikes-in-the",
+   "date": "2027-01-01",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Rates",
+   "sentiment": "Negative",
+   "themes": [
+    "Rates",
+    "Inflation"
+   ],
+   "keywords": [
+    "Federal Reserve",
+    "rate hikes",
+    "oil",
+    "inflation"
+   ],
+   "companies": [],
+   "cov": 0.45,
+   "imp": 0.55,
+   "title": "Traders priced in three Fed hikes in the first half of 2027, Reuters reported.",
+   "dek": "Year-end rate pricing pointed to a faster tightening path as energy costs rose.",
+   "body": [
+    "Reuters reporting republished by a business-news roundup said traders were pricing three quarter-point Federal Reserve rate increases in the first half of 2027, with hikes expected in January and March and a further increase in June increasingly likely.",
+    "The report linked the shift in rate expectations to inflation risks and the sharp oil-price rise. US equity and bond markets were closed Friday for the holiday."
+   ],
+   "sources": [
+    {
+     "pub": "Lifeeds",
+     "title": "Business News Roundup — Jan 1, 2027 · Part 4",
+     "url": "https://lifeeds.com/news/34451760/business-news-roundup-jan-1-2027-part-4"
+    }
+   ]
+  },
+  {
+   "id": "20270101-pm-a-new-15-us-tariff-on-refined-copper-add",
+   "date": "2027-01-01",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Commodities",
+   "sentiment": "Negative",
+   "themes": [
+    "Commodities",
+    "Regulation"
+   ],
+   "keywords": [
+    "copper",
+    "tariffs",
+    "AI infrastructure",
+    "trade"
+   ],
+   "companies": [],
+   "cov": 0.55,
+   "imp": 0.35,
+   "title": "A new 15% US tariff on refined copper adds to year-end trade measures.",
+   "dek": "The copper levy adds another trade-policy variable for industrial users and supply chains.",
+   "body": [
+    "The Associated Press reported that the White House also imposed a 15% tariff on refined copper imports, a metal used in construction and electrical components, including in AI data centres.",
+    "The tariff was among a series of trade measures announced around year-end. With US markets closed Friday, there was no new US share-price reaction in the session."
+   ],
+   "sources": [
+    {
+     "pub": "Associated Press",
+     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+     "url": "https://wtop.com/national/2027/01/trump-boosts-tariff-on-autos-imported-from-canada-to-35-from-25-in-latest-protectionist-move/"
+    }
+   ]
+  },
+  {
+   "id": "20270101-pm-all-three-major-us-indexes-fell-nearly-1",
+   "date": "2027-01-01",
+   "ed": "PM",
+   "scope": "Macro",
+   "region": "US",
+   "asset": "Equities",
+   "sentiment": "Negative",
+   "themes": [
+    "Growth"
+   ],
+   "keywords": [
+    "S&P 500",
+    "Dow",
+    "Nasdaq",
+    "year-end"
+   ],
+   "companies": [],
+   "cov": 0.65,
+   "imp": 0.35,
+   "title": "All three major US indexes fell nearly 1% in the final session of 2026.",
+   "dek": "Broad losses closed out the final US trading session, although the full-year index picture remained positive.",
+   "body": [
+    "Thursday’s US sell-off extended a four-session losing streak for the major benchmarks, with the Dow down 0.89%, the S&P 500 off 0.90% and the Nasdaq lower by 0.96%, according to the final-session figures reported by Anadolu Agency.",
+    "The decline came amid higher oil prices and hawkish Fed signals. Despite the late-year pullback, all three major indices still recorded annual gains, the report said."
+   ],
+   "sources": [
+    {
+     "pub": "Anadolu Agency",
+     "title": "US stocks fall nearly 1% to close out 2026",
+     "url": "https://www.aa.com.tr/en/economy/us-stocks-fall-nearly-1-to-close-out-2026/4177531"
+    }
+   ]
+  },
+  {
+   "id": "20270101-pm-freeport-mcmoran-jumped-12-53-ahead-of-t",
+   "date": "2027-01-01",
+   "ed": "PM",
+   "scope": "Micro",
+   "region": "US",
+   "asset": "Commodities",
+   "sentiment": "Positive",
+   "themes": [
+    "Commodities",
+    "Earnings"
+   ],
+   "keywords": [
+    "Freeport-McMoRan",
+    "copper",
+    "tariffs",
+    "miners"
+   ],
+   "companies": [
+    {
+     "name": "Freeport-McMoRan",
+     "ticker": "FCX",
+     "move": 12.5,
+     "series": [
+      51.18,
+      51.47,
+      50.77,
+      50.03,
+      56.3
+     ],
+     "dates": [
+      "2026-12-24",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+     ],
+     "eventIndex": 5,
+     "currency": "USD"
+    }
+   ],
+   "cov": 0.35,
+   "imp": 0.45,
+   "title": "Freeport-McMoRan jumped 12.53% ahead of the US refined-copper tariff.",
+   "dek": "The miner was a notable counter-move in an otherwise weak year-end US session.",
+   "body": [
+    "Copper-related miners advanced in Thursday’s US session ahead of the new refined-copper import tariff, according to a market recap citing Reuters. Freeport-McMoRan gained 12.53% in that session.",
+    "US equity markets were closed Friday, so Thursday’s move is the latest reported share-price reaction."
+   ],
+   "sources": [
+    {
+     "pub": "RankAlpha",
+     "title": "Market Movement Dashboard",
+     "url": "https://market.rankalpha.io/?view=debt"
+    }
+   ]
+  },
   {
    "id": "20261231-pm-wall-street-ended-2026-with-a-steep-fina",
    "date": "2026-12-31",
@@ -108,7 +481,7 @@
       463.73,
       461.84,
       462.17,
-      456.92
+      457.31
      ],
      "dates": [
       "2026-12-23",
@@ -131,7 +504,7 @@
       343.76,
       343.4,
       339.98,
-      337.17
+      337.33
      ],
      "dates": [
       "2026-12-23",
@@ -190,7 +563,7 @@
       51.47,
       50.77,
       50.03,
-      56.315
+      56.3
      ],
      "dates": [
       "2026-12-23",
@@ -213,7 +586,7 @@
       142.8,
       140.91,
       139.6,
-      145.96
+      145.92
      ],
      "dates": [
       "2026-12-23",
@@ -697,7 +1070,7 @@
       142.8,
       140.91,
       139.6,
-      145.96
+      145.92
      ],
      "dates": [
       "2026-12-23",
@@ -720,7 +1093,7 @@
       51.47,
       50.77,
       50.03,
-      56.315
+      56.3
      ],
      "dates": [
       "2026-12-23",
@@ -1098,7 +1471,7 @@
       259.28,
       263.13,
       272.1,
-      270.86
+      269.57
      ],
      "dates": [
       "2026-12-22",
@@ -1123,7 +1496,7 @@
       500.11,
       507.71,
       522.92,
-      516.01
+      514.17
      ],
      "dates": [
       "2026-12-22",
@@ -1148,7 +1521,7 @@
       206.82,
       208.53,
       212.92,
-      211.305
+      210.54
      ],
      "dates": [
       "2026-12-22",
@@ -1210,7 +1583,7 @@
       107.72,
       107.61,
       106.74,
-      104.73
+      104.87
      ],
      "dates": [
       "2026-12-22",
@@ -1615,7 +1988,7 @@
       404.12,
       397.98,
       393.69,
-      385.895
+      386.85
      ],
      "dates": [
       "2026-12-22",
@@ -1640,7 +2013,7 @@
       484.13,
       476.95,
       473.05,
-      462.3738
+      466.37
      ],
      "dates": [
       "2026-12-22",
@@ -1665,7 +2038,7 @@
       58.44,
       57.5,
       56.57,
-      54.9115
+      55.52
      ],
      "dates": [
       "2026-12-22",
@@ -1690,7 +2063,7 @@
       141.85,
       140.11,
       136.67,
-      134.45
+      134.85
      ],
      "dates": [
       "2026-12-22",
@@ -1751,7 +2124,7 @@
       290.16,
       285.55,
       282.05,
-      280.285
+      281.25
      ],
      "dates": [
       "2026-12-22",
@@ -1954,7 +2327,7 @@
       463.73,
       461.84,
       462.17,
-      456.95
+      457.31
      ],
      "dates": [
       "2026-12-21",
@@ -1981,7 +2354,7 @@
       141.85,
       140.11,
       136.67,
-      134.45
+      134.85
      ],
      "dates": [
       "2026-12-21",
@@ -2089,7 +2462,7 @@
       153.58,
       151.14,
       149.38,
-      147.555
+      147.44
      ],
      "dates": [
       "2026-12-21",
@@ -2116,7 +2489,7 @@
       162.17,
       161.96,
       158.41,
-      156.5
+      156.95
      ],
      "dates": [
       "2026-12-21",
@@ -2143,7 +2516,7 @@
       94.98,
       95.12,
       94.11,
-      93.3
+      93.44
      ],
      "dates": [
       "2026-12-21",
@@ -2281,7 +2654,7 @@
       98.08,
       96.4,
       93.3,
-      94.48
+      94.46
      ],
      "dates": [
       "2026-12-21",
@@ -2878,7 +3251,7 @@
       58.44,
       57.5,
       56.57,
-      54.9102
+      55.52
      ],
      "dates": [
       "2026-12-21",
@@ -2905,7 +3278,7 @@
       484.13,
       476.95,
       473.05,
-      462.3738
+      466.37
      ],
      "dates": [
       "2026-12-21",
@@ -2932,7 +3305,7 @@
       404.12,
       397.98,
       393.69,
-      385.78
+      386.85
      ],
      "dates": [
       "2026-12-21",
@@ -2959,7 +3332,7 @@
       141.85,
       140.11,
       136.67,
-      134.4455
+      134.85
      ],
      "dates": [
       "2026-12-21",
@@ -3022,7 +3395,7 @@
       12.37,
       12.14,
       12.07,
-      11.645
+      11.68
      ],
      "dates": [
       "2026-12-21",
@@ -3118,7 +3491,7 @@
       29.57,
       32.05,
       33.92,
-      32.32
+      32.49
      ],
      "dates": [
       "2026-12-21",
